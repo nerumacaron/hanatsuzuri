@@ -1,0 +1,154 @@
+```html
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>収蔵人物一覧｜花綴りの審神者史</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            <span class="logo-small">ARCHIVE OF SANIWA</span>
+            <h1>花綴りの審神者史</h1>
+        </div>
+
+        <nav class="navigation">
+            <a href="index.html">TOP</a>
+            <a href="story.html">STORY</a>
+            <a href="character.html">CHARACTER</a>
+            <a href="world.html">WORLD</a>
+            <a href="special.html">SPECIAL</a>
+        </nav>
+    </header>
+
+    <main class="character-page">
+
+        <section class="character-heading">
+            <p class="section-label">COLLECTION / 001</p>
+            <h2>収蔵人物一覧</h2>
+            <p>本史料館に収蔵されている審神者の記録。</p>
+            <span>CHARACTER ARCHIVE</span>
+        </section>
+
+        <section class="character-list">
+
+            <article class="character-card">
+                <p class="record-number">RECORD No.001</p>
+                <h3>空木</h3>
+                <p class="character-reading">UTSUGI</p>
+                <p class="character-description">
+                    霊力の不安定さから、試験的に審神者の任に就いた人物。18代目審神者・姫紫の兄にあたる。
+                </p>
+                <a href="#" class="character-link" data-character="utsugi">記録を閲覧する →</a>
+            </article>
+
+            <article class="character-card">
+                <p class="record-number">RECORD No.002</p>
+                <h3>四葩</h3>
+                <p class="character-reading">YOHIRA</p>
+                <p class="character-description">
+                    友人や同期の死を乗り越え、多くの審神者を導いた師範。後輩たちの成長を見守り続けた。
+                </p>
+                <a href="#" class="character-link" data-character="yohira">記録を閲覧する →</a>
+            </article>
+
+            <article class="character-card">
+                <p class="record-number">RECORD No.003</p>
+                <h3>波斯</h3>
+                <p class="character-reading">HASHI</p>
+                <p class="character-description">
+                    霊力を用いた形代を操り、自らも戦場に立った審神者。8代目を代表する異色の存在。
+                </p>
+                <a href="#" class="character-link" data-character="hashi">記録を閲覧する →</a>
+            </article>
+
+            <article class="character-card">
+                <p class="record-number">RECORD No.004</p>
+                <h3>姫紫</h3>
+                <p class="character-reading">HIMEMURASAKI</p>
+                <p class="character-description">
+                    18代目の中でも群を抜く才覚を持つ審神者。同じ道を歩んだ兄の存在が記録に残されている。
+                </p>
+                <a href="#" class="character-link" data-character="himemurasaki">記録を閲覧する →</a>
+            </article>
+
+            <article class="character-card">
+                <p class="record-number">RECORD No.005</p>
+                <h3>曙</h3>
+                <p class="character-reading">AKEBONO</p>
+                <p class="character-description">
+                    政府所属の研究員。審神者と刀剣男士に関する研究を通じ、政府の技術発展に貢献した。
+                </p>
+                <a href="#" class="character-link" data-character="akebono">記録を閲覧する →</a>
+            </article>
+
+            <article class="character-card">
+                <p class="record-number">RECORD No.006</p>
+                <h3>青瑪</h3>
+                <p class="character-reading">SEIMA</p>
+                <p class="character-description">
+                    在学時より生徒会長として慕われた人物。審神者となってからも、穏やかな本丸運営を続けた。
+                </p>
+                <a href="#" class="character-link" data-character="seima">記録を閲覧する →</a>
+            </article>
+
+            <article class="character-card">
+                <p class="record-number">RECORD No.007</p>
+                <h3>待雪</h3>
+                <p class="character-reading">MATSUYUKI</p>
+                <p class="character-description">
+                    17代目の審神者とされる人物。彼女に関する記録は極めて少なく、政府にも公的資料は残されていない。
+                </p>
+                <a href="#" class="character-link" data-character="matsuyuki">記録を閲覧する →</a>
+            </article>
+
+            <article class="character-card">
+                <p class="record-number">RECORD No.008</p>
+                <h3>沙華</h3>
+                <p class="character-reading">SAGE</p>
+                <p class="character-description">
+                    本丸での日々や他の審神者の記録を数多く遺した人物。審神者の歴史を後世へ伝えた。
+                </p>
+                <a href="#" class="character-link" data-character="sage">記録を閲覧する →</a>
+            </article>
+
+        </section>
+
+    </main>
+<!-- CHARACTER DETAIL MODAL -->
+<div class="character-modal" id="character-modal" aria-hidden="true">
+    <div class="character-modal-overlay"></div>
+
+    <div class="character-modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-name">
+
+        <button class="character-modal-close" id="modal-close" aria-label="閉じる">
+            ×
+        </button>
+
+        <p class="record-number" id="modal-number"></p>
+        <p class="character-modal-label">PERSONAL ARCHIVE</p>
+
+        <h2 id="modal-name"></h2>
+        <p class="character-reading" id="modal-reading"></p>
+
+        <div class="character-modal-body" id="modal-body"></div>
+
+        <button class="character-modal-bottom-close" id="modal-bottom-close">
+            記録一覧へ戻る
+        </button>
+
+    </div>
+</div>
+    <footer>
+        <p>花綴りの審神者史</p>
+        <small>© HANATSUZURI ARCHIVE</small>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+```

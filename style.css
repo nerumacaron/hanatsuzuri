@@ -1,0 +1,1092 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f8f6f0;
+    color: #39352f;
+    font-family: "Yu Mincho", "游明朝", serif;
+    line-height: 1.8;
+}
+
+/* ヘッダー */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+    border-bottom: 1px solid #e5dfd4;
+}
+
+.logo-small {
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: #a18d7d;
+}
+
+.logo h1 {
+    font-size: 19px;
+    font-weight: normal;
+    letter-spacing: 0.15em;
+}
+
+.navigation {
+    display: flex;
+    gap: 30px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #554c43;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+}
+
+.navigation a:hover {
+    color: #a65d59;
+}
+
+/* メインビジュアル */
+.hero {
+    min-height: 520px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px;
+    background:
+        radial-gradient(
+            ellipse at center,
+            #eee8dc 0%,
+            #f8f6f0 70%
+        );
+}
+
+.hero-label {
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    color: #a18d7d;
+    margin-bottom: 35px;
+}
+
+.hero h2 {
+    font-size: clamp(30px, 5vw, 48px);
+    font-weight: normal;
+    letter-spacing: 0.25em;
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+.hero-text {
+    font-size: 13px;
+    color: #82786d;
+    letter-spacing: 0.1em;
+}
+
+.more-button {
+    display: inline-block;
+    margin-top: 40px;
+    padding: 12px 35px;
+    border: 1px solid #b9a99a;
+    color: #554c43;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    transition: 0.3s;
+}
+
+.more-button:hover {
+    background: #a65d59;
+    color: white;
+    border-color: #a65d59;
+}
+
+/* お知らせ */
+.information {
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.section-label {
+    color: #a65d59;
+    font-size: 10px;
+    letter-spacing: 0.25em;
+}
+
+.information h2 {
+    font-size: 25px;
+    font-weight: normal;
+    margin: 10px 0 25px;
+    letter-spacing: 0.2em;
+}
+
+.information p:last-child {
+    color: #82786d;
+    font-size: 13px;
+}
+
+/* フッター */
+footer {
+    border-top: 1px solid #e5dfd4;
+    padding: 30px;
+    text-align: center;
+    color: #82786d;
+    font-size: 12px;
+}
+
+footer small {
+    font-size: 9px;
+    letter-spacing: 0.15em;
+}
+
+/* ===== 花綴り：装飾デザイン ===== */
+
+/* ページ全体の背景 */
+body {
+    background:
+        radial-gradient(
+            circle at 10% 20%,
+            rgba(166, 93, 89, 0.045),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 90% 75%,
+            rgba(184, 157, 123, 0.07),
+            transparent 35%
+        ),
+        #f8f6f0;
+}
+
+/* ヘッダーに余白と透明感 */
+.header {
+    background: rgba(248, 246, 240, 0.88);
+}
+
+/* メインビジュアルの飾り */
+.hero {
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid #e5dfd4;
+}
+
+.hero::before,
+.hero::after {
+    position: absolute;
+    color: rgba(166, 93, 89, 0.22);
+    font-size: 90px;
+    font-family: serif;
+    pointer-events: none;
+}
+
+.hero::before {
+    content: "❀";
+    top: 12%;
+    left: 12%;
+    transform: rotate(-15deg);
+}
+
+.hero::after {
+    content: "✿";
+    bottom: 10%;
+    right: 13%;
+    transform: rotate(15deg);
+}
+
+/* タイトルの上下に飾り */
+.hero h2::before {
+    content: "―  ❀  ―";
+    display: block;
+    font-size: 13px;
+    color: #b58a7b;
+    letter-spacing: 0.5em;
+    margin-bottom: 20px;
+}
+
+.hero h2::after {
+    content: "―  ❀  ―";
+    display: block;
+    font-size: 13px;
+    color: #b58a7b;
+    letter-spacing: 0.5em;
+    margin-top: 20px;
+}
+
+/* お知らせ部分 */
+.information {
+    position: relative;
+    max-width: 900px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.information h2 {
+    color: #554c43;
+}
+
+.information::before {
+    content: "✧";
+    display: block;
+    color: #b58a7b;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* フッター */
+footer {
+    width: 100%;
+    background: rgba(238, 232, 220, 0.35);
+}
+
+/* スマートフォン対応 */
+@media (max-width: 650px) {
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navigation {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navigation a {
+        font-size: 10px;
+    }
+
+    .hero::before {
+        left: 3%;
+        font-size: 55px;
+    }
+
+    .hero::after {
+        right: 3%;
+        font-size: 55px;
+    }
+
+    .hero h2 {
+        letter-spacing: 0.12em;
+    }
+}
+
+/* ===== フェードイン演出 ===== */
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===== CHARACTER PAGE ===== */
+
+.character-page {
+    min-height: 70vh;
+    padding: 70px 8%;
+}
+
+.character-heading {
+    text-align: center;
+    padding: 40px 0 65px;
+    border-bottom: 1px solid #e5dfd4;
+}
+
+.character-heading h2 {
+    font-size: 32px;
+    font-weight: normal;
+    letter-spacing: 0.25em;
+    margin: 15px 0;
+}
+
+.character-heading > p:not(.section-label) {
+    color: #82786d;
+    font-size: 13px;
+}
+
+.character-heading span {
+    display: block;
+    margin-top: 20px;
+    font-size: 10px;
+    letter-spacing: 0.3em;
+    color: #b58a7b;
+}
+
+/* 人物カード一覧 */
+
+.character-list {
+    max-width: 950px;
+    margin: 55px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.character-card {
+    padding: 35px;
+    border: 1px solid #e5dfd4;
+    background: rgba(255, 255, 255, 0.35);
+    transition: 0.3s;
+}
+
+.character-card:hover {
+    background: #f1ece3;
+    border-color: #c7a99b;
+    transform: translateY(-4px);
+}
+
+.record-number {
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: #a65d59;
+}
+
+.character-card h3 {
+    font-size: 28px;
+    font-weight: normal;
+    letter-spacing: 0.2em;
+    margin-top: 20px;
+}
+
+.character-reading {
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    color: #a18d7d;
+}
+
+.character-description {
+    margin: 25px 0;
+    font-size: 13px;
+    color: #82786d;
+    line-height: 2;
+}
+
+.character-link {
+    display: inline-block;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #b9a99a;
+    text-decoration: none;
+    color: #554c43;
+    font-size: 12px;
+}
+
+.character-link:hover {
+    color: #a65d59;
+}
+
+/* スマートフォン */
+
+@media (max-width: 650px) {
+    .character-page {
+        padding: 40px 6%;
+    }
+
+    .character-list {
+        grid-template-columns: 1fr;
+    }
+
+    .character-card {
+        padding: 25px;
+    }
+}
+
+/* ===== STORY PAGE ===== */
+
+.story-page {
+    min-height: 70vh;
+    padding: 60px 8%;
+}
+
+.story-heading {
+    text-align: center;
+    padding: 50px 0 70px;
+    border-bottom: 1px solid #e5dfd4;
+}
+
+.story-heading h2 {
+    font-size: 32px;
+    font-weight: normal;
+    letter-spacing: 0.25em;
+    margin: 15px 0;
+}
+
+.story-heading > p:last-child {
+    color: #a18d7d;
+    font-size: 10px;
+    letter-spacing: 0.3em;
+}
+
+.story-introduction {
+    max-width: 700px;
+    margin: 80px auto;
+    text-align: center;
+}
+
+.story-number {
+    color: #a65d59;
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    margin-bottom: 25px;
+}
+
+.story-introduction h3,
+.story-section h3 {
+    font-size: 24px;
+    font-weight: normal;
+    letter-spacing: 0.15em;
+    margin-bottom: 35px;
+}
+
+.story-introduction > p:not(.story-number) {
+    color: #82786d;
+    font-size: 14px;
+    line-height: 2.5;
+    margin-bottom: 25px;
+}
+
+.story-section {
+    max-width: 800px;
+    margin: 0 auto 90px;
+    padding: 50px;
+    border-top: 1px solid #e5dfd4;
+    border-bottom: 1px solid #e5dfd4;
+}
+
+.story-section h3 {
+    text-align: center;
+}
+
+.story-item {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+    padding: 25px 0;
+    border-top: 1px solid #e5dfd4;
+}
+
+.story-item > span {
+    color: #a65d59;
+    font-size: 14px;
+}
+
+.story-item h4 {
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.story-item p {
+    color: #82786d;
+    font-size: 12px;
+}
+
+.story-ending {
+    text-align: center;
+    padding: 50px 20px 80px;
+    color: #82786d;
+    letter-spacing: 0.2em;
+    line-height: 2.5;
+}
+
+@media (max-width: 650px) {
+    .story-page {
+        padding: 35px 6%;
+    }
+
+    .story-section {
+        padding: 30px 10px;
+    }
+
+    .story-introduction h3,
+    .story-section h3 {
+        font-size: 20px;
+    }
+
+    .story-item {
+        gap: 15px;
+    }
+}
+
+/* ===== WORLD PAGE ===== */
+
+.world-page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 100px 40px 120px;
+}
+
+/* ページ見出し */
+
+.world-heading {
+    text-align: center;
+    margin-bottom: 90px;
+}
+
+.world-heading h2 {
+    font-size: 32px;
+    font-weight: normal;
+    letter-spacing: 0.15em;
+    margin: 20px 0 12px;
+}
+
+.world-heading span {
+    font-size: 12px;
+    color: #82786d;
+    letter-spacing: 0.2em;
+}
+
+/* 導入文 */
+
+.world-introduction {
+    max-width: 650px;
+    margin: 0 auto 100px;
+    text-align: center;
+    line-height: 2.5;
+    color: #59534c;
+}
+
+.world-introduction p:first-child {
+    font-size: 20px;
+    letter-spacing: 0.12em;
+    margin-bottom: 25px;
+}
+
+.world-introduction p:last-child {
+    font-size: 13px;
+    letter-spacing: 0.08em;
+}
+
+/* 資料一覧 */
+
+.world-records {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.world-record {
+    position: relative;
+    padding: 40px 35px;
+    min-height: 200px;
+    border: 1px solid #ded8ce;
+    background: rgba(255, 255, 255, 0.35);
+    transition: 0.3s;
+}
+
+.world-record:hover {
+    background: #fffdf8;
+    border-color: #b9a99a;
+    transform: translateY(-4px);
+}
+
+.world-number {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: #a65d59;
+    margin-bottom: 22px;
+}
+
+.world-record h3 {
+    font-size: 19px;
+    font-weight: normal;
+    letter-spacing: 0.12em;
+    margin-bottom: 15px;
+}
+
+.world-record p {
+    font-size: 12px;
+    line-height: 2;
+    color: #82786d;
+    margin-bottom: 25px;
+}
+
+.world-record a {
+    font-size: 11px;
+    color: #a65d59;
+    text-decoration: none;
+    letter-spacing: 0.08em;
+}
+
+.world-record a:hover {
+    opacity: 0.6;
+}
+
+/* ページ下部 */
+
+.world-ending {
+    text-align: center;
+    margin-top: 100px;
+    font-size: 13px;
+    letter-spacing: 0.15em;
+    color: #82786d;
+}
+
+/* スマートフォン対応 */
+
+@media (max-width: 700px) {
+    .world-page {
+        padding: 70px 20px 90px;
+    }
+
+    .world-heading {
+        margin-bottom: 65px;
+    }
+
+    .world-heading h2 {
+        font-size: 25px;
+    }
+
+    .world-introduction {
+        margin-bottom: 70px;
+    }
+
+    .world-records {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .world-record {
+        padding: 30px 25px;
+    }
+
+    .world-ending {
+        margin-top: 70px;
+        line-height: 2;
+    }
+}
+
+/* ===== SPECIAL PAGE ===== */
+
+.special-page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 100px 40px 120px;
+}
+
+/* ページ見出し */
+
+.special-heading {
+    text-align: center;
+    margin-bottom: 90px;
+}
+
+.special-heading h2 {
+    font-size: 32px;
+    font-weight: normal;
+    letter-spacing: 0.15em;
+    margin: 20px 0 12px;
+}
+
+.special-heading span {
+    font-size: 12px;
+    color: #82786d;
+    letter-spacing: 0.2em;
+}
+
+/* 導入文 */
+
+.special-introduction {
+    max-width: 650px;
+    margin: 0 auto 100px;
+    text-align: center;
+    line-height: 2.5;
+    color: #59534c;
+}
+
+.special-introduction p:first-child {
+    font-size: 20px;
+    letter-spacing: 0.12em;
+    margin-bottom: 25px;
+}
+
+.special-introduction p:last-child {
+    font-size: 13px;
+    letter-spacing: 0.08em;
+}
+
+/* 特別展示一覧 */
+
+.special-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.special-item {
+    position: relative;
+    padding: 40px 45px;
+    border: 1px solid #ded8ce;
+    background: rgba(255, 255, 255, 0.35);
+    transition: 0.3s;
+}
+
+.special-item:hover {
+    background: #fffdf8;
+    border-color: #b9a99a;
+    transform: translateY(-4px);
+}
+
+.special-number {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: #a65d59;
+    margin-bottom: 20px;
+}
+
+.special-item h3 {
+    font-size: 20px;
+    font-weight: normal;
+    letter-spacing: 0.12em;
+    margin-bottom: 15px;
+}
+
+.special-item p {
+    font-size: 12px;
+    line-height: 2.2;
+    color: #82786d;
+    margin-bottom: 25px;
+}
+
+.special-item a {
+    font-size: 11px;
+    color: #a65d59;
+    text-decoration: none;
+    letter-spacing: 0.08em;
+    transition: 0.3s;
+}
+
+.special-item a:hover {
+    opacity: 0.6;
+}
+
+/* ページ下部 */
+
+.special-ending {
+    text-align: center;
+    margin-top: 100px;
+    font-size: 13px;
+    letter-spacing: 0.15em;
+    color: #82786d;
+}
+
+/* スマートフォン対応 */
+
+@media (max-width: 700px) {
+    .special-page {
+        padding: 70px 20px 90px;
+    }
+
+    .special-heading {
+        margin-bottom: 65px;
+    }
+
+    .special-heading h2 {
+        font-size: 25px;
+    }
+
+    .special-introduction {
+        margin-bottom: 70px;
+    }
+
+    .special-item {
+        padding: 30px 25px;
+    }
+
+    .special-ending {
+        margin-top: 70px;
+        line-height: 2;
+    }
+}
+
+/* ==============================
+   DIAGNOSIS
+============================== */
+
+.diagnosis-page {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 70px 20px 100px;
+}
+
+.diagnosis-intro {
+    max-width: 650px;
+    margin: 50px auto 0;
+    padding: 55px 45px;
+    text-align: center;
+    background: #fffefa;
+    border: 1px solid #e5ded3;
+    line-height: 2.2;
+}
+
+.diagnosis-intro p {
+    margin-bottom: 25px;
+}
+
+.diagnosis-note {
+    margin-top: 35px;
+    color: #82786d;
+    font-size: 0.8rem;
+}
+
+.diagnosis-start,
+.diagnosis-answer,
+.diagnosis-retry {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 38px;
+    border: 1px solid #a65d59;
+    background: transparent;
+    color: #a65d59;
+    font-family: inherit;
+    font-size: 0.95rem;
+    letter-spacing: 0.12em;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.diagnosis-start:hover,
+.diagnosis-answer:hover,
+.diagnosis-retry:hover {
+    background: #a65d59;
+    color: #fffefa;
+}
+
+.diagnosis-number {
+    color: #a65d59;
+    font-size: 0.8rem;
+    letter-spacing: 0.2em;
+    margin-bottom: 35px;
+}
+
+.diagnosis-comment {
+    color: #82786d;
+    font-size: 0.95rem;
+    line-height: 2.2;
+    margin-bottom: 30px;
+}
+
+.diagnosis-question {
+    margin: 35px 0;
+    font-size: 1.35rem;
+    font-weight: normal;
+    line-height: 1.8;
+    color: #39352f;
+}
+
+.diagnosis-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.diagnosis-result {
+    margin: 40px 0;
+    font-size: 2rem;
+    font-weight: normal;
+    letter-spacing: 0.2em;
+    color: #a65d59;
+}
+
+.diagnosis-link {
+    display: inline-block;
+    margin: 20px 10px 0;
+    padding: 12px 30px;
+    border: 1px solid #82786d;
+    color: #39352f;
+    text-decoration: none;
+    letter-spacing: 0.1em;
+    transition: 0.3s;
+}
+
+.diagnosis-link:hover {
+    background: #39352f;
+    color: #fffefa;
+}
+
+@media screen and (max-width: 600px) {
+    .diagnosis-page {
+        padding: 45px 15px 70px;
+    }
+
+    .diagnosis-intro {
+        padding: 40px 20px;
+    }
+
+    .diagnosis-question {
+        font-size: 1.15rem;
+    }
+
+    .diagnosis-buttons {
+        gap: 10px;
+    }
+}
+
+/* 診断結果：案内人のコメント */
+
+.diagnosis-result-comment {
+    max-width: 550px;
+    margin: 35px auto;
+    padding: 25px 30px;
+    border-top: 1px solid #e5ded3;
+    border-bottom: 1px solid #e5ded3;
+    text-align: left;
+}
+
+.diagnosis-comment-label {
+    color: #a65d59;
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    margin-bottom: 18px;
+}
+
+.diagnosis-comment-text {
+    color: #39352f;
+    font-size: 0.95rem;
+    line-height: 2.2;
+}
+/* ==============================
+   CHARACTER DETAIL MODAL
+============================== */
+
+.character-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.character-modal.active {
+    display: flex;
+}
+
+.character-modal-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(35, 31, 28, 0.72);
+    backdrop-filter: blur(4px);
+}
+
+.character-modal-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 720px;
+    max-height: 85vh;
+    overflow-y: auto;
+    background: #f8f6f0;
+    color: #39352f;
+    padding: 45px 50px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    animation: modalFadeIn 0.3s ease;
+}
+
+@keyframes modalFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.character-modal-close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    border: none;
+    background: none;
+    color: #82786d;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.character-modal-label {
+    color: #a65d59;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 20px;
+}
+
+.character-modal-content h2 {
+    font-size: 32px;
+    font-weight: normal;
+    letter-spacing: 5px;
+    margin: 12px 0 5px;
+}
+
+.character-modal-body {
+    margin-top: 35px;
+}
+
+.modal-section {
+    border-top: 1px solid rgba(130, 120, 109, 0.3);
+    padding: 22px 0;
+}
+
+.modal-section h3 {
+    font-size: 15px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    color: #a65d59;
+    margin-bottom: 15px;
+}
+
+.modal-section p {
+    font-size: 14px;
+    line-height: 2;
+    margin: 5px 0;
+}
+
+.character-modal-bottom-close {
+    display: block;
+    margin: 25px auto 0;
+    padding: 12px 35px;
+    background: transparent;
+    border: 1px solid #82786d;
+    color: #39352f;
+    font-family: inherit;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.character-modal-bottom-close:hover {
+    background: #39352f;
+    color: #f8f6f0;
+}
+
+body.modal-open {
+    overflow: hidden;
+}
+
+@media screen and (max-width: 600px) {
+
+    .character-modal {
+        padding: 10px;
+    }
+
+    .character-modal-content {
+        padding: 40px 25px;
+        max-height: 90vh;
+    }
+
+    .character-modal-content h2 {
+        font-size: 26px;
+    }
+
+}
