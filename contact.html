@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>霊力交信｜花綴りの審神者史</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span class="logo-small">ARCHIVE OF SANIWA</span>
+            <h1>花綴りの審神者史</h1>
+        </div>
+
+        <nav class="navigation">
+            <a href="index.html">TOP</a>
+            <a href="story.html">STORY</a>
+            <a href="character.html">CHARACTER</a>
+            <a href="world.html">WORLD</a>
+            <a href="special.html">SPECIAL</a>
+        </nav>
+    </header>
+
+    <main class="contact-page">
+
+        <section class="page-heading">
+            <p class="page-label">SPECIAL ARCHIVE</p>
+            <h2>霊力交信</h2>
+            <p>SPIRITUAL COMMUNICATION</p>
+        </section>
+
+        <section class="contact-intro">
+            <p>
+                収蔵された記録に残る人物と、霊力を通じて交信を試みます。
+            </p>
+        
+        </section>
+
+        <section class="contact-window">
+
+            <div class="contact-status">
+                <span>交信対象</span>
+                <strong>沙華</strong>
+                <span class="contact-status-label">霊力接続待機中</span>
+            </div>
+
+            <div class="contact-messages" id="contact-messages">
+                <div class="message-placeholder">
+                    <p>霊力の接続を開始してください。</p>
+                </div>
+            </div>
+
+            <div class="contact-input-area">
+                <textarea
+                    id="contact-input"
+                    placeholder="言葉を入力してください……"
+                    rows="2"
+                    disabled
+                ></textarea>
+                <button id="contact-send" disabled>送信</button>
+            </div>
+
+        </section>
+
+        <div class="contact-start-area">
+            <button id="contact-start">霊力を接続する</button>
+        </div>
+
+        <p class="contact-note">
+            ※交信には時間がかかる場合があります。
+        </p>
+
+    </main>
+
+    <footer class="footer">
+        <p>花綴りの審神者史</p>
+        <small>ARCHIVE OF SANIWA</small>
+    </footer>
+
+        <script src="contact.js"></script>
+
+    <iframe
+        name="gas-response"
+        id="gas-response"
+        style="display:none;"
+    ></iframe>
+
+</body>
+</html>

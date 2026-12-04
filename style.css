@@ -1090,3 +1090,583 @@ body.modal-open {
     }
 
 }
+/* =========================
+   CONTACT PAGE
+========================= */
+
+.contact-page {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 80px 24px 100px;
+}
+
+.contact-intro {
+    text-align: center;
+    margin: 0 auto 50px;
+    line-height: 2.2;
+    color: #82786d;
+    font-size: 14px;
+}
+
+.contact-window {
+    background: rgba(255, 255, 255, 0.45);
+    border: 1px solid #d8d0c4;
+    padding: 30px;
+    min-height: 430px;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-status {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #d8d0c4;
+    color: #82786d;
+    font-size: 13px;
+}
+
+.contact-status strong {
+    color: #39352f;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.contact-status-label {
+    margin-left: auto;
+    font-size: 11px;
+    color: #a65d59;
+    letter-spacing: 1px;
+}
+
+.contact-messages {
+    flex: 1;
+    min-height: 280px;
+    padding: 30px 5px;
+}
+
+.message-placeholder {
+    text-align: center;
+    color: #a69c90;
+    font-size: 13px;
+    padding-top: 100px;
+    letter-spacing: 1px;
+}
+
+.contact-input-area {
+    display: flex;
+    gap: 12px;
+    align-items: stretch;
+    border-top: 1px solid #d8d0c4;
+    padding-top: 20px;
+}
+
+.contact-input-area textarea {
+    flex: 1;
+    resize: vertical;
+    min-height: 50px;
+    padding: 14px;
+    border: 1px solid #d8d0c4;
+    background: #fbfaf7;
+    color: #39352f;
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.contact-input-area textarea:focus {
+    outline: none;
+    border-color: #a65d59;
+}
+
+.contact-input-area button,
+.contact-start-area button {
+    border: 1px solid #a65d59;
+    background: #a65d59;
+    color: #fff;
+    padding: 0 24px;
+    font-family: inherit;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-input-area button:hover,
+.contact-start-area button:hover {
+    background: #874744;
+}
+
+.contact-input-area button:disabled,
+.contact-input-area textarea:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.contact-start-area {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.contact-start-area button {
+    padding: 15px 45px;
+    letter-spacing: 2px;
+}
+
+.contact-note {
+    text-align: center;
+    margin-top: 25px;
+    color: #a69c90;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* スマートフォン対応 */
+
+@media (max-width: 600px) {
+    .contact-page {
+        padding: 50px 18px 70px;
+    }
+
+    .contact-window {
+        padding: 18px;
+    }
+
+    .contact-status {
+        flex-wrap: wrap;
+    }
+
+    .contact-status-label {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .contact-input-area {
+        flex-direction: column;
+    }
+
+    .contact-input-area button {
+        padding: 12px;
+    }
+
+    .contact-start-area button {
+        width: 100%;
+        padding: 15px;
+    }
+}
+
+/* 交信メッセージ */
+
+.chat-message {
+    max-width: 85%;
+    margin-bottom: 25px;
+    padding: 15px 18px;
+    background: rgba(255, 255, 255, 0.65);
+    border: 1px solid #e2dbd1;
+    line-height: 1.9;
+}
+
+.chat-message:has(.chat-sender:first-child) {
+    color: #39352f;
+}
+
+.chat-sender {
+    font-size: 11px;
+    color: #a65d59;
+    margin-bottom: 7px;
+    letter-spacing: 1px;
+}
+
+.chat-text {
+    font-size: 14px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    margin: 0;
+}
+
+#contact-messages {
+    overflow-y: auto;
+    max-height: 450px;
+}
+
+/* ==============================
+   VISITOR PAGE
+============================== */
+
+.visitor-page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 80px 40px 100px;
+}
+
+/* ページ見出し */
+
+.visitor-page .special-heading {
+    margin-bottom: 70px;
+}
+
+/* 導入文 */
+
+.visitor-page .special-introduction {
+    margin-bottom: 75px;
+}
+
+/* 記録フォーム */
+
+.visitor-form-section {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 50px 55px;
+    background: rgba(255, 255, 255, 0.4);
+    border: 1px solid #ded8ce;
+}
+
+.visitor-form-section h3 {
+    text-align: center;
+    font-size: 22px;
+    font-weight: normal;
+    letter-spacing: 0.2em;
+    margin-bottom: 15px;
+}
+
+.visitor-form-section > p {
+    text-align: center;
+    color: #82786d;
+    font-size: 13px;
+    margin-bottom: 40px;
+}
+
+/* 入力欄 */
+
+#visitorForm {
+    display: flex;
+    flex-direction: column;
+}
+
+#visitorForm > label:not(.visitor-consent) {
+    font-size: 13px;
+    color: #554c43;
+    margin: 25px 0 10px;
+    letter-spacing: 0.08em;
+}
+
+#visitorForm input[type="text"],
+#visitorForm select,
+#visitorForm textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #d8d0c4;
+    background: #fbfaf7;
+    color: #39352f;
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.8;
+    border-radius: 0;
+}
+
+#visitorForm textarea {
+    resize: vertical;
+    min-height: 180px;
+}
+
+#visitorForm input:focus,
+#visitorForm select:focus,
+#visitorForm textarea:focus {
+    outline: none;
+    border-color: #a65d59;
+}
+
+/* 注意書き */
+
+.visitor-notice {
+    margin-top: 25px;
+    color: #a18d7d;
+    font-size: 11px;
+    line-height: 2;
+}
+
+/* 同意チェック */
+
+.visitor-consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 20px;
+    color: #82786d;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.visitor-consent input {
+    margin-top: 6px;
+    accent-color: #a65d59;
+    flex-shrink: 0;
+}
+
+/* 送信ボタン */
+
+#visitorSubmit {
+    display: block;
+    width: 220px;
+    margin: 40px auto 0;
+    padding: 14px 20px;
+    border: 1px solid #a65d59;
+    background: #a65d59;
+    color: #fffefa;
+    font-family: inherit;
+    font-size: 13px;
+    letter-spacing: 0.15em;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#visitorSubmit:hover {
+    background: #874744;
+}
+
+#visitorSubmit:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* 送信結果 */
+
+#visitorStatus {
+    min-height: 30px;
+    margin-top: 25px;
+    text-align: center;
+    color: #a65d59;
+    font-size: 13px;
+}
+
+/* 戻るリンク */
+
+.visitor-page > p:last-child {
+    text-align: center;
+    margin-top: 45px;
+    font-size: 12px;
+}
+
+.visitor-page > p:last-child a {
+    color: #82786d;
+    text-decoration: none;
+    border-bottom: 1px solid #b9a99a;
+    padding-bottom: 5px;
+}
+
+.visitor-page > p:last-child a:hover {
+    color: #a65d59;
+}
+
+/* スマートフォン対応 */
+
+@media (max-width: 700px) {
+
+    .visitor-page {
+        padding: 60px 20px 80px;
+    }
+
+    .visitor-page .special-heading {
+        margin-bottom: 55px;
+    }
+
+    .visitor-form-section {
+        padding: 35px 22px;
+    }
+
+    .visitor-form-section h3 {
+        font-size: 19px;
+    }
+
+    #visitorSubmit {
+        width: 100%;
+    }
+
+}
+
+/* ==============================
+   WORLD DOCUMENT VIEWER
+============================== */
+
+/* 資料を閲覧するボタン */
+
+.world-open {
+    display: inline-block;
+    padding: 10px 25px;
+    border: 1px solid #b9a99a;
+    background: transparent;
+    color: #554c43;
+    font-family: inherit;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.world-open:hover {
+    background: #a65d59;
+    border-color: #a65d59;
+    color: #fffefa;
+}
+
+/* 資料詳細画面 */
+
+#world-detail {
+    max-width: 800px;
+    margin: 70px auto;
+    padding: 55px 60px;
+    background: rgba(255, 255, 255, 0.5);
+    border: 1px solid #ded8ce;
+    animation: modalFadeIn 0.4s ease;
+}
+
+#world-detail-number {
+    display: block;
+    color: #a65d59;
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    margin-bottom: 20px;
+}
+
+#world-detail-status {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 5px 13px;
+    border: 1px solid #c7a99b;
+    color: #a65d59;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+}
+
+#world-detail-title {
+    font-size: 27px;
+    font-weight: normal;
+    letter-spacing: 0.15em;
+    line-height: 1.8;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #e5dfd4;
+}
+
+/* 資料本文 */
+
+#world-detail-body {
+    margin-top: 40px;
+    color: #554c43;
+    font-size: 14px;
+    line-height: 2.5;
+}
+
+#world-detail-body p {
+    margin-bottom: 25px;
+}
+
+/* パスコード入力欄 */
+
+#world-password-area,
+.world-password-area {
+    max-width: 500px;
+    margin: 45px auto;
+    padding: 35px;
+    text-align: center;
+    background: rgba(238, 232, 220, 0.45);
+    border: 1px solid #ded8ce;
+}
+
+#world-password-area p,
+.world-password-area p {
+    margin-bottom: 20px;
+    color: #82786d;
+    font-size: 13px;
+    line-height: 2;
+}
+
+#world-password-input {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #d8d0c4;
+    background: #fbfaf7;
+    color: #39352f;
+    font-family: inherit;
+    font-size: 14px;
+    letter-spacing: 0.15em;
+    text-align: center;
+}
+
+#world-password-input:focus {
+    outline: none;
+    border-color: #a65d59;
+}
+
+#world-password-error {
+    margin-top: 15px;
+    color: #a65d59;
+    font-size: 12px;
+}
+
+/* 詳細画面内のボタン */
+
+#world-detail button {
+    margin-top: 20px;
+    padding: 11px 30px;
+    border: 1px solid #b9a99a;
+    background: transparent;
+    color: #554c43;
+    font-family: inherit;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#world-detail button:hover {
+    background: #a65d59;
+    border-color: #a65d59;
+    color: #fffefa;
+}
+
+/* 一覧に戻るボタン */
+
+.world-back {
+    display: block;
+    margin: 50px auto 0;
+    padding: 12px 35px;
+    border: 1px solid #b9a99a;
+    background: transparent;
+    color: #554c43;
+    font-family: inherit;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.world-back:hover {
+    background: #554c43;
+    border-color: #554c43;
+    color: #fffefa;
+}
+
+/* スマートフォン対応 */
+
+@media (max-width: 700px) {
+
+    #world-detail {
+        margin: 45px auto;
+        padding: 35px 22px;
+    }
+
+    #world-detail-title {
+        font-size: 22px;
+    }
+
+    #world-detail-body {
+        font-size: 13px;
+        line-height: 2.3;
+    }
+
+    #world-password-area,
+    .world-password-area {
+        padding: 25px 18px;
+    }
+
+}

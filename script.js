@@ -201,7 +201,7 @@ function showResult(character) {
         <p class="diagnosis-number">YOUR ARCHIVE</p>
 
         <p class="diagnosis-comment">
-            あなたがたどり着いたのは、こちらの記録みたいだね。
+            あんたがたどり着いたのは、この人の記録みたいだね。
         </p>
 
         <h3 class="diagnosis-result">${character}</h3>
@@ -220,140 +220,134 @@ function showResult(character) {
         </button>
     `;
 
-}// ==============================
-// CHARACTER DETAIL
+}
+// ==============================
+// CHARACTER DATA
 // ==============================
 
 const characterRecords = {
 
-    utsugi: {
-        number: "RECORD No.001",
-        name: "空木",
-        reading: "UTSUGI",
-        generation: "第8代審神者",
-
-        chronology: [
-            "2220年　審神者養成学校 入学（5期生）",
-            "2224年　第8代審神者として従事",
-            "2234年　時間遡行軍襲撃により殉職"
-        ],
-
-        profile: "研究者・曙による実験の一環で援助を受けながら、妹の姫紫と共に審神者業に従事した。",
-
-        appearance: "顔を布で覆うことが多かったようだ。",
-
-        relationships: "実妹である姫紫と共に審神者業に従事していた。",
-
-        notes: "彼の審神者名である「空木」は、アジサイ科ウツギ属の落葉低木のことだと思われる。"
-    },
-
+    // 四葩
     yohira: {
-        number: "RECORD No.002",
+        number: "RECORD No.001",
         name: "四葩",
         reading: "YOHIRA",
-        generation: "第8代審神者",
 
-        chronology: [
-            "2220年　審神者養成学校 入学（5期生）",
-            "2224年　第8代審神者として従事"
-        ],
+        gender: "女性",
+        affiliation: "審神者育成学校 5期生",
+        initialSword: "加州清光",
 
-        profile: "かつて友を時間遡行軍の襲撃に巻き込まれ失ってから、その喪失を糧に審神者の道を志す。人望に恵まれ、当人の性格も相まって多くの審神者の師範として名を馳せた。",
+        chronology: [],
+
+        profile: "時間遡行軍の襲撃に巻き込まれた友人の死、そして同期の殉職を乗り越え、多くの審神者の師範となった人物。後輩たちの成長を見守り、その育成に携わった。",
 
         appearance: "記録なし",
 
-        relationships: "多くの審神者の師範として、後輩たちの成長を見守った。",
+        relationships: "彼女の刀である宗三左文字とは恋仲であったとされる。二人の間に生まれた子供も、審神者業に従事していた。",
 
-        notes: "四葩とは紫陽花の別名である。"
+        notes: "審神者名である「四葩」は、アジサイの別名である。もとは「四片」と表記され、平安時代末期の歌集『散木奇歌集』にも用例が見られる。俳句では夏の季語として用いられる。"
     },
 
+
+    // 空木
+    utsugi: {
+        number: "RECORD No.002",
+        name: "空木",
+        reading: "UTSUGI",
+
+        gender: "男性",
+        affiliation: "審神者養成学校 5期生",
+        initialSword: "蜂須賀虎徹",
+
+        chronology: [],
+
+        profile: "霊力が不安定な特異体質を持ち、試験的に審神者業に従事していた人物。霊力の暴走を起こす危険性があったとされる。本丸襲撃に遭い、命を落とした。",
+
+        appearance: "常に顔を布で覆っていたようだ。",
+
+        relationships: "18代目審神者・姫紫の実兄。同田貫正国とは深い絆で結ばれていたようだ。",
+
+        notes: "審神者名である「空木」は、幹や枝の内部が空洞になっていることに由来する落葉低木の名である。初夏に白い花を咲かせ、別名「卯の花」としても親しまれる。"
+    },
+
+
+    // 波斯
     hashi: {
         number: "RECORD No.003",
         name: "波斯",
         reading: "HASHI",
-        generation: "第8代審神者",
 
-        chronology: [
-            "2220年　審神者養成学校 入学（5期生）",
-            "2224年　第8代審神者として従事",
-            "2239年　時間遡行軍との戦闘中に殉職"
-        ],
-
-        profile: "詳細資料未収録",
-
-        appearance: "記録なし",
-
-        relationships: "記録なし",
-
-        notes: "その他の資料は現在整理中。"
-    },
-
-    himemurasaki: {
-        number: "RECORD No.004",
-        name: "姫紫",
-        reading: "HIMEMURASAKI",
-        generation: "第18代審神者",
-
-        chronology: [
-            "2230年　審神者養成学校 入学（15期生）",
-            "2233年　第18代審神者として従事"
-        ],
-
-        profile: "空木の実妹であり、18代目の中でも群を抜く才覚を持つ審神者。こだわりが強く、特に兄のことになると我を忘れてしまうことが多い性格だったようだ。",
-
-        appearance: "記録なし",
-
-        relationships: "実兄である空木と同じく、審神者業に従事していた。",
-
-        notes: "審神者名である姫紫は、勿忘草の別名である。"
-    },
-
-    akebono: {
-        number: "RECORD No.005",
-        name: "曙",
-        reading: "AKEBONO",
-        generation: "政府所属研究員",
+        gender: "男性",
+        affiliation: "審神者育成学校 5期生",
+        initialSword: "陸奥守吉行",
 
         chronology: [],
 
-        profile: "審神者や刀剣男士に関連する研究を行い、審神者や政府の技術の進歩に貢献した。",
+        profile: "霊力を利用した形代を用い、審神者自らも戦場に立った人物。同じ5期生であった空木の殉職後は、特に戦場へ赴く回数が増えたとされる。最期は自身の刀剣男士である陸奥守吉行によって殺害された。",
 
         appearance: "記録なし",
 
-        relationships: "空木の審神者業に関する実験・援助に関与していた。",
+        relationships: "初期刀は陸奥守吉行。陸奥守吉行との間には特別な関係があったとされる。殉職後、陸奥守吉行は政府から刀解処分を命じられた。",
 
-        notes: "審神者養成学校の卒業生ではない。"
+        notes: "審神者名は「波斯菊」に由来すると見られる。波斯菊は北アメリカ原産のキク科ハルシャギク属の一年草。「波斯（ハルシャ）」はペルシャを指す漢字であり、明治初期に観賞用として日本へ渡来したとされる。"
     },
 
-    seima: {
-        number: "RECORD No.006",
-        name: "青瑪",
-        reading: "SEIMA",
-        generation: "第18代審神者",
 
-        chronology: [
-            "2229年　審神者養成学校 入学（15期生）",
-            "2232年　第18代審神者として従事"
-        ],
+    // 珊瑚
+    sango: {
+        number: "RECORD No.004",
+        name: "珊瑚",
+        reading: "SANGO",
 
-        profile: "在学時から生徒会長として慕われ、審神者になってからも穏やかに本丸を運営していた。",
+        gender: "女性",
+        affiliation: "審神者養成学校 12期生",
+        initialSword: "記録なし",
+
+        chronology: [],
+
+        profile: "幼少期から5期生・波斯の保護のもとで育ち、幼いうちから審神者育成学校に通っていた。波斯の殉職後は、彼が遺した本丸を引き継いだ。",
 
         appearance: "記録なし",
 
-        relationships: "記録なし",
+        relationships: "波斯に保護され、親のようであり兄のようでもある存在として慕っていた。",
 
         notes: "その他の資料は現在整理中。"
     },
 
+
+    // 青瑪
+    seima: {
+        number: "RECORD No.005",
+        name: "青瑪",
+        reading: "SEIBA",
+
+        gender: "女性",
+        affiliation: "審神者養成学校 14期生",
+        initialSword: "山姥切国広",
+
+        chronology: [],
+
+        profile: "在学時から生徒会長として慕われ、審神者となってからも穏やかに本丸を運営していた人物。寺院に関わる家系の出身である。",
+
+        appearance: "記録なし",
+
+        relationships: "数珠丸恒次と生涯を共にしたとされる。",
+
+        notes: "審神者名である「青瑪」は、瑪瑙（アゲート）のうち、青色や緑色を示す天然石を指す。瑪瑙は微細な石英の結晶が集まってできた鉱物である。"
+    },
+
+
+    // 待雪
     matsuyuki: {
-        number: "RECORD No.007",
+        number: "RECORD No.006",
         name: "待雪",
         reading: "MATSUYUKI",
-        generation: "第17代審神者（推定）",
 
-        chronology: [
-            "2229年　審神者養成学校 入学（15期生・暫定）"
-        ],
+        gender: "記録なし",
+        affiliation: "審神者養成学校 14期生（推定）",
+        initialSword: "記録なし",
+
+        chronology: [],
 
         profile: "彼女に関する記述は少なく、公的な資料は政府には存在しない。",
 
@@ -361,27 +355,73 @@ const characterRecords = {
 
         relationships: "記録なし",
 
-        notes: "入学年度・期については暫定情報である。"
+        notes: "審神者名である「待雪」は、主にヒガンバナ科ガランサス属の球根植物、別名スノードロップを指す言葉である。冬の終わりから早春にかけて、白い花を下向きに咲かせる。"
     },
 
+
+    // 姫紫
+    himemurasaki: {
+        number: "RECORD No.007",
+        name: "姫紫",
+        reading: "HIMEMURASAKI",
+
+        gender: "女性",
+        affiliation: "審神者養成学校 15期生",
+        initialSword: "歌仙兼定",
+
+        chronology: [],
+
+        profile: "政府管轄の孤児院で育った人物。霊力の暴走時に適切な対処ができるよう、試験的な運用を想定した教育を受けていた。15期生の中では群を抜く才覚を持っていたとされる。",
+
+        appearance: "記録なし",
+
+        relationships: "同じく審神者業に従事していた空木の実妹。兄の殉職後は、彼の本丸に所属していた一部の刀剣男士を保護下に置き、活動を支えていた。",
+
+        notes: "審神者名である「姫紫」は、主に勿忘草の別名として使われる言葉である。また、類似した花として、春先に小さな十字形の花をつける「姫紫花菜」などが挙げられる。"
+    },
+
+
+    // 沙華
     sage: {
         number: "RECORD No.008",
         name: "沙華",
-        reading: "SAGE",
-        generation: "第18代審神者",
+        reading: "SYAGE",
 
-        chronology: [
-            "2230年　審神者養成学校 入学（15期生）",
-            "2233年　第18代審神者として従事"
-        ],
+        gender: "女性",
+        affiliation: "審神者養成学校 15期生",
+        initialSword: "加州清光",
 
-        profile: "本丸での体験記や他審神者の記録など、審神者に関する歴史書を多く遺した。",
+        chronology: [],
+
+        profile: "在学時は成績不振な生徒であったが、本丸での体験記や他の審神者の記録など、審神者に関する歴史書を数多く遺した人物。神隠しについての論文も残されている。",
+
+        appearance: "記録なし",
+
+        relationships: "加州清光を心の拠り所としていた。",
+
+        notes: "審神者名である「沙華」は、彼岸花の別名「曼珠沙華」を構成する言葉であると推測される。"
+    },
+
+
+    // 曙
+    akebono: {
+        number: "RECORD No.009",
+        name: "曙",
+        reading: "AKEBONO",
+
+        gender: "女性",
+        affiliation: "政府所属研究員",
+        initialSword: "該当なし",
+
+        chronology: [],
+
+        profile: "審神者や刀剣男士に関連する研究を行っていた研究員。研究を通じて、審神者および政府の技術の進歩に貢献した。",
 
         appearance: "記録なし",
 
         relationships: "記録なし",
 
-        notes: "彼女が遺した記録は、審神者の歴史を知るうえで重要な資料となっている。"
+        notes: "曙とは、日の出直前に東の空がほんのりと赤く染まり、夜が明け始める頃を指す言葉である。平安時代中期に清少納言が著した随筆『枕草子』の冒頭にも用いられている。"
     }
 
 };
@@ -421,7 +461,9 @@ if (characterModal) {
         modalBody.innerHTML = `
             <section class="modal-section">
                 <h3>基本情報</h3>
-                <p>${data.generation}</p>
+                <p>性別：${data.gender}</p>
+                <p>所属：${data.affiliation}</p>
+                <p>初期刀：${data.initialSword}</p>
             </section>
 
             <section class="modal-section">
@@ -486,6 +528,405 @@ if (characterModal) {
         if (event.key === "Escape" && characterModal.classList.contains("active")) {
             closeCharacterRecord();
         }
+    });
+
+}
+
+// ==============================
+// WORLD ARCHIVE
+// ==============================
+
+// 資料データ
+const worldDocuments = {
+
+    "001": {
+        title: "審神者制度",
+        status: "一般公開",
+        restricted: false,
+        content: `
+            <p>
+                審神者とは、物に宿る心を励起させ、人の姿を与える術を持つ者を指す。
+            </p>
+
+            <p>
+                時の政府より任を受け、刀剣に宿る付喪神を刀剣男士として顕現させ、
+                歴史修正を目論む時間遡行軍に対抗する役割を担う。
+            </p>
+
+            <p>
+                時間遡行軍の存在が確認された2205年以降、
+                数多くの審神者が誕生し、刀剣男士と共に歴史を守るための戦いに身を投じてきた。
+            </p>
+
+            <p>
+                審神者の世代区分は2205年に任命された者を初代とし、
+                以降、任命された年代に応じて二代、三代と数える。
+            </p>
+
+            <p>
+                また、後進の育成と審神者の安定的な確保を目的として、
+                2215年には審神者養成機関が設立された。
+                これにより、第四世代から第五世代にかけて、
+                養成機関を修了した者が審神者全体の大半を占めるようになった。
+            </p>
+        `
+    },
+
+    "002": {
+        title: "刀剣男士",
+        status: "一般公開",
+        restricted: false,
+        content: `
+            <p>
+                刀剣男士とは、審神者の霊力によって人の身を得た刀剣の付喪神である。
+            </p>
+
+            <p>
+                歴史上に存在した刀剣を依代とし、
+                その刀剣に宿る記憶や性質を基盤として人の姿を取る。
+            </p>
+
+            <p>
+                刀剣男士の人格形成については、現在も研究が進められているものの、
+                未だ解明されていない部分が多い。
+            </p>
+
+            <p>
+                その性格や気質は依代となった刀剣の性質のみで決定されるものではなく、
+                顕現を行った審神者の霊力的性質や人格、
+                顕現後に得た経験・体験など、複数の要因が関係していると考えられている。
+            </p>
+
+            <p>
+                そのため、同一の刀剣を依代とする場合であっても、
+                顕現した刀剣男士の人格や気質が必ずしも一致するとは限らない。
+            </p>
+        `
+    },
+
+    "003": {
+        title: "霊力と顕現",
+        status: "一般公開",
+        restricted: false,
+        content: `
+            <p>
+                審神者が有する霊力は、刀剣に宿る付喪神の存在を励起させ、
+                人の姿として顕現させるために必要な力である。
+            </p>
+
+            <p>
+                霊力には個人差があり、その総量や性質、制御能力は審神者によって異なる。
+            </p>
+
+            <p>
+                顕現には一定以上の霊力を必要とするほか、
+                審神者と刀剣との間に生じる霊的な親和性も影響するとされている。
+            </p>
+
+            <p>
+                なお、霊力の総量が多いことが、
+                必ずしも優れた審神者としての適性を示すものではない。
+                霊力の安定性や制御能力もまた、審神者として重要な資質の一つである。
+            </p>
+        `
+    },
+
+    "004": {
+        title: "本丸の運営",
+        status: "一般公開",
+        restricted: false,
+        content: `
+            <p>
+                本丸とは、審神者および顕現した刀剣男士が活動するために
+                政府より提供される拠点である。
+            </p>
+
+            <p>
+                本丸には執務・生活・鍛刀・手入れ等に必要な設備が備えられており、
+                審神者は所属する刀剣男士の管理および任務の遂行を行う。
+            </p>
+
+            <p>
+                本丸の運営方針や生活環境については、
+                審神者の裁量に委ねられる部分も多く、
+                刀剣男士との関係性や本丸の規模によってその形態は異なる。
+            </p>
+
+            <p>
+                なお、本丸は単なる戦闘拠点ではなく、
+                刀剣男士が日常生活を送る場所でもある。
+                そのため、政府は戦力の維持のみならず、
+                所属する刀剣男士の生活環境についても一定の管理基準を設けている。
+            </p>
+        `
+    },
+
+    "005": {
+        title: "審神者学校",
+        status: "一般公開",
+        restricted: false,
+        content: `
+            <p>
+                審神者学校とは、将来的に審神者として任命される者を対象とした養成機関である。
+            </p>
+
+            <p>
+                2215年、審神者の人材育成および任務遂行能力の均質化を目的として設立された。
+            </p>
+
+            <p>
+                在学中は霊力の基礎知識や制御方法、刀剣に関する歴史、
+                顕現術式、時間遡行軍への対応、政府機関との連携等、
+                審神者として必要な知識と技術を学ぶ。
+            </p>
+
+            <p>
+                また、実習を通じて刀剣男士との関係構築や
+                本丸運営についても学習する。
+            </p>
+
+            <p>
+                修了後は適性および成績等を踏まえ、
+                審神者としての任命が検討される。
+            </p>
+        `
+    },
+
+    "006": {
+        title: "神隠し",
+        status: "閲覧制限",
+        restricted: true,
+        password: "2205",
+        content: `
+            <p>
+                神隠しとは、刀剣男士が審神者を神域へと連れ去る現象の通称である。
+            </p>
+
+            <p>
+                発生要因については未だ不明な点が多いものの、
+                刀剣男士が審神者に対して抱く強い独占欲や執着心が
+                関係している事例が多く報告されている。
+            </p>
+
+            <p>
+                神域へ連れ去られた審神者の所在や生存状況については、
+                通常の手段による確認が困難であり、
+                事例ごとにその経過や結果も異なる。
+            </p>
+
+            <p>
+                本現象は審神者本人の意思に反して発生する場合もあり、
+                政府は重大な管理上の問題として取り扱っている。
+            </p>
+        `
+    },
+
+    "007": {
+        title: "真名に関する禁則事項",
+        status: "機密資料",
+        restricted: true,
+        password: "HONMYO",
+        content: `
+            <h4>第一節　真名の定義</h4>
+            <p>
+                真名とは、審神者が生来有する固有の名前を指す。
+                一般に使用される氏名や審神者名とは異なり、
+                個人の存在を特定する霊的な意味合いを持つものとされる。
+            </p>
+
+            <h4>第二節　真名の秘匿</h4>
+            <p>
+                審神者は、自身の真名を第三者に開示してはならない。
+                特に刀剣男士に対する真名の開示は、
+                重大な危険を伴うものとして厳重に禁じられている。
+            </p>
+
+            <h4>第三節　禁則の理由</h4>
+            <p>
+                真名を把握した刀剣男士は、
+                当該審神者に対して神隠しを行うことが可能になるとされている。
+                このため、真名の管理は審神者本人の安全を守るうえで重要な事項である。
+            </p>
+
+            <h4>第四節　違反時の対応</h4>
+            <p>
+                真名の漏洩が確認された場合、
+                速やかに政府への報告を行い、
+                対象となる刀剣男士との接触状況を確認すること。
+            </p>
+
+            <p>
+                なお、真名を知るに至った経緯や漏洩の程度によっては、
+                通常の対応では不十分となる可能性がある。
+            </p>
+        `
+    },
+
+    "008": {
+        title: "審神者の引退・失踪",
+        status: "閲覧制限",
+        restricted: true,
+        password: "HIKITSUGI",
+        content: `
+            <p>
+                審神者の引退とは、政府より任命された審神者としての職務を終了し、
+                当該任務から離れることを指す。
+            </p>
+
+            <p>
+                引退に際しては、原則として本丸の管理権限および
+                所属刀剣男士の処遇について、
+                政府への報告と所定の手続きを必要とする。
+            </p>
+
+            <p>
+                審神者の引退後における本丸の取り扱いについては、
+                後任者への引き継ぎ、所属刀剣男士の移籍、
+                あるいは本丸の閉鎖等、状況に応じた対応が取られる。
+            </p>
+
+            <p>
+                なお、後任者への本丸の引き継ぎや、
+                顕現済みの刀剣男士の所属変更については、
+                一定の条件下で認められる場合がある。
+            </p>
+
+            <p>
+                一方、政府への報告なく連絡が途絶えた場合や、
+                所在の確認が困難となった場合は、
+                失踪事案として別途調査の対象となる。
+            </p>
+        `
+    }
+
+};
+
+
+// 現在閲覧しようとしている資料
+let currentWorldDocument = null;
+
+
+// 資料を開く
+function openWorldDocument(number) {
+
+    const data = worldDocuments[number];
+
+    if (!data) {
+        console.error("資料が見つかりません:", number);
+        return;
+    }
+
+    currentWorldDocument = number;
+
+    const recordList = document.getElementById("world-records");
+    const detail = document.getElementById("world-detail");
+    const intro = document.querySelector(".world-introduction");
+    const ending = document.querySelector(".world-ending");
+
+    if (!recordList || !detail) return;
+
+    recordList.style.display = "none";
+    if (intro) intro.style.display = "none";
+    if (ending) ending.style.display = "none";
+
+    document.getElementById("world-detail-number").textContent =
+        "DOCUMENT " + number;
+
+    document.getElementById("world-detail-title").textContent =
+        data.title;
+
+    document.getElementById("world-detail-status").textContent =
+        data.status;
+
+    const body = document.getElementById("world-detail-body");
+    const passwordArea = document.getElementById("world-password");
+
+    // 一覧を開くたびに表示状態をリセット
+    body.innerHTML = "";
+    body.style.display = "none";
+
+    passwordArea.style.display = "none";
+
+    const input = document.getElementById("world-password-input");
+    const error = document.getElementById("world-password-error");
+
+    input.value = "";
+    error.textContent = "";
+
+    if (data.restricted) {
+
+        passwordArea.style.display = "block";
+
+    } else {
+
+        body.innerHTML = data.content;
+        body.style.display = "block";
+
+    }
+
+    detail.style.display = "block";
+
+    window.scrollTo({
+        top: detail.offsetTop - 30,
+        behavior: "smooth"
+    });
+
+}
+
+
+// パスコード認証
+function checkWorldPassword() {
+
+    const data = worldDocuments[currentWorldDocument];
+
+    if (!data || !data.restricted) return;
+
+    const input = document.getElementById("world-password-input");
+    const error = document.getElementById("world-password-error");
+
+    if (input.value === data.password) {
+
+        document.getElementById("world-password").style.display = "none";
+
+        const body = document.getElementById("world-detail-body");
+
+        body.innerHTML = data.content;
+        body.style.display = "block";
+
+    } else {
+
+        error.textContent = "認証に失敗しました。パスコードを確認してください。";
+        input.value = "";
+
+    }
+
+}
+
+
+// 一覧に戻る
+function closeWorldDocument() {
+
+    const recordList = document.getElementById("world-records");
+    const detail = document.getElementById("world-detail");
+    const intro = document.querySelector(".world-introduction");
+    const ending = document.querySelector(".world-ending");
+
+    if (!recordList || !detail) return;
+
+    detail.style.display = "none";
+    recordList.style.display = "grid";
+
+    if (intro) intro.style.display = "block";
+    if (ending) ending.style.display = "block";
+
+    currentWorldDocument = null;
+
+    document.getElementById("world-password-input").value = "";
+    document.getElementById("world-password-error").textContent = "";
+
+    window.scrollTo({
+        top: document.querySelector(".world-heading").offsetTop - 20,
+        behavior: "smooth"
     });
 
 }

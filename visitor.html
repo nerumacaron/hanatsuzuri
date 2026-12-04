@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>来館者の記録｜花綴りの審神者史</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span class="logo-small">ARCHIVE OF SANIWA</span>
+            <h1>花綴りの審神者史</h1>
+        </div>
+
+        <nav class="navigation">
+            <a href="index.html">TOP</a>
+            <a href="story.html">STORY</a>
+            <a href="character.html">CHARACTER</a>
+            <a href="world.html">WORLD</a>
+            <a href="special.html">SPECIAL</a>
+        </nav>
+    </header>
+
+    <main class="visitor-page">
+
+        <div class="special-heading">
+            <p class="hero-label">VISITOR'S ARCHIVE</p>
+            <h2>来館者の記録</h2>
+            <span>VISITOR'S RECORD</span>
+        </div>
+
+        <section class="special-introduction">
+            <p>ここを訪れたあなたへ。</p>
+            <p>
+                この史料館に収められた記録は、
+                いずれも誰かが生きた証です。
+            </p>
+            <p>
+                あなたがここを訪れたことも、
+                いつか小さな記録になるかもしれません。
+            </p>
+        </section>
+
+        <section class="visitor-form-section">
+
+            <h3>記録を残す</h3>
+
+            <p>
+                よろしければ、来館の証を残していってください。
+            </p>
+
+            <form id="visitorForm">
+
+                <label for="visitorName">来館者名（任意）</label>
+                <input
+                    type="text"
+                    id="visitorName"
+                    maxlength="30"
+                    placeholder="匿名でも構いません"
+                >
+
+                <label for="visitorExhibition">印象に残った展示</label>
+                <select id="visitorExhibition">
+                    <option value="">選択してください</option>
+                    <option value="審神者診断">審神者診断</option>
+                    <option value="企画展示">企画展示</option>
+                    <option value="人物資料">人物資料</option>
+                    <option value="世界観資料">世界観資料</option>
+                    <option value="その他">その他</option>
+                </select>
+
+                <label for="visitorMessage">あなたの記録</label>
+                <textarea
+                    id="visitorMessage"
+                    maxlength="1000"
+                    rows="7"
+                    required
+                    placeholder="この史料館を訪れて感じたことなど、ご自由にお書きください。"
+                ></textarea>
+
+                <p class="visitor-notice">
+                    ※投稿内容は管理者が確認した後、公開する場合があります。
+                    個人情報や他者の個人情報は記入しないでください。
+                </p>
+
+                <label class="visitor-consent">
+                    <input type="checkbox" id="visitorConsent" required>
+                    投稿内容が管理者による確認の対象となることに同意します。
+                </label>
+
+                <button type="submit" id="visitorSubmit">
+                    記録を送信する
+                </button>
+
+                <p id="visitorStatus" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+        <section class="visitor-records-section">
+    <h3>公開された記録</h3>
+    <p class="visitor-records-intro">
+        ここを訪れた方々が残した記録です。
+    </p>
+
+    <div id="visitorRecords">
+        <p class="visitor-records-status">
+            記録を読み込んでいます……
+        </p>
+    </div>
+</section>
+
+        <p class="special-ending">
+            あなたの歩む道にも、いつか花が咲きますように。
+        </p>
+
+        <p>
+            <a href="special.html">← 特別収蔵室へ戻る</a>
+        </p>
+
+    </main>
+
+    <footer>
+        <p>花綴りの審神者史</p>
+        <small>© HANATSUZURI ARCHIVE</small>
+    </footer>
+
+    <script>
+        const scriptURL = "https://script.google.com/macros/s/AKfycbxK6mnIxDJl8kddgt4oW5-RLNqEHj3tTXWzMWAWK6fawjiuKVaYLLC3ayDqoSaj4PFaoA/exec";
+
+        const form = document.getElementById("visitorForm");
+        const status = document.getElementById("visitorStatus");
+        const submitButton = document.getElementById("visitorSubmit");
+
+        form.addEventListener("submit", async function(event) {
+            event.preventDefault();
+
+            const name = document.getElementById("visitorName").value.trim();
+            const exhibition = document.getElementById("visitorExhibition").value;
+            const message = document.getElementById("visitorMessage").value.trim();
+            const consent = document.getElementById("visitorConsent").checked;
+
+            if (!message || !consent) {
+                status.textContent = "記録本文と同意の確認が必要です。";
+                return;
+            }
+
+            const data = {
+                name: name,
+                exhibition: exhibition,
+                message: message
+            };
+
+            submitButton.disabled = true;
+            status.textContent = "記録を送信しています……";
+
+            try {
+                await fetch(scriptURL, {
+                    method: "POST",
+                    mode: "no-cors",
+                    headers: {
+                        "Content-Type": "text/plain;charset=utf-8"
+                    },
+                    body: JSON.stringify(data)
+                });
+
+                status.textContent =
+                    "送信処理を行いました。記録は管理者の確認後に掲載されます。";
+
+                form.reset();
+
+            } catch (error) {
+                status.textContent =
+                    "送信できませんでした。時間をおいて再度お試しください。";
+            }
+
+            submitButton.disabled = false;
+        });
+        // 公開された来館者記録を読み込む
+function loadVisitorRecords() {
+    const container = document.getElementById("visitorRecords");
+    const callbackName = "visitorRecordsCallback";
+
+    window[callbackName] = function(data) {
+        delete window[callbackName];
+
+        if (!data || !data.success) {
+            container.textContent = "記録を読み込めませんでした。";
+            return;
+        }
+
+        if (!data.records || data.records.length === 0) {
+            container.textContent = "現在、公開されている記録はありません。";
+            return;
+        }
+
+        container.textContent = "";
+
+        data.records.forEach(function(record) {
+            const article = document.createElement("article");
+            article.className = "visitor-record";
+
+            const meta = document.createElement("p");
+            meta.className = "visitor-record-meta";
+            meta.textContent =
+                record.date + "　｜　" +
+                (record.exhibition || "展示未選択") + "　｜　" +
+                (record.name || "匿名");
+
+            const message = document.createElement("p");
+            message.className = "visitor-record-message";
+            message.textContent = record.message;
+
+            article.appendChild(meta);
+            article.appendChild(message);
+            container.appendChild(article);
+        });
+    };
+
+    const script = document.createElement("script");
+    script.src = scriptURL + "?callback=" + callbackName;
+
+    script.onerror = function() {
+        container.textContent = "記録を読み込めませんでした。";
+        delete window[callbackName];
+    };
+
+    document.body.appendChild(script);
+}
+
+loadVisitorRecords();
+    </script>
+
+</body>
+</html>
