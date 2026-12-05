@@ -221,207 +221,287 @@ function showResult(character) {
     `;
 
 }
+
 // ==============================
 // CHARACTER DATA
 // ==============================
 
 const characterRecords = {
 
-    // 四葩
+    // 001 四葩
     yohira: {
         number: "RECORD No.001",
         name: "四葩",
         reading: "YOHIRA",
-
         gender: "女性",
         affiliation: "審神者育成学校 5期生",
         initialSword: "加州清光",
-
-        chronology: [],
-
+        chronology: ["未定"],
         profile: "時間遡行軍の襲撃に巻き込まれた友人の死、そして同期の殉職を乗り越え、多くの審神者の師範となった人物。後輩たちの成長を見守り、その育成に携わった。",
-
         appearance: "記録なし",
-
         relationships: "彼女の刀である宗三左文字とは恋仲であったとされる。二人の間に生まれた子供も、審神者業に従事していた。",
-
         notes: "審神者名である「四葩」は、アジサイの別名である。もとは「四片」と表記され、平安時代末期の歌集『散木奇歌集』にも用例が見られる。俳句では夏の季語として用いられる。"
     },
 
-
-    // 空木
+    // 002 空木
     utsugi: {
         number: "RECORD No.002",
         name: "空木",
         reading: "UTSUGI",
-
         gender: "男性",
         affiliation: "審神者養成学校 5期生",
         initialSword: "蜂須賀虎徹",
-
-        chronology: [],
-
+        chronology: [
+            "2220年：審神者養成学校入学",
+            "2224年：審神者業に従事",
+            "2234年：殉職"
+        ],
         profile: "霊力が不安定な特異体質を持ち、試験的に審神者業に従事していた人物。霊力の暴走を起こす危険性があったとされる。本丸襲撃に遭い、命を落とした。",
-
         appearance: "常に顔を布で覆っていたようだ。",
-
         relationships: "18代目審神者・姫紫の実兄。同田貫正国とは深い絆で結ばれていたようだ。",
-
         notes: "審神者名である「空木」は、幹や枝の内部が空洞になっていることに由来する落葉低木の名である。初夏に白い花を咲かせ、別名「卯の花」としても親しまれる。"
     },
 
-
-    // 波斯
+    // 003 波斯
     hashi: {
         number: "RECORD No.003",
         name: "波斯",
         reading: "HASHI",
-
         gender: "男性",
         affiliation: "審神者育成学校 5期生",
         initialSword: "陸奥守吉行",
-
-        chronology: [],
-
+        chronology: ["未定"],
         profile: "霊力を利用した形代を用い、審神者自らも戦場に立った人物。同じ5期生であった空木の殉職後は、特に戦場へ赴く回数が増えたとされる。最期は自身の刀剣男士である陸奥守吉行によって殺害された。",
-
         appearance: "記録なし",
-
         relationships: "初期刀は陸奥守吉行。陸奥守吉行との間には特別な関係があったとされる。殉職後、陸奥守吉行は政府から刀解処分を命じられた。",
-
         notes: "審神者名は「波斯菊」に由来すると見られる。波斯菊は北アメリカ原産のキク科ハルシャギク属の一年草。「波斯（ハルシャ）」はペルシャを指す漢字であり、明治初期に観賞用として日本へ渡来したとされる。"
     },
 
-
-    // 珊瑚
+    // 004 珊瑚
     sango: {
         number: "RECORD No.004",
         name: "珊瑚",
         reading: "SANGO",
-
         gender: "女性",
         affiliation: "審神者養成学校 12期生",
         initialSword: "記録なし",
-
-        chronology: [],
-
+        chronology: ["未定"],
         profile: "幼少期から5期生・波斯の保護のもとで育ち、幼いうちから審神者育成学校に通っていた。波斯の殉職後は、彼が遺した本丸を引き継いだ。",
-
         appearance: "記録なし",
-
         relationships: "波斯に保護され、親のようであり兄のようでもある存在として慕っていた。",
-
         notes: "その他の資料は現在整理中。"
     },
 
-
-    // 青瑪
+    // 005 青瑪
     seima: {
         number: "RECORD No.005",
         name: "青瑪",
         reading: "SEIBA",
-
         gender: "女性",
         affiliation: "審神者養成学校 14期生",
         initialSword: "山姥切国広",
-
-        chronology: [],
-
+        chronology: ["未定"],
         profile: "在学時から生徒会長として慕われ、審神者となってからも穏やかに本丸を運営していた人物。寺院に関わる家系の出身である。",
-
         appearance: "記録なし",
-
         relationships: "数珠丸恒次と生涯を共にしたとされる。",
-
         notes: "審神者名である「青瑪」は、瑪瑙（アゲート）のうち、青色や緑色を示す天然石を指す。瑪瑙は微細な石英の結晶が集まってできた鉱物である。"
     },
 
-
-    // 待雪
+    // 006 待雪
     matsuyuki: {
         number: "RECORD No.006",
         name: "待雪",
         reading: "MATSUYUKI",
-
         gender: "記録なし",
         affiliation: "審神者養成学校 14期生（推定）",
         initialSword: "記録なし",
-
-        chronology: [],
-
+        chronology: ["記録なし"],
         profile: "彼女に関する記述は少なく、公的な資料は政府には存在しない。",
-
         appearance: "記録なし",
-
         relationships: "記録なし",
-
         notes: "審神者名である「待雪」は、主にヒガンバナ科ガランサス属の球根植物、別名スノードロップを指す言葉である。冬の終わりから早春にかけて、白い花を下向きに咲かせる。"
     },
 
-
-    // 姫紫
+    // 007 姫紫
     himemurasaki: {
         number: "RECORD No.007",
         name: "姫紫",
         reading: "HIMEMURASAKI",
-
         gender: "女性",
         affiliation: "審神者養成学校 15期生",
         initialSword: "歌仙兼定",
-
-        chronology: [],
-
+        chronology: [
+            "2230年：審神者養成学校入学",
+            "2233年：審神者業に従事"
+        ],
         profile: "政府管轄の孤児院で育った人物。霊力の暴走時に適切な対処ができるよう、試験的な運用を想定した教育を受けていた。15期生の中では群を抜く才覚を持っていたとされる。",
-
         appearance: "記録なし",
-
         relationships: "同じく審神者業に従事していた空木の実妹。兄の殉職後は、彼の本丸に所属していた一部の刀剣男士を保護下に置き、活動を支えていた。",
-
         notes: "審神者名である「姫紫」は、主に勿忘草の別名として使われる言葉である。また、類似した花として、春先に小さな十字形の花をつける「姫紫花菜」などが挙げられる。"
     },
 
-
-    // 沙華
+    // 008 沙華
     sage: {
         number: "RECORD No.008",
         name: "沙華",
         reading: "SYAGE",
-
         gender: "女性",
         affiliation: "審神者養成学校 15期生",
         initialSword: "加州清光",
-
-        chronology: [],
-
+        chronology: ["未定"],
         profile: "在学時は成績不振な生徒であったが、本丸での体験記や他の審神者の記録など、審神者に関する歴史書を数多く遺した人物。神隠しについての論文も残されている。",
-
         appearance: "記録なし",
-
         relationships: "加州清光を心の拠り所としていた。",
-
         notes: "審神者名である「沙華」は、彼岸花の別名「曼珠沙華」を構成する言葉であると推測される。"
     },
 
-
-    // 曙
-    akebono: {
+    // 009 澪朧
+    mioro: {
         number: "RECORD No.009",
+        name: "澪朧",
+        reading: "MIORO",
+        gender: "未定",
+        affiliation: "未定",
+        initialSword: "未定",
+        chronology: ["未定"],
+        profile: "現在、公開できる情報が不足しています。",
+        appearance: "未定",
+        relationships: "未定",
+        notes: "未定"
+    },
+
+    // 010 子燕
+    shien: {
+        number: "RECORD No.010",
+        name: "子燕",
+        reading: "SHIEN",
+        gender: "未定",
+        affiliation: "未定",
+        initialSword: "未定",
+        chronology: ["未定"],
+        profile: "現在、公開できる情報が不足しています。",
+        appearance: "未定",
+        relationships: "未定",
+        notes: "未定"
+    },
+
+    // 011 子紫
+    shiran: {
+        number: "RECORD No.011",
+        name: "子紫",
+        reading: "SHIRAN",
+        gender: "未定",
+        affiliation: "未定",
+        initialSword: "未定",
+        chronology: ["未定"],
+        profile: "現在、公開できる情報が不足しています。",
+        appearance: "未定",
+        relationships: "未定",
+        notes: "未定"
+    },
+
+    // 012 ？？？
+    unknown: {
+        number: "RECORD No.012",
+        name: "？？？",
+        reading: "未定",
+        gender: "未定",
+        affiliation: "未定",
+        initialSword: "未定",
+        chronology: ["未定"],
+        profile: "現在、公開できる情報が不足しています。",
+        appearance: "未定",
+        relationships: "未定",
+        notes: "未定"
+    },
+
+    // 013 暁
+    akira: {
+        number: "RECORD No.013",
+        name: "暁",
+        reading: "AKIRA",
+        gender: "男性",
+        affiliation: "時の政府にスカウトされ、20歳で審神者に任命",
+        initialSword: "加州清光",
+        chronology: [
+            "20歳：審神者に任命",
+            "25歳：本丸襲撃に遭い、初期刀とともに本丸が全廃",
+            "本丸襲撃後：三日月宗近に救われ、政府へ到達",
+            "その後：曙から禁呪を学ぶ",
+            "最期：禁呪を使用し、身体は砂のように溶けた"
+        ],
+        profile: "陰陽道において期待される家系に生まれた人物。家の力が弱まったことで、長男として周囲から重圧を受けていたとされる。根は優しく、明や妹の澪との関わりもあり、性格が歪むことはなかった。本丸襲撃後は明るい一面を押さえ込むようになった。",
+        appearance: "未定",
+        relationships: "三日月宗近を伴侶としていた。明および澪とは幼少期からの交流がある。妹の澪は、暁の死後に後継人となった。",
+        notes: "刀剣男士たちを月のように静かに見守っていたとされる。一振り一振りに護符を封じたお守りを持たせていた。また、他の審神者との交流も欠かさなかった。"
+    },
+
+    // 014 澪
+    mio: {
+        number: "RECORD No.014",
+        name: "澪",
+        reading: "MIO",
+        gender: "女性",
+        affiliation: "未定",
+        initialSword: "加州清光",
+        chronology: [
+            "暁の死後：後継人となる",
+            "最期が近づいた頃：一期一振によって神隠しに遭う"
+        ],
+        profile: "穏やかで物静か、誰にでも優しい人物。少し世間知らずなところがある一方、内面には芯の強さを持つ。一度大切だと決めたことは簡単に手放さず、悲しいことがあっても優しさを忘れなかった。心を許した相手には甘えん坊な一面もあったとされる。",
+        appearance: "未定",
+        relationships: "暁の実妹であり、明に憧れていた。伴侶は一期一振。最期が近づいた際、一期一振によって神隠しに遭ったとされる。",
+        notes: "生まれながらにして、夢や幻影を通じて未来の断片を見る「天視」の能力を持っていた。能力の使用には身体的な負担が伴い、疲労や頭痛を引き起こす。大切な人の未来だけは見ることができなかった。本人に関する史料は少ない。"
+    },
+
+    // 015 明
+    mei: {
+        number: "RECORD No.015",
+        name: "明",
+        reading: "MEI",
+        gender: "女性",
+        affiliation: "時の政府職員を経て審神者に任命",
+        initialSword: "歌仙兼定",
+        chronology: [
+            "18歳：時の政府にスカウトされる",
+            "18〜20歳：政府職員として刀剣男士の研究に従事",
+            "20歳：審神者に転職",
+            "23歳時点：暁28歳、澪18歳"
+        ],
+        profile: "本丸の刀剣男士を家族のように思い、笑顔で皆を照らす人物。「太陽の審神者」とも形容される。陽気でフレンドリーな性格で、審神者として模範的な姿を見せていた。",
+        appearance: "未定",
+        relationships: "暁および澪とは幼少期からの幼馴染。刀剣男士一振りずつをイメージしたお守りを持たせていた。",
+        notes: "現代にひっそりと現存していた陰陽道を継ぐ家系の当主として生まれた。公務の外では愛読家としての一面もあったとされる。"
+    },
+
+    // 016 曙
+    akebono: {
+        number: "RECORD No.016",
         name: "曙",
         reading: "AKEBONO",
-
         gender: "女性",
         affiliation: "政府所属研究員",
         initialSword: "該当なし",
-
-        chronology: [],
-
+        chronology: ["未定"],
         profile: "審神者や刀剣男士に関連する研究を行っていた研究員。研究を通じて、審神者および政府の技術の進歩に貢献した。",
-
         appearance: "記録なし",
-
         relationships: "記録なし",
-
         notes: "曙とは、日の出直前に東の空がほんのりと赤く染まり、夜が明け始める頃を指す言葉である。平安時代中期に清少納言が著した随筆『枕草子』の冒頭にも用いられている。"
+    },
+
+    // 017 宵
+    yoi: {
+        number: "RECORD No.017",
+        name: "宵",
+        reading: "YOI",
+        gender: "未定",
+        affiliation: "時の政府職員",
+        initialSword: "該当なし",
+        chronology: ["未定"],
+        profile: "現在、公開できる情報が不足しています。",
+        appearance: "未定",
+        relationships: "曙の配下にあたる政府職員。",
+        notes: "未定"
     }
 
 };
