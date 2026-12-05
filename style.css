@@ -1670,3 +1670,337 @@ body.modal-open {
     }
 
 }
+/* ==============================
+   ARCHIVE MODE SWITCH
+============================== */
+
+.archive-mode {
+    text-align: center;
+    margin: 40px auto 60px;
+}
+
+.archive-mode-label {
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    color: #a18b70;
+    margin-bottom: 16px;
+}
+
+.archive-mode-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.archive-mode-button {
+    padding: 12px 28px;
+    border: 1px solid #b8aa98;
+    background: transparent;
+    color: #746858;
+    font-family: inherit;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.archive-mode-button:hover {
+    background: #eee9df;
+}
+
+.archive-mode-button.active {
+    background: #66594b;
+    border-color: #66594b;
+    color: #fff;
+}
+
+.archive-mode-description {
+    margin-top: 18px;
+    font-size: 12px;
+    color: #8c8174;
+    letter-spacing: 0.05em;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+    .archive-mode-buttons {
+        gap: 8px;
+    }
+
+    .archive-mode-button {
+        padding: 11px 16px;
+        font-size: 12px;
+    }
+}
+/* ==============================
+   GOVERNMENT AUTHENTICATION
+============================== */
+
+.auth-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.auth-modal.active {
+    display: flex;
+}
+
+.auth-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(25, 23, 20, 0.78);
+    backdrop-filter: blur(4px);
+}
+
+.auth-box {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 430px;
+    padding: 45px 35px;
+    background: #f8f6f0;
+    color: #39352f;
+    text-align: center;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+}
+
+.auth-label {
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    color: #9b8061;
+    margin-bottom: 22px;
+}
+
+.auth-box h2 {
+    font-size: 22px;
+    font-weight: normal;
+    letter-spacing: 0.12em;
+    margin-bottom: 18px;
+}
+
+.auth-description {
+    font-size: 12px;
+    line-height: 2;
+    color: #81786e;
+    margin-bottom: 30px;
+}
+
+.auth-box form {
+    text-align: left;
+}
+
+.auth-box label {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: #81715e;
+    margin-bottom: 10px;
+}
+
+.auth-box input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #c9bda9;
+    background: #fff;
+    color: #39352f;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.auth-box input:focus {
+    border-color: #76624d;
+}
+
+.auth-error {
+    display: none;
+    color: #a34c43;
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+.auth-error.visible {
+    display: block;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.auth-buttons button {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #766957;
+    background: transparent;
+    color: #66594b;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-buttons button:last-child {
+    background: #66594b;
+    color: #fff;
+}
+
+.auth-buttons button:hover {
+    opacity: 0.75;
+}
+
+.auth-footer {
+    margin-top: 30px;
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    color: #aaa092;
+}
+
+@media (max-width: 600px) {
+    .auth-box {
+        padding: 35px 25px;
+    }
+
+    .auth-box h2 {
+        font-size: 19px;
+    }
+}
+/* ==============================
+   CHARACTER ARCHIVE MODE
+============================== */
+
+/* 公開・政府内部の切替 */
+
+.character-mode-switch {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 35px 0 30px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #e5dfd4;
+}
+
+.character-mode-button {
+    padding: 10px 25px;
+    border: 1px solid #c9bda9;
+    background: transparent;
+    color: #746858;
+    font-family: inherit;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.character-mode-button:hover {
+    background: #eee9df;
+}
+
+.character-mode-button.active {
+    background: #66594b;
+    border-color: #66594b;
+    color: #fff;
+}
+
+/* 政府内部資料の画面 */
+
+.character-modal-content.government-mode {
+    background: #292b2d;
+    color: #d9d5ca;
+    border: 1px solid #77705e;
+}
+
+.government-mode .character-modal-label {
+    color: #b9a477;
+}
+
+.government-mode .record-number {
+    color: #b9a477;
+}
+
+.government-mode .character-reading {
+    color: #aaa18f;
+}
+
+.government-mode .modal-section {
+    border-color: rgba(185, 164, 119, 0.3);
+}
+
+.government-mode .modal-section h3 {
+    color: #c1aa78;
+}
+
+.government-mode .modal-section p {
+    color: #d9d5ca;
+}
+
+.government-mode .character-modal-close {
+    color: #c5b995;
+}
+
+.government-mode .character-modal-bottom-close {
+    border-color: #9b8a65;
+    color: #d9d5ca;
+}
+
+.government-mode .character-modal-bottom-close:hover {
+    background: #b9a477;
+    color: #292b2d;
+}
+
+/* 政府内部資料の注意表示 */
+
+.government-notice {
+    margin: 25px 0;
+    padding: 13px 18px;
+    border: 1px solid rgba(185, 164, 119, 0.45);
+    color: #c1aa78;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-align: center;
+}
+
+.government-status {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 4px 12px;
+    border: 1px solid #9b8a65;
+    color: #c1aa78;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+}
+
+/* 内部資料が未登録の場合 */
+
+.government-empty {
+    padding: 45px 15px;
+    text-align: center;
+    color: #aaa18f;
+    font-size: 13px;
+    letter-spacing: 0.1em;
+    line-height: 2.5;
+}
+
+/* スマートフォン対応 */
+
+@media (max-width: 600px) {
+    .character-mode-switch {
+        gap: 8px;
+    }
+
+    .character-mode-button {
+        padding: 10px 15px;
+        font-size: 11px;
+    }
+
+    .government-notice {
+        font-size: 10px;
+        padding: 12px;
+    }
+}

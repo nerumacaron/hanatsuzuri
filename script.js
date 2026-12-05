@@ -234,7 +234,7 @@ const characterRecords = {
         name: "四葩",
         reading: "YOHIRA",
         gender: "女性",
-        affiliation: "審神者育成学校 5期生",
+        affiliation: "時の政府 審神者 代目(審神者育成学校 5期生)",
         initialSword: "加州清光",
         chronology: ["未定"],
         profile: "時間遡行軍の襲撃に巻き込まれた友人の死、そして同期の殉職を乗り越え、多くの審神者の師範となった人物。後輩たちの成長を見守り、その育成に携わった。",
@@ -249,7 +249,7 @@ const characterRecords = {
         name: "空木",
         reading: "UTSUGI",
         gender: "男性",
-        affiliation: "審神者養成学校 5期生",
+        affiliation: "時の政府 審神者 代目（審神者養成学校 5期生）",
         initialSword: "蜂須賀虎徹",
         chronology: [
             "2220年：審神者養成学校入学",
@@ -268,7 +268,7 @@ const characterRecords = {
         name: "波斯",
         reading: "HASHI",
         gender: "男性",
-        affiliation: "審神者育成学校 5期生",
+        affiliation: "時の政府 審神者 代目（審神者育成学校 5期生）",
         initialSword: "陸奥守吉行",
         chronology: ["未定"],
         profile: "霊力を利用した形代を用い、審神者自らも戦場に立った人物。同じ5期生であった空木の殉職後は、特に戦場へ赴く回数が増えたとされる。最期は自身の刀剣男士である陸奥守吉行によって殺害された。",
@@ -283,7 +283,7 @@ const characterRecords = {
         name: "珊瑚",
         reading: "SANGO",
         gender: "女性",
-        affiliation: "審神者養成学校 12期生",
+        affiliation: "時の政府 審神者 代目(審神者養成学校 12期生",
         initialSword: "記録なし",
         chronology: ["未定"],
         profile: "幼少期から5期生・波斯の保護のもとで育ち、幼いうちから審神者育成学校に通っていた。波斯の殉職後は、彼が遺した本丸を引き継いだ。",
@@ -298,7 +298,7 @@ const characterRecords = {
         name: "青瑪",
         reading: "SEIBA",
         gender: "女性",
-        affiliation: "審神者養成学校 14期生",
+        affiliation: "時の政府 審神者 代目(審神者養成学校 14期生)",
         initialSword: "山姥切国広",
         chronology: ["未定"],
         profile: "在学時から生徒会長として慕われ、審神者となってからも穏やかに本丸を運営していた人物。寺院に関わる家系の出身である。",
@@ -328,7 +328,7 @@ const characterRecords = {
         name: "姫紫",
         reading: "HIMEMURASAKI",
         gender: "女性",
-        affiliation: "審神者養成学校 15期生",
+        affiliation: "時の政府 審神者 代目(審神者養成学校 15期生)",
         initialSword: "歌仙兼定",
         chronology: [
             "2230年：審神者養成学校入学",
@@ -346,7 +346,7 @@ const characterRecords = {
         name: "沙華",
         reading: "SYAGE",
         gender: "女性",
-        affiliation: "審神者養成学校 15期生",
+        affiliation: "時の政府 審神者 代目(審神者養成学校 15期生)",
         initialSword: "加州清光",
         chronology: ["未定"],
         profile: "在学時は成績不振な生徒であったが、本丸での体験記や他の審神者の記録など、審神者に関する歴史書を数多く遺した人物。神隠しについての論文も残されている。",
@@ -361,7 +361,7 @@ const characterRecords = {
         name: "澪朧",
         reading: "MIORO",
         gender: "未定",
-        affiliation: "未定",
+        affiliation: "時の政府 審神者 代目",
         initialSword: "未定",
         chronology: ["未定"],
         profile: "現在、公開できる情報が不足しています。",
@@ -376,7 +376,7 @@ const characterRecords = {
         name: "子燕",
         reading: "SHIEN",
         gender: "未定",
-        affiliation: "未定",
+        affiliation: "時の政府 審神者 代目",
         initialSword: "未定",
         chronology: ["未定"],
         profile: "現在、公開できる情報が不足しています。",
@@ -391,7 +391,7 @@ const characterRecords = {
         name: "子紫",
         reading: "SHIRAN",
         gender: "未定",
-        affiliation: "未定",
+        affiliation: "時の政府 審神者 代目",
         initialSword: "未定",
         chronology: ["未定"],
         profile: "現在、公開できる情報が不足しています。",
@@ -406,7 +406,7 @@ const characterRecords = {
         name: "？？？",
         reading: "未定",
         gender: "未定",
-        affiliation: "未定",
+        affiliation: "時の政府 審神者 代目",
         initialSword: "未定",
         chronology: ["未定"],
         profile: "現在、公開できる情報が不足しています。",
@@ -421,7 +421,7 @@ const characterRecords = {
         name: "暁",
         reading: "AKIRA",
         gender: "男性",
-        affiliation: "時の政府にスカウトされ、20歳で審神者に任命",
+        affiliation: "時の政府 審神者 代目",
         initialSword: "加州清光",
         chronology: [
             "20歳：審神者に任命",
@@ -442,11 +442,11 @@ const characterRecords = {
         name: "澪",
         reading: "MIO",
         gender: "女性",
-        affiliation: "未定",
+        affiliation: "時の政府 審神者 代目",
         initialSword: "加州清光",
         chronology: [
             "暁の死後：後継人となる",
-            "最期が近づいた頃：一期一振によって神隠しに遭う"
+            "その後消息不明"
         ],
         profile: "穏やかで物静か、誰にでも優しい人物。少し世間知らずなところがある一方、内面には芯の強さを持つ。一度大切だと決めたことは簡単に手放さず、悲しいことがあっても優しさを忘れなかった。心を許した相手には甘えん坊な一面もあったとされる。",
         appearance: "未定",
@@ -460,7 +460,7 @@ const characterRecords = {
         name: "明",
         reading: "MEI",
         gender: "女性",
-        affiliation: "時の政府職員を経て審神者に任命",
+        affiliation: "元時の政府研究者 時の政府 審神者 代目",
         initialSword: "歌仙兼定",
         chronology: [
             "18歳：時の政府にスカウトされる",
@@ -507,6 +507,155 @@ const characterRecords = {
 };
 
 
+
+// ==============================
+// GOVERNMENT ARCHIVE DATA
+// ==============================
+
+// 政府が保有する人物情報
+const GOVERNMENT_PASSWORD = "MONOGATARI";
+
+const governmentRecords = {
+
+    // 001 四葩
+    yohira: {
+        summary: "政府内部資料を閲覧できます。",
+        trueName: "紫堂 葵（しどう あおい）",
+        birthDate: "2205年",
+        other: "記載なし"
+    },
+
+    // 002 空木
+    utsugi: {
+        summary: "政府内部資料を閲覧できます。",
+        trueName: "黎苑 庵（れいえん いおり）",
+        birthDate: "1☓☓☓年",
+        other: "過去の時代からの実験協力者。姫紫（緒環緋菜）との血縁関係は無い。記憶操作により当人たちは血縁関係にあると認識をしている。"
+    },
+
+    // 003 波斯
+    hashi: {
+        summary: "政府内部資料を閲覧できます。",
+        trueName: "？？？",
+        birthDate: "2208年",
+        other: "記載なし"
+    },
+
+    // 004 珊瑚
+    sango: {
+        summary: "政府内部資料を閲覧できます。",
+        trueName: "？？？",
+        birthDate: "？？？",
+        other: "出自が不明。"
+    },
+
+    // 005 青瑪
+    seima: {
+        summary: "政府内部資料を閲覧できます。",
+        trueName: "？？？",
+        birthDate: "？？？",
+        other: "記載なし"
+    },
+
+    // 006 待雪
+    matsuyuki: {
+        summary: "政府内部資料を閲覧できます。",
+        trueName: "？？？",
+        birthDate: "？？？",
+        other: "？？？"
+    },
+
+    // 007 姫紫
+    himemurasaki: {
+        summary: "政府内部資料を閲覧できます。",
+        trueName: "緒環 緋菜（おだまき ひな）",
+        birthDate: "2215年6月2日",
+        other: "空木（黎苑庵）との血縁関係は無い。記憶操作により当人たちは血縁関係にあると認識をしている。"
+    },
+
+    // 008 沙華
+    sage: {
+        summary: "政府内部資料を閲覧できます。",
+        trueName: "菅野 沙記（すがの さき）",
+        birthDate: "2214年9月20日",
+        other: "研究者・曙（菅野美玲）の実娘。当人は実母のことを叔母だと認識している。"
+    },
+
+    // 009 澪朧
+    mioro: {
+        summary: "政府内部資料を閲覧できます。",
+        trueName: "？？？",
+        birthDate: "？？？",
+        other: "？？？"
+    },
+
+    // 010 子燕
+    shien: {
+        summary: "政府内部資料を閲覧できます。",
+        trueName: "？？？",
+        birthDate: "？？？",
+        other: "？？？"
+    },
+
+    // 011 子紫
+    shiran: {
+        summary: "政府内部資料を閲覧できます。",
+        trueName: "？？？",
+        birthDate: "？？？",
+        other: "？？？"
+    },
+
+    // 012 ？？？
+    unknown: {
+        summary: "政府内部資料を閲覧できます。",
+        trueName: "？？？",
+        birthDate: "？？？",
+        other: "？？？"
+    },
+
+    // 013 暁
+    akira: {
+        summary: "政府内部資料を閲覧できます。",
+        trueName: "加茂 ？？？（かも ？？？）",
+        birthDate: "？？？",
+        other: "？？？"
+    },
+
+    // 014 澪
+    mio: {
+        summary: "政府内部資料を閲覧できます。",
+        trueName: "加茂 ？？？（かも ？？？）",
+        birthDate: "？？？",
+        other: "？？？"
+    },
+
+    // 015 明
+    mei: {
+        summary: "政府内部資料を閲覧できます。",
+        trueName: "土御門 ？？？（つちみかど ？？？）",
+        birthDate: "？？？",
+        other: "？？？"
+    },
+
+    // 016 曙
+    akebono: {
+        summary: "政府内部資料を閲覧できます。",
+        trueName: "菅野 美玲（すがの みれい）",
+        birthDate: "？？？",
+        other: "沙華（菅野沙記）の実母。本人はその事実を認めようとはしない。"
+    },
+
+    // 017 宵
+    yoi: {
+        summary: "政府内部資料を閲覧できます。",
+        trueName: "？？？",
+        birthDate: "？？？",
+        other: "時の政府所属ではない。"
+    }
+
+};
+
+
 // ==============================
 // CHARACTER DETAIL
 // ==============================
@@ -519,31 +668,147 @@ if (characterModal) {
     const modalNumber = document.getElementById("modal-number");
     const modalName = document.getElementById("modal-name");
     const modalReading = document.getElementById("modal-reading");
+    const modalLabel = document.querySelector(".character-modal-label");
 
-    // 詳細画面を開く
-    function openCharacterRecord(id) {
+    // ページ全体の閲覧モード切替
+    const personalButton = document.getElementById("personal-mode");
+    const governmentButton = document.getElementById("government-mode");
+    const modeDescription = document.getElementById("archive-mode-description");
 
-        const data = characterRecords[id];
+    // 人物詳細内の閲覧モード切替
+    const characterPersonalButton = document.getElementById("character-personal-mode");
+    const characterGovernmentButton = document.getElementById("character-government-mode");
 
-        if (!data) {
+    // 政府認証画面
+    const authModal = document.getElementById("government-auth-modal");
+    const authForm = document.getElementById("government-auth-form");
+    const authInput = document.getElementById("government-password");
+    const authError = document.getElementById("auth-error");
+    const authCancel = document.getElementById("auth-cancel");
+    const authOverlay = document.getElementById("auth-overlay");
+
+    const modalContent = characterModal.querySelector(".character-modal-content");
+
+    // 認証状態
+    let governmentAuthenticated = false;
+
+    // 認証後に実行する処理
+    let authPurpose = null;
+
+    // 現在の閲覧モード
+    let currentArchiveMode = "personal";
+    let currentCharacterMode = "personal";
+
+    // 現在開いている人物
+    let currentCharacterId = null;
+
+
+    // 人物カードの公開資料説明文を保存
+    document.querySelectorAll(".character-card").forEach(card => {
+
+        const description = card.querySelector(".character-description");
+
+        if (description) {
+            card.dataset.personalDescription = description.textContent.trim();
+        }
+
+    });
+
+
+    // ==============================
+    // 人物詳細の表示
+    // ==============================
+
+    function renderCharacterRecord(id) {
+
+        const personalData = characterRecords[id];
+
+        if (!personalData) {
             console.error("該当する人物データがありません:", id);
             return;
         }
 
-        modalNumber.textContent = data.number;
-        modalName.textContent = data.name;
-        modalReading.textContent = data.reading;
+        const isPersonal = currentCharacterMode === "personal";
+        const governmentData = governmentRecords[id];
 
-        const chronologyHTML = data.chronology.length
-            ? data.chronology.map(item => `<p>${item}</p>`).join("")
+        modalNumber.textContent = personalData.number;
+        modalName.textContent = personalData.name;
+        modalReading.textContent = personalData.reading;
+
+        modalLabel.textContent = isPersonal
+            ? "PERSONAL ARCHIVE"
+            : "GOVERNMENT ARCHIVE";
+
+        // 詳細画面のボタン表示
+        characterPersonalButton.classList.toggle("active", isPersonal);
+        characterGovernmentButton.classList.toggle("active", !isPersonal);
+
+        // 政府資料の場合は暗い配色に変更
+        modalContent.classList.toggle("government-mode", !isPersonal);
+
+
+        // ==============================
+        // 政府内部資料
+        // ==============================
+
+        if (!isPersonal) {
+
+            if (!governmentData) {
+
+                modalBody.innerHTML = `
+                    <div class="government-empty">
+                        内部資料は現在整理中です。
+                    </div>
+                `;
+
+                return;
+            }
+
+            modalBody.innerHTML = `
+                <div class="government-notice">
+                    GOVERNMENT CONFIDENTIAL
+                    <br>
+                    UNAUTHORIZED DISCLOSURE PROHIBITED
+                </div>
+
+                <span class="government-status">
+                    INTERNAL RECORD
+                </span>
+
+                <section class="modal-section">
+                    <h3>真名</h3>
+                    <p>${governmentData.trueName}</p>
+                </section>
+
+                <section class="modal-section">
+                    <h3>生年月日</h3>
+                    <p>${governmentData.birthDate}</p>
+                </section>
+
+                <section class="modal-section">
+                    <h3>その他</h3>
+                    <p>${governmentData.other}</p>
+                </section>
+            `;
+
+            return;
+        }
+
+
+        // ==============================
+        // 一般公開資料
+        // ==============================
+
+        const chronologyHTML = personalData.chronology?.length
+            ? personalData.chronology.map(item => `<p>${item}</p>`).join("")
             : "<p>記録なし</p>";
 
         modalBody.innerHTML = `
             <section class="modal-section">
                 <h3>基本情報</h3>
-                <p>性別：${data.gender}</p>
-                <p>所属：${data.affiliation}</p>
-                <p>初期刀：${data.initialSword}</p>
+                <p>性別：${personalData.gender || "記録なし"}</p>
+                <p>所属：${personalData.affiliation || "記録なし"}</p>
+                <p>初期刀：${personalData.initialSword || "記録なし"}</p>
             </section>
 
             <section class="modal-section">
@@ -553,46 +818,291 @@ if (characterModal) {
 
             <section class="modal-section">
                 <h3>人物概要</h3>
-                <p>${data.profile}</p>
+                <p>${personalData.profile || "記録なし"}</p>
             </section>
 
             <section class="modal-section">
                 <h3>容姿・特徴</h3>
-                <p>${data.appearance}</p>
+                <p>${personalData.appearance || "記録なし"}</p>
             </section>
 
             <section class="modal-section">
                 <h3>関係人物・刀剣男士</h3>
-                <p>${data.relationships}</p>
+                <p>${personalData.relationships || "記録なし"}</p>
             </section>
 
             <section class="modal-section">
                 <h3>備考・関連資料</h3>
-                <p>${data.notes}</p>
+                <p>${personalData.notes || "記録なし"}</p>
             </section>
         `;
+
+    }
+
+
+    // ==============================
+    // 人物詳細の閲覧モード切替
+    // ==============================
+
+    function switchCharacterMode(mode) {
+
+        currentCharacterMode = mode;
+
+        renderCharacterRecord(currentCharacterId);
+
+    }
+
+
+    // ==============================
+    // 人物詳細を開く・閉じる
+    // ==============================
+
+    function openCharacterRecord(id) {
+
+        currentCharacterId = id;
+
+        // ページ全体の閲覧モードに合わせる
+        currentCharacterMode = currentArchiveMode;
+
+        renderCharacterRecord(id);
 
         characterModal.classList.add("active");
         characterModal.setAttribute("aria-hidden", "false");
         document.body.classList.add("modal-open");
+
     }
 
-    // 一覧のリンクをクリックしたとき
+
+    function closeCharacterRecord() {
+
+        characterModal.classList.remove("active");
+        characterModal.setAttribute("aria-hidden", "true");
+        document.body.classList.remove("modal-open");
+
+        currentCharacterId = null;
+
+    }
+
+
+    // ==============================
+    // ページ全体の閲覧モード切替
+    // ==============================
+
+    function switchArchiveMode(mode) {
+
+        currentArchiveMode = mode;
+
+        const isPersonal = mode === "personal";
+
+        personalButton.classList.toggle("active", isPersonal);
+        governmentButton.classList.toggle("active", !isPersonal);
+
+        modeDescription.textContent = isPersonal
+            ? "先代の審神者が収集し、記録した審神者たちの資料。"
+            : "時の政府が保有する審神者および関係者の公的資料。";
+
+
+        // 人物カードの説明文を切り替える
+        document.querySelectorAll(".character-card").forEach(card => {
+
+            const link = card.querySelector(".character-link");
+            const description = card.querySelector(".character-description");
+
+            if (!link || !description) return;
+
+            const id = link.dataset.character;
+
+            if (isPersonal) {
+
+                description.textContent = card.dataset.personalDescription;
+                link.textContent = "記録を閲覧する →";
+
+            } else {
+
+                const governmentData = governmentRecords[id];
+
+                description.textContent = governmentData?.summary
+                    || "政府保有情報は現在公開されていません。";
+
+                link.textContent = "政府資料を閲覧する →";
+
+            }
+
+        });
+
+
+        // 詳細画面を開いている場合も切り替える
+        if (currentCharacterId) {
+
+            currentCharacterMode = mode;
+            renderCharacterRecord(currentCharacterId);
+
+        }
+
+    }
+
+
+    // ==============================
+    // GOVERNMENT AUTHENTICATION
+    // ==============================
+
+    // 認証画面を開く
+    function openAuthModal(purpose) {
+
+        if (!authModal || !authInput || !authError) return;
+
+        authPurpose = purpose;
+
+        authModal.classList.add("active");
+        authModal.setAttribute("aria-hidden", "false");
+
+        authInput.value = "";
+        authError.classList.remove("visible");
+
+        authInput.focus();
+
+    }
+
+
+    // 認証画面を閉じる
+    function closeAuthModal() {
+
+        if (!authModal) return;
+
+        authModal.classList.remove("active");
+        authModal.setAttribute("aria-hidden", "true");
+
+        authInput.value = "";
+        authError.classList.remove("visible");
+
+    }
+
+
+    // ==============================
+    // ページ全体の閲覧モードボタン
+    // ==============================
+
+    if (personalButton && governmentButton) {
+
+        personalButton.addEventListener("click", () => {
+            switchArchiveMode("personal");
+        });
+
+
+        governmentButton.addEventListener("click", () => {
+
+            if (governmentAuthenticated) {
+                switchArchiveMode("government");
+                return;
+            }
+
+            openAuthModal("archive");
+
+        });
+
+    }
+
+
+    // ==============================
+    // 人物詳細内の閲覧モードボタン
+    // ==============================
+
+    if (characterPersonalButton && characterGovernmentButton) {
+
+        characterPersonalButton.addEventListener("click", () => {
+
+            switchCharacterMode("personal");
+
+        });
+
+
+        characterGovernmentButton.addEventListener("click", () => {
+
+            if (governmentAuthenticated) {
+                switchCharacterMode("government");
+                return;
+            }
+
+            openAuthModal("character");
+
+        });
+
+    }
+
+
+    // ==============================
+    // パスワード認証
+    // ==============================
+
+    if (authForm) {
+
+        authForm.addEventListener("submit", event => {
+
+            event.preventDefault();
+
+            if (authInput.value === GOVERNMENT_PASSWORD) {
+
+                governmentAuthenticated = true;
+
+                closeAuthModal();
+
+                // 認証を要求した場所に応じて切り替える
+                if (authPurpose === "archive") {
+
+                    switchArchiveMode("government");
+
+                } else if (authPurpose === "character") {
+
+                    switchCharacterMode("government");
+
+                }
+
+                authPurpose = null;
+
+            } else {
+
+                authError.classList.add("visible");
+                authInput.value = "";
+                authInput.focus();
+
+            }
+
+        });
+
+    }
+
+
+    // 戻るボタン
+    if (authCancel) {
+        authCancel.addEventListener("click", closeAuthModal);
+    }
+
+
+    // 背景クリックでも閉じる
+    if (authOverlay) {
+        authOverlay.addEventListener("click", closeAuthModal);
+    }
+
+
+    // ==============================
+    // 人物一覧のリンク
+    // ==============================
+
     document.querySelectorAll(".character-link").forEach(link => {
 
         link.addEventListener("click", event => {
+
             event.preventDefault();
             openCharacterRecord(link.dataset.character);
+
         });
 
     });
 
+
+    // ==============================
     // 詳細画面を閉じる
-    function closeCharacterRecord() {
-        characterModal.classList.remove("active");
-        characterModal.setAttribute("aria-hidden", "true");
-        document.body.classList.remove("modal-open");
-    }
+    // ==============================
 
     document.getElementById("modal-close")
         .addEventListener("click", closeCharacterRecord);
@@ -603,14 +1113,27 @@ if (characterModal) {
     document.querySelector(".character-modal-overlay")
         .addEventListener("click", closeCharacterRecord);
 
+
     // Escapeキーでも閉じる
     document.addEventListener("keydown", event => {
-        if (event.key === "Escape" && characterModal.classList.contains("active")) {
-            closeCharacterRecord();
+
+        if (event.key === "Escape") {
+
+            if (authModal && authModal.classList.contains("active")) {
+                closeAuthModal();
+                return;
+            }
+
+            if (characterModal.classList.contains("active")) {
+                closeCharacterRecord();
+            }
+
         }
+
     });
 
 }
+
 
 // ==============================
 // WORLD ARCHIVE

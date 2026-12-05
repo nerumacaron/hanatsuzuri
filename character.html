@@ -27,12 +27,85 @@
 
     <main class="character-page">
 
+
         <section class="character-heading">
             <p class="section-label">COLLECTION / 001</p>
             <h2>収蔵人物一覧</h2>
             <p>本史料館に収蔵されている審神者の記録。</p>
             <span>CHARACTER ARCHIVE</span>
         </section>
+
+        <!-- 閲覧モード切替 -->
+        <section class="archive-mode">
+            <p class="archive-mode-label">SELECT ARCHIVE</p>
+
+            <div class="archive-mode-buttons">
+                <button
+                    class="archive-mode-button active"
+                    id="personal-mode"
+                    data-mode="personal"
+                >
+                    審神者の記録
+                </button>
+
+                <button
+                    class="archive-mode-button"
+                    id="government-mode"
+                    data-mode="government"
+                >
+                    政府保有情報
+                </button>
+            </div>
+
+            <p class="archive-mode-description" id="archive-mode-description">
+                収集し、記録した審神者たちの資料。
+            </p>
+        </section>
+        <!-- 政府保有情報 認証画面 -->
+        <div class="auth-modal" id="government-auth-modal" aria-hidden="true">
+
+            <div class="auth-overlay" id="auth-overlay"></div>
+
+            <div class="auth-box">
+                <p class="auth-label">GOVERNMENT ARCHIVE</p>
+
+                <h2>認証が必要です</h2>
+
+                <p class="auth-description">
+                    この資料は政府関係者限定の閲覧資料です。<br>
+                    閲覧するには認証コードを入力してください。
+                </p>
+
+                <form id="government-auth-form">
+                    <label for="government-password">ACCESS CODE</label>
+
+                    <input
+                        type="password"
+                        id="government-password"
+                        placeholder="認証コードを入力"
+                        autocomplete="off"
+                    >
+
+                    <p class="auth-error" id="auth-error">
+                        認証コードが一致しません。
+                    </p>
+
+                    <div class="auth-buttons">
+                        <button type="button" id="auth-cancel">
+                            戻る
+                        </button>
+
+                        <button type="submit">
+                            認証する
+                        </button>
+                    </div>
+                </form>
+
+                <p class="auth-footer">
+                    AUTHORIZED PERSONNEL ONLY
+                </p>
+            </div>
+        </div>
 
         <section class="character-list">
 
@@ -227,30 +300,63 @@
 
     </main>
 
-    <!-- CHARACTER DETAIL MODAL -->
-    <div class="character-modal" id="character-modal" aria-hidden="true">
-        <div class="character-modal-overlay"></div>
+    
 
-        <div class="character-modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-name">
+<!-- CHARACTER DETAIL MODAL -->
+<div class="character-modal" id="character-modal" aria-hidden="true">
+    <div class="character-modal-overlay"></div>
 
-            <button class="character-modal-close" id="modal-close" aria-label="閉じる">
-                ×
+    <div class="character-modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-name">
+
+        <button class="character-modal-close" id="modal-close" aria-label="閉じる">
+            ×
+        </button>
+
+        <p class="record-number" id="modal-number"></p>
+        <p class="character-modal-label">PERSONAL ARCHIVE</p>
+
+        <h2 id="modal-name"></h2>
+        <p class="character-reading" id="modal-reading"></p>
+
+        <!-- 人物資料の閲覧モード切替 -->
+        <div class="character-mode-switch">
+            <button
+                type="button"
+                class="character-mode-button active"
+                id="character-personal-mode"
+                data-character-mode="personal"
+            >
+                一般公開資料
             </button>
 
-            <p class="record-number" id="modal-number"></p>
-            <p class="character-modal-label">PERSONAL ARCHIVE</p>
-
-            <h2 id="modal-name"></h2>
-            <p class="character-reading" id="modal-reading"></p>
-
-            <div class="character-modal-body" id="modal-body"></div>
-
-            <button class="character-modal-bottom-close" id="modal-bottom-close">
-                記録一覧へ戻る
+            <button
+                type="button"
+                class="character-mode-button"
+                id="character-government-mode"
+                data-character-mode="government"
+            >
+                政府内部資料
             </button>
-
         </div>
+
+        <div class="character-modal-body" id="modal-body"></div>
+
+        <button class="character-modal-bottom-close" id="modal-bottom-close">
+            記録一覧へ戻る
+        </button>
+
     </div>
+</div>
+
+        <div class="character-modal-body" id="modal-body"></div>
+
+        <button class="character-modal-bottom-close" id="modal-bottom-close">
+            記録一覧へ戻る
+        </button>
+
+    </div>
+</div>
+
 
     <footer>
         <p>花綴りの審神者史</p>
