@@ -536,7 +536,7 @@ const governmentRecords = {
     // 003 波斯
     hashi: {
         summary: "政府内部資料を閲覧できます。",
-        trueName: "？？？",
+        trueName: "佐々木 卯龍（ささき うりゅう）",
         birthDate: "2208年",
         other: "記載なし"
     },
@@ -552,7 +552,7 @@ const governmentRecords = {
     // 005 青瑪
     seima: {
         summary: "政府内部資料を閲覧できます。",
-        trueName: "？？？",
+        trueName: "久遠 智剣（くおん ちはや）",
         birthDate: "？？？",
         other: "記載なし"
     },
@@ -616,7 +616,7 @@ const governmentRecords = {
     // 013 暁
     akira: {
         summary: "政府内部資料を閲覧できます。",
-        trueName: "加茂 ？？？（かも ？？？）",
+        trueName: "加茂 灯真（かも とうま）",
         birthDate: "？？？",
         other: "？？？"
     },
@@ -624,7 +624,7 @@ const governmentRecords = {
     // 014 澪
     mio: {
         summary: "政府内部資料を閲覧できます。",
-        trueName: "加茂 ？？？（かも ？？？）",
+        trueName: "加茂 深月（かも みづき）",
         birthDate: "？？？",
         other: "？？？"
     },
@@ -632,7 +632,7 @@ const governmentRecords = {
     // 015 明
     mei: {
         summary: "政府内部資料を閲覧できます。",
-        trueName: "土御門 ？？？（つちみかど ？？？）",
+        trueName: "土御門 清藍（つちみかど せいらん）",
         birthDate: "？？？",
         other: "？？？"
     },
