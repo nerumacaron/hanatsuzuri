@@ -538,7 +538,7 @@ const governmentRecords = {
         summary: "政府内部資料を閲覧できます。",
         trueName: "佐々木 卯龍（ささき うりゅう）",
         birthDate: "2208年",
-        other: "記載なし"
+        other: "天皇家から派生した武家の生まれ。霊力が非常に高く、気配にも敏感である。その一方で身体自体は虚弱。"
     },
 
     // 004 珊瑚
@@ -560,9 +560,10 @@ const governmentRecords = {
     // 006 待雪
     matsuyuki: {
         summary: "政府内部資料を閲覧できます。",
-        trueName: "？？？",
-        birthDate: "？？？",
-        other: "？？？"
+        warning: "当記録は、膨大な欠損資料を寄せ集めて断定した整合性の取れない不確かな情報である。あくまで憶測の域を出ないことに留意せよ。",
+        trueName: "楽々浦 翠（ささうら すい）",
+        birthDate: "2214年9月3日",
+        other: "神力の感受性が豊かな審神者。神力の強い場所の側にいることで本来の力を発揮することができる。右手には常に☓☓の神力が込められた指輪をしている。荳ｻ縺輔ｓ縲∽ｻ翫?繧医￥逵?ｌ縺ｦ繧九ｈ縲ゅ□縺九ｉ縲√ｂ縺?ｰ代＠蠕?▲縺ｦ縺ｦ縺ゅ￡縺ｦ縲?"
     },
 
     // 007 姫紫
@@ -570,7 +571,7 @@ const governmentRecords = {
         summary: "政府内部資料を閲覧できます。",
         trueName: "緒環 緋菜（おだまき ひな）",
         birthDate: "2215年6月2日",
-        other: "空木（黎苑庵）との血縁関係は無い。記憶操作により当人たちは血縁関係にあると認識をしている。"
+        other: "反応性アタッチメント障害（反応性愛着症・RAD）の傾向あり。空木（黎苑庵）との血縁関係は無い。記憶操作により当人たちは血縁関係にあると認識をしている。政府職員が情報を漏らしたことにより、混乱する様子を見せた時期もあったが、実験結果に影響はない。"
     },
 
     // 008 沙華
@@ -624,6 +625,7 @@ const governmentRecords = {
     // 014 澪
     mio: {
         summary: "政府内部資料を閲覧できます。",
+        warning: "当記録は、膨大な欠損資料を寄せ集めて断定した整合性の取れない不確かな情報である。あくまで憶測の域を出ないことに留意せよ。",
         trueName: "加茂 深月（かも みづき）",
         birthDate: "？？？",
         other: "？？？"
@@ -764,12 +766,20 @@ if (characterModal) {
                 return;
             }
 
+          
             modalBody.innerHTML = `
                 <div class="government-notice">
                     GOVERNMENT CONFIDENTIAL
                     <br>
                     UNAUTHORIZED DISCLOSURE PROHIBITED
                 </div>
+
+                ${governmentData.warning ? `
+                    <div class="government-warning">
+                        <strong>【注意】資料の信頼性について</strong>
+                        <p>${governmentData.warning}</p>
+                    </div>
+                ` : ""}
 
                 <span class="government-status">
                     INTERNAL RECORD
@@ -792,6 +802,7 @@ if (characterModal) {
             `;
 
             return;
+
         }
 
 

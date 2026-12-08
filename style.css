@@ -2051,3 +2051,30 @@ body.modal-open {
         font-size: 12px;
     }
 }
+
+/* ===== 政府資料：信頼性に関する注意書き ===== */
+
+.government-warning {
+    margin: 24px 0;
+    padding: 18px 20px;
+
+    border: 1px solid #98746c;
+    background: rgba(152, 116, 108, 0.10);
+
+    color: #c9a9a0;
+    font-size: 0.88rem;
+    line-height: 1.9;
+}
+
+.government-warning strong {
+    display: block;
+    margin-bottom: 10px;
+
+    color: #d7aaa0;
+    font-size: 0.95rem;
+    letter-spacing: 0.08em;
+}
+
+.government-warning p {
+    margin: 0;
+}
