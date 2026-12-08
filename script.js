@@ -563,7 +563,7 @@ const governmentRecords = {
         warning: "当記録は、膨大な欠損資料を寄せ集めて断定した整合性の取れない不確かな情報である。あくまで憶測の域を出ないことに留意せよ。",
         trueName: "楽々浦 翠（ささうら すい）",
         birthDate: "2214年9月3日",
-        other: "神力の感受性が豊かな審神者。神力の強い場所の側にいることで本来の力を発揮することができる。右手には常に☓☓の神力が込められた指輪をしている。荳ｻ縺輔ｓ縲∽ｻ翫?繧医￥逵?ｌ縺ｦ繧九ｈ縲ゅ□縺九ｉ縲√ｂ縺?ｰ代＠蠕?▲縺ｦ縺ｦ縺ゅ￡縺ｦ縲?"
+        other: "神力の感受性が豊かな審神者。神力の強い場所の側にいることで本来の力を発揮することができる。右手には常に陋堺ｸｸの神力が込められた指輪をしていたようだ。荳ｻ縺輔ｓ縲∽ｻ翫?繧医￥逵?ｌ縺ｦ繧九ｈ縲ゅ□縺九ｉ縲√ｂ縺?ｰ代＠蠕?▲縺ｦ縺ｦ縺ゅ￡縺ｦ縲?"
     },
 
     // 007 姫紫
@@ -1418,10 +1418,14 @@ const worldDocuments = {
 
 // 現在閲覧しようとしている資料
 let currentWorldDocument = null;
+let worldListScrollPosition = 0;
 
 
 // 資料を開く
 function openWorldDocument(number) {
+
+    // 資料を開く前のスクロール位置を保存
+    worldListScrollPosition = window.scrollY;
 
     const data = worldDocuments[number];
 
@@ -1488,6 +1492,7 @@ function openWorldDocument(number) {
 }
 
 
+
 // パスコード認証
 function checkWorldPassword() {
 
@@ -1538,9 +1543,12 @@ function closeWorldDocument() {
     document.getElementById("world-password-input").value = "";
     document.getElementById("world-password-error").textContent = "";
 
-    window.scrollTo({
-        top: document.querySelector(".world-heading").offsetTop - 20,
-        behavior: "smooth"
+    // 資料を開く前の位置に戻す
+    requestAnimationFrame(() => {
+        window.scrollTo({
+            top: worldListScrollPosition,
+            behavior: "instant"
+        });
     });
 
 }

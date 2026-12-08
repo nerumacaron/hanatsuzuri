@@ -2078,3 +2078,342 @@ body.modal-open {
 .government-warning p {
     margin: 0;
 }
+
+/* ===== 新米審神者研修 ===== */
+
+.training-page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 90px 30px 110px;
+}
+
+.training-intro {
+    text-align: center;
+}
+
+.training-number {
+    display: block;
+    margin: 35px 0 15px;
+    color: #a65d59;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.training-intro h2 {
+    font-size: 34px;
+    font-weight: normal;
+    letter-spacing: 5px;
+    color: #514940;
+}
+
+.training-subtitle {
+    margin-top: 15px;
+    color: #82786d;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+.training-message {
+    margin: 55px auto;
+    padding: 40px 45px;
+    max-width: 700px;
+    background: #fffdf8;
+    border: 1px solid #ded8ce;
+    text-align: left;
+    line-height: 2.2;
+    color: #514940;
+}
+
+.training-speaker {
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #ded8ce;
+    color: #a65d59;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.training-message p {
+    margin-bottom: 20px;
+}
+
+.training-outline {
+    max-width: 600px;
+    margin: 0 auto 45px;
+    padding: 30px;
+    border-top: 1px solid #ded8ce;
+    border-bottom: 1px solid #ded8ce;
+    text-align: left;
+}
+
+.training-outline h3 {
+    margin-bottom: 25px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: normal;
+    letter-spacing: 3px;
+}
+
+.training-chapter {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 12px 5px;
+    border-bottom: 1px solid #eee9e1;
+}
+
+.training-chapter:last-child {
+    border-bottom: none;
+}
+
+.training-chapter span {
+    color: #a65d59;
+    font-size: 12px;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+.training-chapter p {
+    color: #514940;
+    font-size: 14px;
+}
+
+.training-button {
+    display: block;
+    margin: 0 auto;
+    padding: 16px 55px;
+    background: #a65d59;
+    border: none;
+    color: #fffdf8;
+    font-size: 14px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.training-button:hover {
+    background: #854743;
+}
+
+.training-note {
+    margin-top: 20px;
+    color: #82786d;
+    font-size: 11px;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 700px) {
+
+    .training-page {
+        padding: 60px 20px 80px;
+    }
+
+    .training-intro h2 {
+        font-size: 25px;
+    }
+
+    .training-message {
+        padding: 25px 22px;
+    }
+
+    .training-chapter {
+        gap: 12px;
+    }
+
+    .training-chapter span {
+        font-size: 10px;
+    }
+
+    .training-button {
+        padding: 15px 35px;
+    }
+}
+
+/* ===== 新米審神者研修・クイズ画面 ===== */
+
+.training-quiz,
+.training-summary {
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.training-progress {
+    margin: 35px 0 10px;
+    color: #a65d59;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.training-progress span {
+    display: block;
+    margin-top: 8px;
+    color: #514940;
+    font-size: 18px;
+    letter-spacing: 3px;
+}
+
+.training-progress-bar {
+    width: 100%;
+    height: 4px;
+    margin: 20px 0 35px;
+    background: #ded8ce;
+}
+
+.training-progress-bar div {
+    height: 100%;
+    background: #a65d59;
+    transition: width 0.3s;
+}
+
+.training-question-count {
+    color: #82786d;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.training-question {
+    margin: 25px 0 35px;
+    color: #514940;
+    font-size: 22px;
+    font-weight: normal;
+    line-height: 1.8;
+}
+
+.training-options {
+    display: grid;
+    gap: 12px;
+}
+
+.training-option {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+    padding: 18px 22px;
+    background: #fffdf8;
+    border: 1px solid #ded8ce;
+    color: #514940;
+    font-size: 14px;
+    line-height: 1.7;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.training-option:hover:not(:disabled) {
+    background: #f4eee7;
+    border-color: #a65d59;
+}
+
+.training-option span {
+    color: #a65d59;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.training-option:disabled {
+    cursor: default;
+}
+
+.training-option.correct {
+    background: #edf2e9;
+    border-color: #829779;
+}
+
+.training-option.incorrect {
+    background: #f6e9e6;
+    border-color: #b87972;
+}
+
+.training-result {
+    margin-top: 35px;
+    padding: 30px;
+    background: #fffdf8;
+    border: 1px solid #ded8ce;
+    text-align: left;
+}
+
+.training-result h3 {
+    color: #a65d59;
+    font-size: 20px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.training-explanation {
+    color: #514940;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.training-souza-comment {
+    margin: 30px 0;
+    padding: 20px 25px;
+    background: #f5f1eb;
+    border-left: 3px solid #a65d59;
+    color: #514940;
+    line-height: 2;
+    text-align: left;
+}
+
+.training-souza-comment p:first-child {
+    margin-bottom: 10px;
+    color: #a65d59;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.training-summary h2 {
+    margin: 35px 0;
+    font-size: 27px;
+    font-weight: normal;
+    letter-spacing: 4px;
+}
+
+.training-score {
+    margin: 35px 0;
+    color: #a65d59;
+    font-size: 55px;
+    font-weight: normal;
+}
+
+.training-score span {
+    display: block;
+    margin-top: 8px;
+    color: #82786d;
+    font-size: 14px;
+}
+
+.training-summary .training-souza-comment {
+    max-width: 600px;
+    margin: 35px auto;
+}
+
+.training-back {
+    display: block;
+    margin-top: 30px;
+    color: #82786d;
+    font-size: 13px;
+    text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+
+    .training-question {
+        font-size: 18px;
+    }
+
+    .training-option {
+        padding: 15px;
+        font-size: 13px;
+    }
+
+    .training-result {
+        padding: 22px;
+    }
+
+    .training-score {
+        font-size: 45px;
+    }
+}
