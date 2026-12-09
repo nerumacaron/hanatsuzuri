@@ -1632,3 +1632,58 @@ function closeWorldDocument() {
     });
 
 }
+
+function openPersonalDocument(id) {
+
+    const modal = document.getElementById("personal-document-modal");
+    const modalContent = document.getElementById("personal-document-modal-content");
+    const sourceDocument = document.getElementById("document-" + id);
+
+    if (!modal || !modalContent || !sourceDocument) {
+        console.error("資料が見つかりません:", id);
+        return;
+    }
+
+    modalContent.innerHTML = sourceDocument.innerHTML;
+
+    modal.classList.add("active");
+    modal.setAttribute("aria-hidden", "false");
+
+    document.body.classList.add("modal-open");
+}
+
+function closePersonalDocument() {
+
+    const modal = document.getElementById("personal-document-modal");
+    const modalContent = document.getElementById("personal-document-modal-content");
+
+    if (!modal || !modalContent) return;
+
+    modal.classList.remove("active");
+    modal.setAttribute("aria-hidden", "true");
+
+    modalContent.innerHTML = "";
+
+    document.body.classList.remove("modal-open");
+}
+
+document.addEventListener("click", function(event) {
+
+    const modal = document.getElementById("personal-document-modal");
+
+    if (event.target === modal) {
+        closePersonalDocument();
+    }
+
+});
+
+document.addEventListener("keydown", function(event) {
+
+    const modal = document.getElementById("personal-document-modal");
+
+    if (event.key === "Escape" && modal && modal.classList.contains("active")) {
+        closePersonalDocument();
+    }
+
+});
+

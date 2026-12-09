@@ -1,0 +1,61 @@
+
+① 資料一覧用テンプレート（html）
+新しい資料を目録に追加するときに使うもの。
+
+例：沙華本丸日録・第二巻（H-004）
+<button type="button"
+        class="personal-document-item document-link"
+        onclick="openPersonalDocument('h004')">
+
+    <span class="document-number">H-004</span>
+
+    <div class="document-information">
+        <h4>沙華本丸日録・第二巻</h4>
+        <p>資料の概要をここに書く。</p>
+        <small>本丸運営史 / CLASS H</small>
+    </div>
+
+    <span class="document-status">一般公開</span>
+
+</button>
+
+
+② 資料本文用テンプレート（html）
+
+<section class="document-view" id="document-h004">
+
+    <div class="document-header">
+        <span>H-004</span>
+        <h3>沙華本丸日録・第二巻</h3>
+        <p>本丸運営史 / CLASS H</p>
+    </div>
+
+    <div class="document-body">
+
+        <h4>第一章　章のタイトル</h4>
+
+        <p>
+            ここに本文を書く。
+        </p>
+
+        <p>
+            続きの文章を書く。
+        </p>
+
+        <h4>第二章　章のタイトル</h4>
+
+        <p>
+            ここに本文を書く。
+        </p>
+
+    </div>
+
+</section>
+
+分類	　　番号　　　	内容
+本丸運営史	H-001〜	　　本丸の日録・運営記録
+研究・調査史R-001〜　　	研究・実験・考察
+書簡・遺稿	L-001〜	　　手紙・遺言・遺稿
+個人記録・覚書P-001〜	日記・覚書・証言
+特異・断片資料F-001〜	出所不明・破損資料
+非公式報告書N-001〜　　	個人的な報告・考察

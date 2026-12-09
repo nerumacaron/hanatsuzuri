@@ -105,6 +105,11 @@ body {
     border-color: #a65d59;
 }
 
+.chronology-button-area {
+    text-align: center;
+    margin: 30px auto;
+}
+
 /* お知らせ */
 .information {
     text-align: center;
@@ -513,6 +518,187 @@ footer {
         gap: 15px;
     }
 }
+
+
+/* ===== GOVERNMENT BULLETIN ===== */
+
+.government-bulletin {
+    position: relative;
+    max-width: 900px;
+    width: 90%;
+    margin: 0 auto;
+    padding: 75px 20px;
+    text-align: center;
+}
+
+.government-bulletin h2 {
+    color: #554c43;
+    font-size: 25px;
+    font-weight: normal;
+    letter-spacing: 0.2em;
+    margin: 10px 0 35px;
+}
+
+.government-bulletin::before {
+    content: "✧";
+    display: block;
+    color: #b58a7b;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* お知らせ一覧 */
+
+.bulletin-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+/* バナー共通 */
+
+.bulletin-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 25px;
+    border: 1px solid #e5dfd4;
+    background: rgba(255, 255, 255, 0.35);
+    color: #554c43;
+    text-decoration: none;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.bulletin-item:hover {
+    background: #f1ece3;
+    border-color: #c7a99b;
+    transform: translateX(4px);
+}
+
+/* 分類ラベル */
+
+.bulletin-category {
+    flex-shrink: 0;
+    width: 90px;
+    padding: 7px 5px;
+    border: 1px solid #d8c9bb;
+    color: #8b6d60;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-align: center;
+}
+
+/* 重要通達 */
+
+.bulletin-important {
+    border-left: 4px solid #a65d59;
+    background: rgba(166, 93, 89, 0.055);
+}
+
+.bulletin-important .bulletin-category {
+    border-color: #c99b95;
+    background: #f0e1de;
+    color: #934b48;
+}
+
+/* 通常のお知らせ */
+
+.bulletin-info .bulletin-category {
+    background: #eeeae1;
+}
+
+/* 事務連絡 */
+
+.bulletin-notice .bulletin-category {
+    background: #f2eee8;
+}
+
+/* 本文 */
+
+.bulletin-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.bulletin-content time {
+    display: block;
+    margin-bottom: 7px;
+    color: #a18d7d;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+}
+
+.bulletin-content p {
+    margin: 0;
+    color: #554c43;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* 矢印 */
+
+.bulletin-arrow {
+    color: #b58a7b;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.bulletin-item:hover .bulletin-arrow {
+    transform: translateX(5px);
+}
+
+/* 一覧ページへのリンク */
+
+.bulletin-more {
+    display: inline-block;
+    margin-top: 30px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #b9a99a;
+    color: #82786d;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.bulletin-more:hover {
+    color: #a65d59;
+    border-color: #a65d59;
+}
+
+/* スマートフォン対応 */
+
+@media (max-width: 650px) {
+    .government-bulletin {
+        padding: 55px 10px;
+    }
+
+    .government-bulletin h2 {
+        font-size: 21px;
+    }
+
+    .bulletin-item {
+        gap: 10px;
+        padding: 15px 12px;
+    }
+
+    .bulletin-category {
+        width: 72px;
+        font-size: 9px;
+    }
+
+    .bulletin-content p {
+        font-size: 11px;
+    }
+
+    .bulletin-arrow {
+        font-size: 15px;
+    }
+}
+
 
 /* ===== WORLD PAGE ===== */
 
@@ -2466,3 +2652,1189 @@ body.modal-open {
         font-size: 19px;
     }
 }
+
+/* ===== NEWS PAGE / GOVERNMENT BULLETIN ===== */
+
+/* ページ全体 */
+
+.news-page {
+    min-height: 70vh;
+    padding: 60px 8%;
+}
+
+/* ページ見出し */
+
+.news-heading {
+    text-align: center;
+    padding: 50px 0 65px;
+    border-bottom: 1px solid #e5dfd4;
+}
+
+.news-heading h2 {
+    color: #554c43;
+    font-size: 32px;
+    font-weight: normal;
+    letter-spacing: 0.2em;
+    margin: 15px 0 25px;
+}
+
+.news-heading > p:not(.section-label) {
+    color: #82786d;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.news-heading span {
+    display: block;
+    margin-top: 25px;
+    color: #b58a7b;
+    font-size: 10px;
+    letter-spacing: 0.25em;
+}
+
+/* お知らせ本文 */
+
+.news-content {
+    max-width: 850px;
+    margin: 65px auto 90px;
+}
+
+/* 一覧見出し */
+
+.news-introduction {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #cfc2b3;
+    margin-bottom: 30px;
+}
+
+.news-introduction p {
+    color: #554c43;
+    font-size: 16px;
+    letter-spacing: 0.15em;
+}
+
+.news-introduction span {
+    color: #b58a7b;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+}
+
+/* お知らせ一覧 */
+
+.news-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* 各記事 */
+
+.news-article {
+    padding: 30px 35px;
+    border: 1px solid #e5dfd4;
+    background: rgba(255, 255, 255, 0.3);
+    transition: 0.3s;
+}
+
+.news-article:hover {
+    border-color: #c7a99b;
+    background: rgba(255, 255, 255, 0.5);
+}
+
+/* 重要通達 */
+
+.news-article-important {
+    border-left: 4px solid #a65d59;
+    background: rgba(166, 93, 89, 0.035);
+}
+
+/* 日付・分類 */
+
+.news-meta {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.news-category {
+    display: inline-block;
+    min-width: 75px;
+    padding: 6px 10px;
+    border: 1px solid #d8c9bb;
+    color: #8b6d60;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-align: center;
+}
+
+.news-category.important {
+    border-color: #c99b95;
+    background: #f0e1de;
+    color: #934b48;
+}
+
+.news-category.recruitment {
+    background: #eeeae1;
+}
+
+.news-category.administrative {
+    background: #f2eee8;
+}
+
+.news-meta time {
+    color: #a18d7d;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+}
+
+/* 記事タイトル */
+
+.news-article h3 {
+    color: #554c43;
+    font-size: 19px;
+    font-weight: normal;
+    letter-spacing: 0.08em;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* 記事本文 */
+
+.news-body {
+    padding-top: 20px;
+    border-top: 1px solid #e5dfd4;
+}
+
+.news-body p {
+    color: #82786d;
+    font-size: 13px;
+    line-height: 2.5;
+    margin-bottom: 15px;
+}
+
+.news-body p:last-child {
+    margin-bottom: 0;
+}
+
+/* 発信部署 */
+
+.news-department {
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px dotted #d8cfc2;
+    color: #a18d7d;
+    font-size: 11px;
+    text-align: right;
+    letter-spacing: 0.08em;
+}
+
+/* スマートフォン対応 */
+
+@media (max-width: 650px) {
+
+    .news-page {
+        padding: 35px 6%;
+    }
+
+    .news-heading {
+        padding: 40px 0 50px;
+    }
+
+    .news-heading h2 {
+        font-size: 23px;
+        letter-spacing: 0.12em;
+    }
+
+    .news-heading > p:not(.section-label) {
+        font-size: 11px;
+    }
+
+    .news-content {
+        margin: 45px auto 60px;
+    }
+
+    .news-introduction p {
+        font-size: 14px;
+    }
+
+    .news-introduction span {
+        font-size: 8px;
+    }
+
+    .news-article {
+        padding: 22px 18px;
+    }
+
+    .news-meta {
+        gap: 12px;
+    }
+
+    .news-article h3 {
+        font-size: 16px;
+    }
+
+    .news-body p {
+        font-size: 12px;
+        line-height: 2.2;
+    }
+
+    .news-department {
+        font-size: 10px;
+    }
+}
+
+
+/* ===== CHRONOLOGY PAGE ===== */
+
+.chronology-page {
+    min-height: 70vh;
+    padding: 60px 8%;
+}
+
+/* ページ見出し */
+.chronology-heading {
+    text-align: center;
+    padding: 65px 20px 55px;
+    border-bottom: 1px solid #e6d8cf;
+}
+
+.chronology-heading h2 {
+    font-size: 30px;
+    font-weight: normal;
+    letter-spacing: 0.2em;
+    margin: 15px 0;
+}
+
+.chronology-heading span {
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    color: #9b8176;
+}
+
+/* 導入文 */
+.chronology-introduction {
+    max-width: 720px;
+    margin: 65px auto;
+    text-align: center;
+    line-height: 2.3;
+    color: #665a54;
+}
+
+.chronology-introduction p:first-child {
+    font-size: 18px;
+    letter-spacing: 0.15em;
+    color: #8e5550;
+    margin-bottom: 25px;
+}
+
+/* 年代目録 */
+.chronology-index {
+    max-width: 850px;
+    margin: 70px auto 100px;
+    padding: 30px;
+    background: #f8f4ef;
+    border: 1px solid #e9ddd4;
+    text-align: center;
+}
+
+.chronology-index-label {
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    color: #a65d59;
+}
+
+.chronology-index h3 {
+    font-size: 20px;
+    font-weight: normal;
+    letter-spacing: 0.15em;
+    margin: 10px 0 25px;
+}
+
+.chronology-index-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.chronology-index-list a {
+    display: inline-block;
+    padding: 10px 18px;
+    border: 1px solid #ddc9bd;
+    color: #765d53;
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.chronology-index-list a:hover {
+    background: #a65d59;
+    color: #fff;
+    border-color: #a65d59;
+}
+
+/* 年代区分 */
+.chronology-era {
+    max-width: 1000px;
+    margin: 0 auto 100px;
+    scroll-margin-top: 40px;
+}
+
+.chronology-era-heading {
+    border-bottom: 1px solid #d9c5b9;
+    padding-bottom: 20px;
+    margin-bottom: 35px;
+}
+
+.chronology-era-heading span {
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    color: #a65d59;
+}
+
+.chronology-era-heading h3 {
+    font-size: 23px;
+    font-weight: normal;
+    letter-spacing: 0.15em;
+    margin: 10px 0;
+}
+
+.chronology-era-heading p {
+    font-size: 12px;
+    color: #99877d;
+    margin: 0;
+}
+
+/* 年表本体 */
+.chronology-timeline {
+    position: relative;
+    padding-left: 20px;
+}
+
+.chronology-timeline::before {
+    content: "";
+    position: absolute;
+    left: 145px;
+    top: 10px;
+    bottom: 10px;
+    width: 1px;
+    background: #dfc9bd;
+}
+
+/* 出来事 */
+.chronology-event {
+    display: grid;
+    grid-template-columns: 125px 1fr;
+    gap: 45px;
+    position: relative;
+    margin-bottom: 35px;
+}
+
+.chronology-event::before {
+    content: "";
+    position: absolute;
+    left: 119px;
+    top: 8px;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: #a65d59;
+    border: 3px solid #f8f4ef;
+    z-index: 1;
+}
+
+.chronology-date {
+    text-align: right;
+    padding-top: 3px;
+    color: #a65d59;
+    font-size: 14px;
+    letter-spacing: 0.08em;
+}
+
+.chronology-date small {
+    display: block;
+    font-size: 10px;
+    color: #a18c80;
+    margin-top: 5px;
+}
+
+.chronology-event-content {
+    background: #faf7f3;
+    border: 1px solid #eee2d9;
+    padding: 25px 30px;
+}
+
+.chronology-status {
+    display: inline-block;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    color: #a65d59;
+    border: 1px solid #d9bcb2;
+    padding: 4px 10px;
+    margin-bottom: 12px;
+}
+
+.chronology-event-content h4 {
+    font-size: 17px;
+    font-weight: normal;
+    letter-spacing: 0.08em;
+    margin: 0 0 15px;
+    color: #594b45;
+}
+
+.chronology-event-content p {
+    font-size: 13px;
+    line-height: 2;
+    color: #76665d;
+    margin: 8px 0;
+}
+
+/* 注記 */
+.chronology-note {
+    max-width: 800px;
+    margin: 90px auto 60px;
+    padding: 35px;
+    border: 1px solid #e5d8ce;
+    text-align: center;
+    line-height: 2.2;
+    color: #84736a;
+    font-size: 12px;
+}
+
+.chronology-note p:first-child {
+    color: #a65d59;
+    letter-spacing: 0.25em;
+    font-size: 10px;
+}
+
+.chronology-ending {
+    text-align: center;
+    color: #a18478;
+    font-size: 13px;
+    letter-spacing: 0.15em;
+    margin: 70px 0 30px;
+}
+
+/* スマートフォン */
+@media screen and (max-width: 768px) {
+
+    .chronology-page {
+        padding: 35px 5%;
+    }
+
+    .chronology-heading h2 {
+        font-size: 24px;
+    }
+
+    .chronology-index {
+        padding: 25px 15px;
+    }
+
+    .chronology-index-list {
+        flex-direction: column;
+    }
+
+    .chronology-index-list a {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .chronology-timeline {
+        padding-left: 0;
+    }
+
+    .chronology-timeline::before {
+        left: 9px;
+    }
+
+    .chronology-event {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding-left: 30px;
+    }
+
+    .chronology-event::before {
+        left: 3px;
+        top: 5px;
+    }
+
+    .chronology-date {
+        text-align: left;
+        font-size: 13px;
+    }
+
+    .chronology-event-content {
+        padding: 20px;
+    }
+
+    .chronology-event-content h4 {
+        font-size: 15px;
+    }
+
+    .chronology-note {
+        padding: 25px 15px;
+    }
+
+}
+
+
+/* ===== CHRONOLOGY LINK BUTTON ===== */
+
+.chronology-link {
+    display: block;
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 35px 25px;
+    text-align: center;
+    text-decoration: none;
+    background: #f5f0e9;
+    border: 1px solid #e3d4c9;
+    color: #594b45;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+.chronology-link::before {
+    content: "";
+    position: absolute;
+    inset: 7px;
+    border: 1px solid #d9bcb2;
+    pointer-events: none;
+}
+
+.chronology-link:hover {
+    background: #eee4da;
+    border-color: #b77b73;
+    transform: translateY(-3px);
+}
+
+.chronology-link-label {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 0.3em;
+    color: #a65d59;
+    margin-bottom: 12px;
+}
+
+.chronology-link-title {
+    display: block;
+    font-size: 21px;
+    font-weight: normal;
+    letter-spacing: 0.15em;
+    margin-bottom: 10px;
+}
+
+.chronology-link-description {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    color: #92796e;
+}
+
+.chronology-link-arrow {
+    display: block;
+    margin-top: 18px;
+    color: #a65d59;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.chronology-link:hover .chronology-link-arrow {
+    transform: translateX(6px);
+}
+
+@media screen and (max-width: 768px) {
+    .chronology-link {
+        padding: 30px 15px;
+        margin: 35px auto;
+    }
+
+    .chronology-link-title {
+        font-size: 17px;
+    }
+}
+
+/* ===== PERSONAL ARCHIVE PAGE ===== */
+
+.personal-page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 80px 30px;
+    color: #554c43;
+}
+
+/* PAGE HEADING */
+
+.personal-heading {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.personal-heading h1 {
+    font-size: 28px;
+    font-weight: normal;
+    letter-spacing: 0.2em;
+    margin: 20px 0;
+}
+
+.personal-subtitle {
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    color: #a65d59;
+}
+
+/* INTRODUCTION */
+
+.personal-introduction {
+    max-width: 700px;
+    margin: 0 auto 80px;
+    padding: 30px 35px;
+    border-top: 1px solid #d9c9bd;
+    border-bottom: 1px solid #d9c9bd;
+    font-size: 13px;
+    line-height: 2.3;
+    color: #76685e;
+}
+
+/* SECTION TITLE */
+
+.personal-categories,
+.personal-documents {
+    margin-bottom: 90px;
+}
+
+.personal-categories h2,
+.personal-documents h2 {
+    font-size: 21px;
+    font-weight: normal;
+    letter-spacing: 0.15em;
+    margin: 15px 0 35px;
+}
+
+/* CATEGORY LIST */
+
+.personal-category-list {
+    border-top: 1px solid #d9c9bd;
+}
+
+.personal-category {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 25px 20px;
+    border-bottom: 1px solid #e5dcd4;
+    transition: 0.3s;
+}
+
+.personal-category:hover {
+    background: #f5f0e9;
+}
+
+.personal-category-number {
+    font-size: 18px;
+    color: #a65d59;
+    letter-spacing: 0.1em;
+}
+
+.personal-category h3 {
+    font-size: 15px;
+    font-weight: normal;
+    letter-spacing: 0.1em;
+    margin: 0 0 8px;
+}
+
+.personal-category p {
+    font-size: 11px;
+    color: #927f73;
+    margin: 0;
+    letter-spacing: 0.05em;
+}
+
+/* DOCUMENT LIST */
+
+.personal-empty {
+    padding: 45px 20px;
+    text-align: center;
+    border: 1px solid #e5dcd4;
+    color: #a09287;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+}
+
+/* ARCHIVE NOTE */
+
+.personal-note {
+    padding: 30px;
+    background: #f5f0e9;
+    border-left: 2px solid #a65d59;
+    font-size: 12px;
+    line-height: 2;
+    color: #76685e;
+}
+
+.personal-note .section-label {
+    color: #a65d59;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    margin-bottom: 15px;
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 768px) {
+    .personal-page {
+        padding: 55px 20px;
+    }
+
+    .personal-heading h1 {
+        font-size: 22px;
+    }
+
+    .personal-introduction {
+        padding: 25px 15px;
+    }
+
+    .personal-category {
+        gap: 15px;
+        padding: 22px 10px;
+    }
+
+    .personal-categories h2,
+    .personal-documents h2 {
+        font-size: 18px;
+    }
+}
+
+/* ===== PERSONAL CATEGORY INDEX ===== */
+
+.personal-category-intro {
+    font-size: 12px;
+    color: #76685e;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+.personal-category {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+}
+
+.personal-category > div {
+    flex: 1;
+}
+
+.personal-category small {
+    display: block;
+    margin-top: 8px;
+    font-size: 11px;
+    color: #927f73;
+    letter-spacing: 0.05em;
+}
+
+.personal-category-arrow {
+    color: #a65d59;
+    font-size: 18px;
+    transition: transform 0.3s;
+}
+
+.personal-category:hover .personal-category-arrow {
+    transform: translateX(5px);
+}
+
+.personal-category:hover h3 {
+    color: #a65d59;
+}
+
+/* ===== PERSONAL DOCUMENT INDEX ===== */
+
+.personal-document-class {
+    margin-top: 55px;
+    scroll-margin-top: 40px;
+}
+
+.personal-class-heading {
+    padding-bottom: 18px;
+    border-bottom: 1px solid #b9a99a;
+    margin-bottom: 0;
+}
+
+.personal-class-heading > span {
+    color: #a65d59;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+}
+
+.personal-class-heading h3 {
+    font-size: 18px;
+    font-weight: normal;
+    letter-spacing: 0.12em;
+    margin: 10px 0 0;
+}
+
+.personal-document-list {
+    border-bottom: 1px solid #e5dcd4;
+}
+
+.personal-document-item {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 25px 15px;
+    border-bottom: 1px solid #e5dcd4;
+    transition: 0.3s;
+}
+
+.personal-document-item:last-child {
+    border-bottom: none;
+}
+
+.personal-document-item:hover {
+    background: #f5f0e9;
+}
+
+.document-number {
+    color: #a65d59;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    min-width: 55px;
+}
+
+.document-information {
+    flex: 1;
+}
+
+.document-information h4 {
+    font-size: 14px;
+    font-weight: normal;
+    letter-spacing: 0.08em;
+    margin: 0 0 8px;
+    color: #554c43;
+}
+
+.document-information p {
+    font-size: 12px;
+    color: #76685e;
+    margin: 0 0 7px;
+}
+
+.document-information small {
+    font-size: 10px;
+    color: #a09287;
+}
+
+.document-status {
+    font-size: 10px;
+    color: #927f73;
+    border: 1px solid #d9c9bd;
+    padding: 5px 9px;
+    white-space: nowrap;
+}
+
+.document-status.restricted {
+    color: #a65d59;
+    border-color: #c99b94;
+}
+
+@media screen and (max-width: 600px) {
+    .personal-document-item {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 20px 8px;
+    }
+
+    .document-information {
+        min-width: 65%;
+    }
+
+    .document-status {
+        margin-left: 65px;
+    }
+}
+/* ===== DOCUMENT LINK ===== */
+
+.document-link {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    width: 100%;
+}
+
+.document-link:hover h4 {
+    color: #a65d59;
+}
+/* ===== DOCUMENT VIEWER ===== */
+
+.document-view {
+    max-width: 760px;
+    margin: 80px auto;
+    padding: 45px 50px;
+    background: #faf8f4;
+    border: 1px solid #d9c9bd;
+    scroll-margin-top: 40px;
+}
+
+.document-view-header {
+    text-align: center;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #d9c9bd;
+}
+
+.document-view-header span {
+    font-size: 10px;
+    color: #a65d59;
+    letter-spacing: 0.2em;
+}
+
+.document-view-header h2 {
+    font-size: 24px;
+    font-weight: normal;
+    letter-spacing: 0.2em;
+    margin: 20px 0 10px;
+}
+
+.document-view-header p {
+    font-size: 11px;
+    color: #927f73;
+}
+
+.document-metadata {
+    margin: 30px 0;
+    padding: 20px 25px;
+    background: #f2eee8;
+    font-size: 11px;
+    line-height: 2;
+    color: #76685e;
+}
+
+.document-metadata p {
+    margin: 3px 0;
+}
+
+.document-original {
+    padding: 35px 20px;
+    color: #554c43;
+    font-size: 14px;
+    line-height: 2.5;
+}
+
+.document-original h3 {
+    text-align: center;
+    font-size: 18px;
+    font-weight: normal;
+    letter-spacing: 0.2em;
+    margin-bottom: 40px;
+}
+
+.document-original p {
+    margin-bottom: 25px;
+}
+
+.document-view-footer {
+    padding-top: 20px;
+    border-top: 1px solid #d9c9bd;
+    text-align: center;
+    font-size: 9px;
+    color: #a09287;
+    letter-spacing: 0.2em;
+}
+
+@media screen and (max-width: 600px) {
+    .document-view {
+        margin: 50px 15px;
+        padding: 30px 20px;
+    }
+
+    .document-original {
+        padding: 25px 5px;
+    }
+}
+.document-view {
+    display: block;
+    visibility: visible;
+    opacity: 1;
+    scroll-margin-top: 40px;
+}
+/* ===== PERSONAL DOCUMENT MODAL ===== */
+
+.personal-document-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    background: rgba(35, 29, 27, 0.72);
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 20px;
+    box-sizing: border-box;
+}
+
+.personal-document-modal.active {
+    display: flex;
+}
+
+.personal-document-modal-window {
+    position: relative;
+
+    width: 100%;
+    max-width: 850px;
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    background: #faf8f4;
+    border: 1px solid #d9c9bd;
+
+    padding: 45px 50px;
+    box-sizing: border-box;
+
+    animation: personalModalFade 0.3s ease;
+}
+
+.personal-document-close {
+    position: sticky;
+    top: 0;
+    float: right;
+
+    margin-top: -25px;
+    margin-right: -30px;
+
+    width: 35px;
+    height: 35px;
+
+    border: none;
+    background: transparent;
+
+    color: #927f73;
+    font-size: 30px;
+    font-family: serif;
+
+    cursor: pointer;
+    z-index: 2;
+}
+
+.personal-document-close:hover {
+    color: #a65d59;
+}
+
+#personal-document-modal-content .document-view {
+    display: block;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+}
+
+@keyframes personalModalFade {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    .personal-document-modal {
+        padding: 12px;
+    }
+
+    .personal-document-modal-window {
+        max-height: 94vh;
+        padding: 35px 20px;
+    }
+
+    .personal-document-close {
+        margin-top: -20px;
+        margin-right: -10px;
+    }
+
+}
+
+/* 資料一覧ボタンのデザイン調整 */
+button.personal-document-item {
+    width: 100%;
+    font-family: inherit;
+    font-size: inherit;
+    color: inherit;
+    text-align: left;
+    background: transparent;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-radius: 0;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+button.personal-document-item:hover {
+    background: #f5f0e9;
+}
+
+/* ===== PERSONAL ARCHIVE ENTRY ===== */
+
+.personal-archive-entry {
+    max-width: 900px;
+    margin: 80px auto;
+    padding: 35px 40px;
+    border-top: 1px solid #d9c9bd;
+    border-bottom: 1px solid #d9c9bd;
+    text-align: center;
+}
+
+.personal-archive-heading span {
+    color: #a65d59;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+}
+
+.personal-archive-heading h3 {
+    font-size: 20px;
+    font-weight: normal;
+    letter-spacing: 0.12em;
+    color: #554c43;
+    margin: 12px 0;
+}
+
+.personal-archive-heading p,
+.personal-archive-content p {
+    font-size: 12px;
+    line-height: 2;
+    color: #76685e;
+}
+
+.personal-archive-content {
+    margin-top: 20px;
+}
+
+.personal-archive-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 11px 30px;
+    border: 1px solid #b9a49a;
+    color: #927f73;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.personal-archive-button:hover {
+    background: #a65d59;
+    border-color: #a65d59;
+    color: #fff;
+}
+
