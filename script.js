@@ -1671,7 +1671,13 @@ function openPersonalDocument(id) {
         return;
     }
 
+    const modalWindow = modal.querySelector(".personal-document-modal-window");
+
     modalContent.innerHTML = sourceDocument.innerHTML;
+
+    if (modalWindow) {
+        modalWindow.scrollTop = 0;
+    }
 
     modal.classList.add("active");
     modal.setAttribute("aria-hidden", "false");
