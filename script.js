@@ -429,14 +429,13 @@ const characterRecords = {
         name: "暁",
         reading: "AKIRA",
         gender: "男性",
-        affiliation: "時の政府 審神者 代目",
+        affiliation: "時の政府 審神者2代目",
         initialSword: "加州清光",
         chronology: [
-            "20歳：審神者に任命",
-            "25歳：本丸襲撃に遭い、初期刀とともに本丸が全廃",
-            "本丸襲撃後：三日月宗近に救われ、政府へ到達",
-            "その後：禁呪を学ぶ",
-            "最期：禁呪を使用し、身体は砂のように溶けた"
+            "2217年：審神者に任命",
+            "2222年：本丸襲撃に遭い、初期刀以外の本丸が全廃",
+            "2223年：本丸再立ち上げ",
+            "2227年3月15日：死去",
         ],
         profile: "陰陽道において期待される家系に生まれた人物。家の力が弱まったことで、長男として周囲から重圧を受けていたとされる。根は優しく、明や妹の澪との関わりもあり、性格が歪むことはなかった。本丸襲撃後は明るい一面を押さえ込むようになった。",
         appearance: "未定",
@@ -450,7 +449,7 @@ const characterRecords = {
         name: "澪",
         reading: "MIO",
         gender: "女性",
-        affiliation: "時の政府 審神者 代目",
+        affiliation: "時の政府 審神者13代目",
         initialSword: "加州清光",
         chronology: [
             "暁の死後：後継人となる",
@@ -468,13 +467,11 @@ const characterRecords = {
         name: "明",
         reading: "MEI",
         gender: "女性",
-        affiliation: "元時の政府研究者 時の政府 審神者 代目",
+        affiliation: "元時の政府研究者 時の政府 審神者16代目",
         initialSword: "歌仙兼定",
         chronology: [
-            "18歳：時の政府にスカウトされる",
-            "18〜20歳：政府職員として刀剣男士の研究に従事",
-            "20歳：審神者に転職",
-            "23歳時点：暁28歳、澪18歳"
+            "2217年：時の政府にスカウト・研究員として従事。",
+            "2220年：審神者業務へ異動",
         ],
         profile: "本丸の刀剣男士を家族のように思い、笑顔で皆を照らす人物。「太陽の審神者」とも形容される。陽気でフレンドリーな性格で、審神者として模範的な姿を見せていた。",
         appearance: "未定",
@@ -640,7 +637,7 @@ const governmentRecords = {
     akira: {
         summary: "政府内部資料を閲覧できます。",
         trueName: "加茂 灯真（かも とうま）",
-        birthDate: "？？？",
+        birthDate: "2197年6月15日",
         other: "？？？"
     },
 
@@ -657,7 +654,7 @@ const governmentRecords = {
     mei: {
         summary: "政府内部資料を閲覧できます。",
         trueName: "土御門 清藍（つちみかど せいらん）",
-        birthDate: "？？？",
+        birthDate: "2202年3月3日",
         other: "？？？"
     },
 
