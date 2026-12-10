@@ -3838,3 +3838,41 @@ button.personal-document-item:hover {
     color: #fff;
 }
 
+/* 資料モーダル表示時の横ズレ防止 */
+html {
+    scrollbar-gutter: stable;
+}
+
+
+/* 人物詳細モーダルの中央配置を強制 */
+.character-modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    place-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.character-modal.active {
+    display: grid;
+}
+
+.character-modal-content {
+    width: min(720px, 100%);
+    max-width: 720px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    justify-self: center;
+}
+
+@media screen and (max-width: 600px) {
+    .character-modal {
+        padding: 10px;
+    }
+
+    .character-modal-content {
+        width: 100%;
+        padding: 40px 25px;
+    }
+}
