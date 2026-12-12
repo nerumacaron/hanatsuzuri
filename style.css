@@ -4040,3 +4040,149 @@ html {
         line-height: 2.2;
     }
 }
+
+/* =========================
+   ARCHIVE SEARCH SYSTEM
+========================= */
+
+.archive-search {
+    margin: 60px 0;
+    padding: 35px;
+    background: #f8f5ef;
+    border: 1px solid #d8c9b8;
+}
+
+.archive-search-heading {
+    margin-bottom: 25px;
+}
+
+.archive-search-heading h3 {
+    font-size: 1.5rem;
+    font-weight: normal;
+    margin: 10px 0;
+}
+
+.archive-search-heading > p:last-child {
+    font-size: 0.85rem;
+    color: #777;
+}
+
+.archive-search-controls {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.archive-search-controls input,
+.archive-search-controls select {
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #cbbbaa;
+    background: #fffdf9;
+    color: #40352f;
+    font-family: inherit;
+    font-size: 0.9rem;
+}
+
+.archive-search-controls input {
+    flex: 2 1 220px;
+}
+
+.archive-search-controls select {
+    flex: 1 1 180px;
+}
+
+.archive-search-controls button {
+    padding: 12px 28px;
+    background: #874d4b;
+    color: white;
+    border: none;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.archive-search-controls button:hover {
+    background: #693b39;
+}
+
+.archive-search-result {
+    margin-top: 25px;
+}
+
+#archive-search-count {
+    font-size: 0.85rem;
+    color: #806e60;
+    margin-bottom: 15px;
+}
+
+#archive-search-results {
+    display: grid;
+    gap: 10px;
+}
+
+.archive-search-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding: 18px;
+    background: #fffdf9;
+    border: 1px solid #e0d6ca;
+    color: #40352f;
+    text-align: left;
+    font-family: inherit;
+    cursor: pointer;
+    width: 100%;
+}
+
+.archive-search-item:hover {
+    border-color: #a36c68;
+    background: #fdf9f4;
+}
+
+.archive-search-number {
+    color: #956b60;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+}
+
+.archive-search-item strong {
+    font-size: 1rem;
+    font-weight: normal;
+}
+
+.archive-search-item > span:not(.archive-search-number) {
+    font-size: 0.85rem;
+}
+
+.archive-search-item small {
+    color: #897d72;
+}
+
+.archive-search-status {
+    font-size: 0.75rem;
+}
+
+.archive-search-empty {
+    padding: 25px;
+    text-align: center;
+    color: #897d72;
+}
+
+@media (max-width: 600px) {
+
+    .archive-search {
+        padding: 20px 15px;
+    }
+
+    .archive-search-controls {
+        flex-direction: column;
+    }
+
+    .archive-search-controls input,
+    .archive-search-controls select,
+    .archive-search-controls button {
+        width: 100%;
+    }
+
+}

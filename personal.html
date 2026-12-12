@@ -51,6 +51,50 @@
                 一切の保証を行わない。
             </p>
         </section>
+        
+<!-- ARCHIVE SEARCH -->
+<section class="archive-search" id="archive-search">
+
+    <div class="archive-search-heading">
+        <p class="section-label">ARCHIVE SEARCH SYSTEM</p>
+        <h3>所蔵資料検索</h3>
+        <p>本史料館に収蔵された資料を検索できます。</p>
+    </div>
+
+    <div class="archive-search-controls">
+
+        <input
+            type="search"
+            id="archive-search-input"
+            placeholder="資料名・人物名・キーワードを入力"
+        >
+
+        <select id="archive-search-category">
+            <option value="all">すべての分類</option>
+            <option value="class-h">第一類　本丸運営史</option>
+            <option value="class-r">第二類　研究・調査史</option>
+            <option value="class-l">第三類　書簡・遺稿</option>
+            <option value="class-p">第四類　個人記録・覚書</option>
+            <option value="class-f">第五類　特異・断片資料</option>
+            <option value="class-n">第六類　非公式報告書</option>
+        </select>
+
+        <button type="button" id="archive-search-button">
+            検索
+        </button>
+
+    </div>
+
+    <div class="archive-search-result">
+        <p id="archive-search-count">
+            検索キーワードを入力してください。
+        </p>
+
+        <div id="archive-search-results"></div>
+    </div>
+
+</section>
+<!-- END ARCHIVE SEARCH -->
 
 
         <!-- CATEGORY -->
@@ -137,171 +181,158 @@
             <h2>収録資料目録</h2>
 
 
-            <!-- CLASS H -->
-            <div class="personal-document-class" id="class-h">
-
-                <div class="personal-class-heading">
-                    <span>CLASS H</span>
-                    <h3>第一類　本丸運営史</h3>
-                </div>
-
-                <div class="personal-document-list">
-
-                    <button type="button"
-                            class="personal-document-item document-link"
-                            data-document="h001">
-
-                        <span class="document-number">H-001</span>
-
-                        <div class="document-information">
-                            <h4>沙華本丸日録</h4>
-                            <p>沙華本丸の日々の記録</p>
-                            <small>作成者：沙華 ／ 資料形態：日誌</small>
-                        </div>
-
-                        <span class="document-status">一般公開</span>
-                    </button>
 
 
-<button type="button"
-        class="personal-document-item document-link"
-        data-document="h002">
 
-    <span class="document-number">H-002</span>
 
-    <div class="document-information">
-        <h4>四葩本丸日録</h4>
-        <p>四葩本丸における日々の記録</p>
-        <small>作成者：四葩 ／ 資料形態：日誌</small>
+<!-- CLASS H -->
+<div class="personal-document-class" id="class-h">
+
+    <div class="personal-class-heading">
+        <span>CLASS H</span>
+        <h3>第一類　本丸運営史</h3>
     </div>
 
-    <span class="document-status">一般公開</span>
-</button>
+    <div class="personal-document-list">
 
-
-
-          
-<button type="button"
-        class="personal-document-item document-link"
-        data-document="h003">
-
-    <span class="document-number">H-003</span>
-    <div class="document-information">
-        <h4>本丸継承記録</h4>
-        <p>波斯から珊瑚への本丸継承に関する記録</p>
-        <small>作成者：珊瑚 ／ 資料形態：回想録</small>
-    </div>
-    <span class="document-status">一般公開</span>
-</button>
-
-
-
-            <!-- CLASS R -->
-            <div class="personal-document-class" id="class-r">
-
-                <div class="personal-class-heading">
-                    <span>CLASS R</span>
-                    <h3>第二類　研究・調査史</h3>
-                </div>
-
-                <div class="personal-document-list">
-
-              
-<button type="button"
-        class="personal-document-item document-link"
-        data-document="r001">
-
-    <span class="document-number">R-001</span>
-    <div class="document-information">
-        <h4>神隠しに関する研究記録</h4>
-        <p>沙華による調査および個人的考察</p>
-        <small>作成者：沙華 ／ 資料形態：研究記録</small>
-    </div>
-    <span class="document-status">一般公開</span>
-</button>
-
-
-
-   
-<button type="button"
-        class="personal-document-item document-link"
-        data-document="r002">
-
-    <span class="document-number">R-002</span>
-    <div class="document-information">
-        <h4>霊力実験計画書</h4>
-        <p>空木および姫紫を対象とした霊力実験</p>
-        <small>発行：時の政府 ／ 資料形態：計画書</small>
-    </div>
-    <span class="document-status restricted">一部閲覧制限</span>
-</button>
-
-                    
-<button type="button"
-        class="personal-document-item document-link"
-        data-document="r003">
-
-    <span class="document-number">R-003</span>
-
-    <div class="document-information">
-        <h4>審神者・暁に関する記録</h4>
-        <p>暁の初期刀・加州清光による証言有</p>
-        <small>作成者：？？？ ／ 資料形態：研究記録</small>
-    </div>
-
-    <span class="document-status">一般公開</span>
-</button>
-
-
-                    　
-                </div>
+        <button type="button"
+                class="personal-document-item document-link"
+                data-document="h001">
+            <span class="document-number">H-001</span>
+            <div class="document-information">
+                <h4>沙華本丸日録</h4>
+                <p>沙華本丸の日々の記録</p>
+                <small>作成者：沙華 ／ 資料形態：日誌</small>
             </div>
+            <span class="document-status">一般公開</span>
+        </button>
 
-
-            <!-- CLASS L -->
-            <div class="personal-document-class" id="class-l">
-
-                <div class="personal-class-heading">
-                    <span>CLASS L</span>
-                    <h3>第三類　書簡・遺稿</h3>
-                </div>
-
-                <div class="personal-document-list">
-
-                    <button type="button"
-                            class="personal-document-item document-link"
-                            data-document="l001">
-
-                        <span class="document-number">L-001</span>
-
-                        <div class="document-information">
-                            <h4>空木遺稿</h4>
-                            <p>空木が姫紫に宛てた遺言書</p>
-                            <small>作成者：空木 ／ 宛先：姫紫</small>
-                        </div>
-
-                        <span class="document-status restricted">一部閲覧制限</span>
-                    </button>
-
-
-                    <button type="button"
-                            class="personal-document-item document-link"
-                            data-document="l002">
-
-                        <span class="document-number">L-002</span>
-
-                        <div class="document-information">
-                            <h4>兄より妹へ</h4>
-                            <p>空木が姫紫に宛てた書簡</p>
-                            <small>差出人：空木 ／ 宛先：姫紫</small>
-                        </div>
-
-                        <span class="document-status">一般公開</span>
-                    </button>
-
-                </div>
+        <button type="button"
+                class="personal-document-item document-link"
+                data-document="h002">
+            <span class="document-number">H-002</span>
+            <div class="document-information">
+                <h4>四葩本丸日録</h4>
+                <p>四葩本丸における日々の記録</p>
+                <small>作成者：四葩 ／ 資料形態：日誌</small>
             </div>
+            <span class="document-status">一般公開</span>
+        </button>
 
+        <button type="button"
+                class="personal-document-item document-link"
+                data-document="h003">
+            <span class="document-number">H-003</span>
+            <div class="document-information">
+                <h4>本丸継承記録</h4>
+                <p>波斯から珊瑚への本丸継承に関する記録</p>
+                <small>作成者：珊瑚 ／ 資料形態：回想録</small>
+            </div>
+            <span class="document-status">一般公開</span>
+        </button>
+
+    </div>
+</div>
+
+
+<!-- CLASS R -->
+<div class="personal-document-class" id="class-r">
+
+    <div class="personal-class-heading">
+        <span>CLASS R</span>
+        <h3>第二類　研究・調査史</h3>
+    </div>
+
+    <div class="personal-document-list">
+
+        <button type="button"
+                class="personal-document-item document-link"
+                data-document="r001">
+            <span class="document-number">R-001</span>
+            <div class="document-information">
+                <h4>神隠しに関する研究記録</h4>
+                <p>沙華による調査および個人的考察</p>
+                <small>作成者：沙華 ／ 資料形態：研究記録</small>
+            </div>
+            <span class="document-status">一般公開</span>
+        </button>
+
+        <button type="button"
+                class="personal-document-item document-link"
+                data-document="r002">
+            <span class="document-number">R-002</span>
+            <div class="document-information">
+                <h4>霊力実験計画書</h4>
+                <p>空木および姫紫を対象とした霊力実験</p>
+                <small>発行：時の政府 ／ 資料形態：計画書</small>
+            </div>
+            <span class="document-status restricted">一部閲覧制限</span>
+        </button>
+
+        <button type="button"
+                class="personal-document-item document-link"
+                data-document="r003">
+            <span class="document-number">R-003</span>
+            <div class="document-information">
+                <h4>審神者・暁に関する記録</h4>
+                <small>作成者：？？？ ／ 資料形態：研究記録</small>
+            </div>
+            <span class="document-status">一般公開</span>
+        </button>
+
+    </div>
+</div>
+
+
+<!-- CLASS L -->
+<div class="personal-document-class" id="class-l">
+
+    <div class="personal-class-heading">
+        <span>CLASS L</span>
+        <h3>第三類　書簡・遺稿</h3>
+    </div>
+
+    <div class="personal-document-list">
+
+        <button type="button"
+                class="personal-document-item document-link"
+                data-document="l001">
+            <span class="document-number">L-001</span>
+            <div class="document-information">
+                <h4>空木遺稿</h4>
+                <p>空木が姫紫に宛てた遺言書</p>
+                <small>作成者：空木 ／ 宛先：姫紫</small>
+            </div>
+            <span class="document-status restricted">一部閲覧制限</span>
+        </button>
+
+        <button type="button"
+                class="personal-document-item document-link"
+                data-document="l002">
+            <span class="document-number">L-002</span>
+            <div class="document-information">
+                <h4>兄より妹へ</h4>
+                <p>空木が姫紫に宛てた書簡</p>
+                <small>差出人：空木 ／ 宛先：姫紫</small>
+            </div>
+            <span class="document-status">一般公開</span>
+        </button>
+
+        <button type="button"
+                class="personal-document-item document-link"
+                data-document="l003">
+            <span class="document-number">L-003</span>
+            <div class="document-information">
+                <h4>姫紫遺稿</h4>
+                <p>姫紫が弟子に宛てた遺書</p>
+                <small>差出人：姫紫 ／ 宛先：庵</small>
+            </div>
+            <span class="document-status">一般公開</span>
+        </button>
+
+    </div>
+    
+</div>
 
 
 <!-- CLASS P -->
@@ -319,7 +350,7 @@
                 data-document="p001">
             <span class="document-number">P-001</span>
             <div class="document-information">
-                <h4>花と宝石の覚書</h4>
+                <h4>花晶録</h4>
                 <p>花・宝石の解説および花言葉、石言葉</p>
                 <small>作成者：沙華 ／ 資料形態：覚書</small>
             </div>
@@ -331,7 +362,7 @@
                 data-document="p002">
             <span class="document-number">P-002</span>
             <div class="document-information">
-                <h4>日々の記録</h4>
+                <h4>真菅の綴り</h4>
                 <p>審神者学校時代から綴られた個人的な日記</p>
                 <small>作成者：沙華 ／ 資料形態：日記</small>
             </div>
@@ -345,13 +376,7 @@
 <!-- CLASS F -->
 <div class="personal-document-class" id="class-f">
 
-
-
-<div class="personal-document-class" id="class-n">
-
- 
-
-      <div class="personal-class-heading">
+    <div class="personal-class-heading">
         <span>CLASS F</span>
         <h3>第五類　特異・断片資料</h3>
     </div>
@@ -364,8 +389,8 @@
             <span class="document-number">F-001</span>
             <div class="document-information">
                 <h4>未達の手紙</h4>
-                <p>待雪から沙華に宛てられた手紙</p>
-                <small>差出人：待雪 ／ 宛先：沙華</small>
+                <p>蠕?妛から豐呵庄に宛てられた手紙</p>
+                <small>差出人：蠕?妛 ／ 宛先：豐呵庄</small>
             </div>
             <span class="document-status restricted">原文判読困難</span>
         </button>
@@ -375,8 +400,9 @@
 
 
 <!-- CLASS N -->
+<div class="personal-document-class" id="class-n">
 
-     <div class="personal-class-heading">
+    <div class="personal-class-heading">
         <span>CLASS N</span>
         <h3>第六類　非公式報告書</h3>
     </div>
@@ -400,6 +426,7 @@
 
 
 
+
 <!-- DOCUMENT SOURCES -->
 <template id="document-h001">
     <section class="document-view">
@@ -418,10 +445,11 @@
 
         <div class="document-original">
             <h3>記録について</h3>
-            <p>審神者になった。</p>
+            <p>本資料は、沙華本丸において作成された
+                日々の記録を収録したものである。</p>
 
             <h3>第一日</h3>
-            <p>ここに最初の日の記録を記載する。</p>
+            <p>現在、記録本文の整理・収録作業中。</p>
         </div>
 
         <div class="document-view-footer">
@@ -511,9 +539,11 @@
 </template>
 
 
+
 <!-- R-001 -->
 <template id="document-r001">
     <section class="document-view">
+
         <div class="document-view-header">
             <span>PERSONAL ARCHIVE / R-001</span>
             <h2>神隠しに関する研究記録</h2>
@@ -528,6 +558,7 @@
         </div>
 
         <div class="document-original">
+
             <h3>研究概要</h3>
             <p>
                 本資料は、審神者・沙華による
@@ -535,14 +566,341 @@
                 収録したものである。
             </p>
 
-            <p>現在、記録本文の整理・収録作業中。</p>
+            <h3>1-1．研究の背景</h3>
+
+            <p>
+                神隠しとは、刀剣男士と審神者との関係において
+                発生するとされる、特定の人間および刀剣男士の
+                存在が現世から消失する現象である。
+            </p>
+
+            <p>
+                審神者学校で使用される教科書において、
+                神隠しに関する事項の第二章「発生要因」では、
+                「神隠しの発生には、刀剣男士と審神者の間に
+                形成された強い結びつきや、刀剣男士側の執着が
+                関係すると考えられている。ただし、発生条件は
+                完全には解明されておらず、単一の要因によって
+                説明することはできない」とされている。
+            </p>
+
+            <p>
+                このように、神隠しについては従来から
+                刀剣男士と審神者の関係性に着目した見解が
+                示されているものの、具体的な発生条件や
+                発生後の影響については、未だ不明な点が多い。
+                体系的な調査および記録の蓄積も十分になされているとは
+                言い難い。
+            </p>
+
+            <p>
+                筆者が本現象について調査を開始する契機となったのは、
+                自身の日記の記述と、近侍である加州清光からの
+                証言であった。
+            </p>
+
+            <p>
+                筆者は過去の日記を読み返す中で、
+                「ゆきちゃん」および「ほたるくん」という人物について
+                繰り返し記述していることに気づいた。
+                しかし、当該人物に該当する人物の記憶が筆者自身にはなく、
+                記述された内容と自身の記憶との間に
+                明らかな不一致が認められた。
+            </p>
+
+            <p>
+                その後、加州清光から過去の出来事について
+                証言を得たことで、筆者の記憶から失われた人物が
+                実在していた可能性が浮上した。
+            </p>
+
+            <p>
+                これらの経緯から、筆者は当該現象が単なる
+                記憶の混乱や記録上の不備によるものではなく、
+                特定の条件下で人間の記憶および現世における
+                記録そのものに影響を及ぼす現象である可能性を考えた。
+            </p>
+
+            <p>
+                そこで、同様の出来事を経験した可能性のある人物への
+                聞き取り調査、および政府への資料照会・調査申請を行い、
+                神隠しに関する情報の収集と整理を開始した。
+            </p>
+
+
+            <h3>1-2．研究の目的</h3>
+
+            <p>
+                本研究では、神隠しによる影響を体験した可能性のある
+                人物および関係者への聞き取り調査、ならびに政府への
+                資料照会・調査申請を通じて、神隠しの発生条件と
+                その特徴を明らかにすることを目的とする。
+            </p>
+
+            <p>具体的には、以下の三点について検討する。</p>
+
+            <p>
+                第一に、神隠しの発生に関係すると考えられる条件を整理し、
+                刀剣男士の個体差および神域との関連について検討する。
+            </p>
+
+            <p>
+                第二に、神隠しが発生した際、人間の記憶、
+                現世における公的記録、および刀剣男士の記憶に
+                どのような影響が生じるのかを整理する。
+            </p>
+
+            <p>
+                第三に、神域の消失条件と、神域からの生還可能性について、
+                既存の記録および証言をもとに考察する。
+            </p>
+
+            <p>
+                なお、本研究で扱う情報には、関係者の証言や
+                欠損した記録に基づくものが含まれる。
+                そのため、確認された事実と筆者による推測・考察とを区別し、
+                現段階で結論を得られていない事項については、
+                今後の調査課題として扱うこととする。
+            </p>
+
+
+            <h3>2-1．神隠しの発生条件</h3>
+
+            <p>
+                聞き取り調査および政府保有資料の確認から、
+                神隠しの発生には、少なくとも以下の二つの条件が
+                関係していることが示唆された。
+            </p>
+
+            <p>
+                第一に、対象となる人間の真名を刀剣男士が知っていることである。
+            </p>
+
+            <p>
+                第二に、当該刀剣男士が神域を展開できる個体であることである。
+            </p>
+
+            <p>
+                刀剣男士は付喪神であり、すべての個体が神域を所持し、
+                あるいは神域を展開・移動させる能力を
+                有しているわけではない。
+                そのため、刀剣男士であるという事実のみをもって、
+                神隠しを引き起こす能力を有すると判断することはできない。
+            </p>
+
+            <p>
+                なお、神隠しの発生には、審神者と刀剣男士との間に
+                形成された強い結びつきや、刀剣男士側の執着も
+                関係する可能性がある。
+                しかし、これらの要因と前述の二条件との具体的な関係については、
+                現段階では十分に明らかになっていない。
+            </p>
+
+
+            <h3>2-2．神隠し発生後の記憶および記録への影響</h3>
+
+            <p>
+                神隠しが発生した場合、対象となった人間および刀剣男士は、
+                現世における記録と人間の記憶から、
+                その存在が抹消されることが確認された。
+            </p>
+
+            <p>
+                政府保有資料においても、書類や記録媒体そのものが
+                消失するとは限らず、記録の一部が残存しているにもかかわらず、
+                当該資料が誰に関するものであったかを特定できない
+                事例が確認されている。
+                これにより、神隠しは個人の記憶のみならず、
+                現世における情報の保存および管理にも
+                影響を及ぼす現象であると考えられる。
+            </p>
+
+            <p>
+                一方、刀剣男士の記憶については、
+                人間の記憶と同様の影響が直ちに生じるわけではないことが
+                確認された。
+            </p>
+
+            <p>
+                筆者の近侍である加州清光は、
+                筆者自身が記憶していない過去の出来事について、
+                具体的な証言を行っている。
+                このことから、少なくとも神隠しの発生直後においては、
+                刀剣男士の記憶が保持される場合があると考えられる。
+            </p>
+
+            <p>
+                ただし、刀剣男士の記憶が神隠しの影響を
+                どの程度受けるのか、また、その記憶が
+                永続的に保持されるのかについては、未解明である。
+            </p>
+
+
+            <h3>2-3．神域の特徴および消失条件</h3>
+
+            <p>
+                神域は、特定の刀剣男士が展開する領域であり、
+                神隠しの発生に関係する空間であるとされる。
+            </p>
+
+            <p>
+                神域の消失については、当該領域を展開している
+                刀剣男士の霊力・神力が尽きた時点で崩壊すると考えられる。
+                また、当該刀剣男士の顕現が解けた場合にも、
+                神域は消失すると推測される。
+            </p>
+
+            <p>
+                ただし、神域の消失と、神隠しに遭った人間の帰還との
+                関係については、明確な記録が確認されていない。
+            </p>
+
+            <p>
+                現存する記録上、神域から生還した人物の事例は確認できなかった。
+                また、仮に神域から現世へ帰還できたとしても、
+                当該人物は現世の人間の記憶および記録から
+                存在を抹消されているため、本人の身元や
+                帰還以前の生活を特定することは極めて困難であると考えられる。
+            </p>
+
+
+            <h3>3-1．神隠しの発生条件について</h3>
+
+            <p>
+                本研究では、神隠しの発生に、対象となる人間の真名を
+                知っていること、および刀剣男士が神域を展開できる
+                個体であることの二条件が関係している可能性が示された。
+            </p>
+
+            <p>
+                審神者学校の教科書では、神隠しの発生要因として、
+                刀剣男士と審神者との強い結びつきや、
+                刀剣男士側の執着が挙げられている。
+                本研究で得られた知見は、これらの従来の見解を
+                否定するものではなく、神隠しが発生するための
+                具体的な条件を補足するものであると考えられる。
+            </p>
+
+            <p>
+                特に、真名を知られることが発生条件に含まれる点については、
+                真名が単なる個人の識別情報ではなく、
+                対象となる人間の存在そのものと深く関係している
+                可能性が考えられる。
+            </p>
+
+            <p>
+                ただし、真名を知ることが神隠しの成立に
+                どのような作用を及ぼすのかについては、
+                現段階では明らかになっていない。
+                今後は、真名と神域の関係について、
+                さらなる調査が必要である。
+            </p>
+
+
+            <h3>3-2．記憶および記録の消失について</h3>
+
+            <p>
+                神隠しによって人間の記憶と現世の記録の双方から
+                対象者の存在が抹消されるという特徴は、
+                本現象の重大な問題点であると考えられる。
+            </p>
+
+            <p>
+                一般的な失踪事案では、本人の記録や周囲の人間の記憶を
+                手がかりとして、失踪以前の生活や交友関係を
+                追跡することが可能である。
+                しかし、神隠しの場合には、その手がかり自体が失われるため、
+                従来の捜索方法では対象者の特定が困難となる。
+            </p>
+
+            <p>
+                また、記録媒体そのものが残存していたとしても、
+                そこに記載された人物と現実の人物との対応関係が
+                失われる場合がある。
+                このことから、神隠しは単なる記憶喪失や記録の消失とは異なり、
+                対象者の存在を認識するための基盤そのものに
+                影響を及ぼす現象である可能性が考えられる。
+            </p>
+
+            <p>
+                一方、刀剣男士の記憶には、神隠しの影響が
+                直ちには及ばない可能性が示された。
+                しかし、刀剣男士の記憶がどの程度の期間保持されるのかについては
+                不明であり、永続的な記憶の保持を保証するものではない。
+            </p>
+
+            <p>
+                仮に刀剣男士の記憶にも時間の経過とともに
+                影響が生じるのであれば、神隠しに遭った人物の存在を
+                証明できる手段は、さらに限定されることになる。
+                この点については、今後も継続的な観察および記録が必要である。
+            </p>
+
+
+            <h3>3-3．神域の消失と生還可能性について</h3>
+
+            <p>
+                神域を展開する刀剣男士の霊力・神力が尽きること、
+                あるいは顕現が解けることによって
+                神域が消失する可能性が考えられる。
+            </p>
+
+            <p>
+                しかし、神域の消失が必ずしも神隠しに遭った人物の
+                帰還を意味するとは限らない。
+                現存する記録からは、神域の消失後に対象者が
+                どのような状態になるのかを確認することができず、
+                生還の可能性についても結論を出すには至っていない。
+            </p>
+
+            <p>
+                また、神域から帰還した人物が存在したとしても、
+                現世の記録および人間の記憶からその存在が
+                抹消されている以上、帰還者として認識されない可能性がある。
+                したがって、現段階で生還事例が確認されていないことをもって、
+                生還が不可能であると断定することは適切ではないと考える。
+            </p>
+
+
+            <h3>4．今後の課題</h3>
+
+            <p>
+                今後の調査においては、神隠しに関する欠損資料の
+                収集および整理を継続するとともに、
+                記憶喪失や身元不明の状態で保護された人物に対する
+                情報照会および支援体制の整備が必要であると考える。
+            </p>
+
+            <p>
+                特に、神隠しの発生によって本人の存在を証明する
+                記録が失われる可能性を踏まえ、
+                通常の失踪事案とは異なる観点から
+                資料を保全する必要がある。
+            </p>
+
+            <p>
+                また、神隠しの影響を受けた刀剣男士の記憶についても、
+                継続的な聞き取りと記録を行うことが望ましい。
+            </p>
+
+            <p>
+                本研究では神隠しの発生条件および特徴について
+                一定の整理を行ったものの、その発生機序や神域の内部構造、
+                生還の可能性については未解明の部分が多く残されている。
+                今後も関係者の証言および政府保有資料の収集を継続し、
+                神隠しによって失われた存在を記録上からも見失わないための
+                調査を進めていく必要がある。
+            </p>
+
         </div>
 
         <div class="document-view-footer">
             <span>END OF DOCUMENT</span>
         </div>
+
     </section>
 </template>
+
 
 
 <!-- R-002 -->
@@ -599,9 +957,8 @@
         <div class="document-metadata">
             <p>資料番号：R-003</p>
             <p>対象者：審神者名 暁</p>
-            <p>作成者：？？？</p>
+            <p>作成者：時の政府</p>
             <p>資料形態：研究記録</p>
-            <p>関連資料：初期刀・加州清光による証言</p>
         </div>
 
         <div class="document-original">
@@ -616,7 +973,7 @@
             <h3>証言記録</h3>
 
             <p>
-                生前、政府に保護されている間にとある女と接触。以降、底知れぬ力を得る様になる。本丸崩壊前の様に常に健康的な生活を送れていた様子ではなく、何処か苦痛に耐え忍ぶような表情を見せるときもあった。部屋には砂の様なものが落ちており疑問に思う点も多い。加州清光は、何か言いたげな表情をしていた。
+                生前、政府に保護されている間にとある研究者と接触。以降、底知れぬ力を得る様になる。本丸崩壊前の様に常に健康的な生活を送れていた様子ではなく、何処か苦痛に耐え忍ぶような表情を見せるときもあった。部屋には砂の様なものが落ちており疑問に思う点も多い。加州清光は、何か言いたげな表情をしていた。
             </p>
 
             <h3>備考</h3>
@@ -642,7 +999,7 @@
     <section class="document-view">
         <div class="document-view-header">
             <span>PERSONAL ARCHIVE / L-001</span>
-            <h2>遺言書</h2>
+            <h2>空木遺稿</h2>
             <p>第三類　書簡・遺稿</p>
         </div>
 
@@ -737,12 +1094,108 @@
 </template>
 
 
-<!-- P-001 花と宝石の覚書 -->
-<template id="document-p001">
+<!-- L-003 -->
+<template id="document-l003">
     <section class="document-view">
         <div class="document-view-header">
+            <span>PERSONAL ARCHIVE / L-003</span>
+            <h2>姫紫遺稿</h2>
+            <p>第三類　書簡・遺稿</p>
+        </div>
+
+        <div class="document-metadata">
+            <p>資料番号：L-003</p>
+            <p>差出人：姫紫</p>
+            <p>宛先：庵</p>
+            <p>資料形態：遺書</p>
+            <p>公開区分：一般公開</p>
+        </div>
+
+        <div class="document-original">
+            <h3>遺書</h3>
+
+            <p>
+                私には、大切な兄がいた。<br>
+                兄さんが襲撃にあった日、私は何も知らずに呑気に金平糖を食べていた。<br>
+                兄さんの三日月達が知らせに来てくれたの。<br>
+                それでやっと、もう全部手遅れだったって知ったの。今まで何も思わなかったのに、全部取り返しが付かなくなってから、初めて、あの本丸の日々が恋しくて恋しくて、仕方がなくなった。
+            </p>
+
+            <p>
+                緋菜は、兄さんと一緒に死んだと思って、今生を生きようと思ったの。
+            </p>
+
+            <p>
+                兄さんと呼べなくてごめんなさい。<br>
+                緋菜と呼ばれなくてごめんなさい。
+            </p>
+
+            <p>
+                すごく嬉しかった。また私に会いに来てくれたこと。でも、私が貴方を兄さんと呼んでしまったら、木蓮じゃなくて、空木の人生の延長線になってしまう気がして。怖くて仕方が無いの。
+            </p>
+
+            <p>
+                正直、私はもう貴方に審神者を続けてほしくない。歴史なんて護らなくたっていい。
+                でもそれでも貴方が引かないというならば。師として伝えなければならない。
+            </p>
+
+            <p>
+                絶対に幸せに、生きていくのよ。<br>
+                一人になってはいけない。<br>
+                絶対に散らないで、折れないで。
+            </p>
+
+            <p>
+                もし誰かに幸せかと問われれば、直ぐに幸せだと胸を張って、理由まで簡潔に述べなさい。<br>
+                そんな人生を生きてほしい。<br>
+                師匠との約束よ。守れるかしら？なんてね。
+            </p>
+
+            <p>
+                もしも逢えたなら、今度は一緒にお酒でも飲みましょう。
+            </p>
+
+            <p>
+                私達、本当の兄妹じゃなかった。<br>
+                結局は、兄妹ごっこだったのかもしれない。<br>
+                でもね、大好きよ。庵兄さん。
+            </p>
+
+            <p class="document-signature">
+                緋菜より
+            </p>
+
+             <div class="document-postscript"></div>
+            <p>　</p>
+            <p>　</p>
+            <p>　</p>
+            <p>　</p>
+            <p>　</p>
+            <p>　</p>
+            <p>　</p>
+
+                <p>
+                あと、兄さんを護ってね。　あんた、神様なんだから。
+                </p>
+            </div>
+        </div>
+
+        <div class="document-view-footer">
+            <span>END OF DOCUMENT</span>
+        </div>
+    </section>
+</template>
+
+
+
+
+<!-- P-001 花晶録 -->
+<template id="document-p001">
+    <section class="document-view">
+
+        <div class="document-view-header">
             <span>PERSONAL ARCHIVE / P-001</span>
-            <h2>花と宝石の覚書</h2>
+            <h2>花晶録</h2>
             <p>第四類　個人記録・覚書</p>
         </div>
 
@@ -754,7 +1207,9 @@
         </div>
 
         <div class="document-original">
+
             <h3>資料概要</h3>
+
             <p>
                 花および宝石に関する解説、
                 それぞれに伝えられる花言葉・石言葉を
@@ -772,22 +1227,211 @@
             </p>
 
             <h3>収録内容</h3>
-            <p>現在、本文の整理・収録作業中。</p>
+
+            <h3>第一帖　名前の候補</h3>
+
+            <p>9月20日　さき➡咲　桜</p>
+　　　　　　　<p></p>
+            <p>迷迭香　まんねんろう</p>
+            <p>彼岸花　曼珠沙華　まんじゅしゃげ</p>
+            <p>彼岸（ひがん）</p>
+            <p>沙華（さはな？しゃげ？）</p>
+            <p>
+                赤い花。紅。白。少し寂しい感じがする。 </p>
+            <p>
+                また会える日を楽しみに　諦め
+            </p>
+            <p>紫苑　紫色の花。漢字が好き。</p>
+            <p>「忘れない」という意味があるらしい。
+            </p>
+            <p>
+                「沙」の字を使いたい。
+            </p>
+
+
+            <h3>第二帖　大切な人たちの名前</h3>
+
+            <p>
+                人の名前には、
+                それぞれに意味があって、色があって、
+                その人らしいものを見つけるのは楽しい。
+            </p>
+
+
+            <!-- 姫紫 -->
+            <h4>姫紫</h4>
+
+            <h5>勿忘草（別称）・姫紫苑・姫紫花菜</h5>
+            <ul>
+                <li>色：紫、薄紫、薄い水色</li>
+                <li>花言葉：追憶、君を忘れない</li>
+            </ul>
+            <p>
+               小さくて可愛らしい。
+               勿忘草は「私を忘れないで」
+               姫紫苑は 「君を忘れない」という意味があるらしい。対みたい。
+            </p>
+            <p>
+                姫、という字をつけると少し華やかになる。
+                紫色がよく似合う名前だと思う。
+                同じような名前のお花が沢山あることが分かった。
+            </p>
+
+
+            <!-- 待雪 -->
+            <h4>待雪</h4>
+
+            <h5>待雪草（スノードロップ）</h5>
+            <ul>
+                <li>色：白、緑</li>
+                <li>花言葉：希望、慰め</li>
+            </ul>
+            <p>
+                雪の中から咲く、小さな白いお花。
+                花びらの先に緑色が入っているのが可愛い。
+            </p>
+            <p>
+                雪を待つ、という名前がとても綺麗。
+                寒い季節にも咲くところが好き。
+            </p>
+
+
+            <!-- 青瑪 -->
+            <h4>青瑪</h4>
+
+            <h5>青瑪瑙（ブルーアゲート）</h5>
+            <ul>
+                <li>色：青、青灰色、淡い水色</li>
+                <li>石の特徴：縞模様、半透明のものもある</li>
+                <li>石言葉：冷静、集中、勇気</li>
+            </ul>
+            <p>
+                瑪瑙という石は模様がひとつひとつ違うらしい。
+                青色にもいろいろあって、見ているだけで楽しい。
+            </p>
+            <p>
+                青瑪という字の並びが好き。
+                少し硬質で、涼しげな印象。
+            </p>
+
+
+            <!-- 四葩 -->
+            <h4>四葩</h4>
+
+            <h5>紫陽花のこと</h5>
+            <ul>
+                <li>色：青、紫、桃色、白</li>
+                <li>別称：四葩（よひら）</li>
+                <li>花言葉：移り気、辛抱強さ、家族団欒</li>
+            </ul>
+            <p>
+                紫陽花の別の呼び方。
+                四枚の花びらを意味するらしい。
+            </p>
+            <p>
+                色が変わるところも面白い。
+                同じお花なのに、色によって印象が全然違う。
+                四葩という漢字がとても綺麗。
+            </p>
+
+
+            <!-- 空木 -->
+            <h4>空木</h4>
+
+            <h5>空木・卯の花</h5>
+            <ul>
+                <li>色：白</li>
+                <li>花言葉：秘密、謙虚、古風</li>
+            </ul>
+            <p>
+                白くて小さなお花がたくさん咲く。
+                卯の花とも呼ばれるらしい。
+            </p>
+            <p>
+                枝の中が空洞になっていることから
+                空木という名前がついたそう。
+                姫空木というちいさな空木の品種もある。
+                「秘密」という花言葉が少し気になる。
+                白いお花は清楚で綺麗。    
+            </p>
+
+
+            <!-- 波斯 -->
+            <h4>波斯</h4>
+
+            <h5>波斯菊（コスモス）</h5>
+            <ul>
+                <li>色：桃色、白、赤、黄色、橙色</li>
+                <li>花言葉：調和、乙女の真心</li>
+            </ul>
+            <p>
+                コスモスのことを波斯菊というらしい。
+                波斯はペルシャのこと。
+                花びらが綺麗に並んでいて、
+                すっきりとした形をしている。
+                色がたくさんあるのも素敵。
+            </p>
+            <p>
+                波斯という字も、なんだか異国の雰囲気があって好き。
+            </p>
+
+
+            <!-- 珊瑚 -->
+            <h4>珊瑚</h4>
+
+            <h5>珊瑚（コーラル）</h5>
+            <ul>
+                <li>色：赤、桃色、白、橙色</li>
+                <li>石言葉：幸福、長寿、成長</li>
+            </ul>
+            <p>
+                海の中で育つもの。
+                宝石になる珊瑚は、植物ではなく生き物なのだそう。
+                赤や桃色のものが可愛い。
+                海の中にこんな綺麗なものがあるなんて不思議。
+                珊瑚という漢字も丸みがあって好き。
+            </p>
+
+
+            <!-- 曙 -->
+            <h4>曙</h4>
+
+            <h5>曙色</h5>
+            <ul>
+                <li>色：淡い紅色、薄橙色</li>
+                <li>連想：夜明け、朝焼け、日の出</li>
+            </ul>
+            <p>
+                夜が明ける頃の空の色。
+                赤と橙色が混ざったような、優しい色。
+                暗い空が少しずつ明るくなっていくのが綺麗。
+                曙という字には、夜明けという意味がある。
+                花や宝石ではないけれど、色の名前も素敵だと思う。
+            </p>
+            <p>
+                みんな、それぞれ違う色をしている。
+                同じ花でも、咲く場所や季節によって
+                少しずつ違う顔を見せるらしい。
+                その人に似合うものを探している時間も好き。
+            </p>
+
+
         </div>
 
         <div class="document-view-footer">
             <span>END OF DOCUMENT</span>
         </div>
+
     </section>
 </template>
 
 
-<!-- P-002 日々の記録 -->
+<!-- P-002 真菅の綴り -->
 <template id="document-p002">
     <section class="document-view">
         <div class="document-view-header">
             <span>PERSONAL ARCHIVE / P-002</span>
-            <h2>日々の記録</h2>
+            <h2>真菅の綴り</h2>
             <p>第四類　個人記録・覚書</p>
         </div>
 
@@ -826,7 +1470,7 @@
 </template>
 
 
-<!-- F-001 花に寄せる詩 -->
+<!-- N-001 花に寄せる詩 -->
 <template id="document-n001">
     <section class="document-view">
         <div class="document-view-header">
@@ -849,10 +1493,10 @@
 
     <p>
         姫紫本丸に所属する歌仙兼定によって
-        詠まれた三首の詩。
+        詠まれた詩。
     </p>
 
-    <h3>第一首</h3>
+    <h3>第一首　忍音のころ</h3>
      <p>
         卯の花の匂う垣根に<br>
         ほととぎす<br>
@@ -861,7 +1505,7 @@
         夏は来ぬ
     </p>
 
-    <h3>第二首</h3>
+    <h3>第二首　名残の名</h3>
 
     <p>
         何もかも<br>
@@ -871,13 +1515,43 @@
         名を我と呼ぶ
     </p>
 
-    <h3>第三首</h3>
+    <h3>第三首　春隣</h3>
     
      <p>
         散りゆく秋を<br>
         越えゆけば<br>
         君と見るべき<br>
         春もあるらむ
+    </p>
+
+        <h3>第四首　四つに結ぶ</h3>
+
+    <p>
+        雨宿り<br>
+        軒に集いし<br>
+        花毬の<br>
+        ひとひらごとに<br>
+        想いを結ぶ
+    </p>
+
+    <h3>第五首　波のゆくさき</h3>
+
+    <p>
+        千重の波<br>
+        寄せては返す<br>
+        岸辺にも<br>
+        風の残せし<br>
+        名を呼ぶ人あり
+    </p>
+
+    <h3>第六首　海底に咲く</h3>
+
+    <p>
+        深き海<br>
+        誰にも知られぬ<br>
+        星の跡<br>
+        拾い集めて<br>
+        明日へ語らむ
     </p>
 </div>
 
@@ -889,7 +1563,7 @@
 </template>
 
 
-<!-- N-001 未達の手紙 -->
+<!-- F-001 未達の手紙 -->
 <template id="document-f001">
     <section class="document-view">
         <div class="document-view-header">
@@ -1041,6 +1715,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
 });
 </script>
+
+<script src="archive-search.js"></script>
 
 </body>
 </html>
