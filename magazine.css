@@ -1,0 +1,862 @@
+
+@charset "UTF-8";
+
+:root {
+    --mag-red: #8b3035;
+    --mag-dark: #292929;
+    --mag-gray: #777;
+    --mag-line: #dedbd5;
+    --mag-paper: #f5f4f0;
+    --mag-white: #fff;
+    --mag-cream: #eee8df;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--mag-paper);
+    color: var(--mag-dark);
+    font-family: "Yu Mincho", "Hiragino Mincho ProN",
+        "Noto Serif JP", serif;
+    line-height: 1.9;
+}
+
+body.modal-open {
+    overflow: hidden;
+}
+
+button,
+a {
+    font: inherit;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* HEADER */
+
+.mag-header {
+    position: relative;
+    padding: 22px 6%;
+    background: var(--mag-white);
+    border-bottom: 1px solid var(--mag-line);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.back-link,
+.header-label {
+    font-size: 11px;
+    color: var(--mag-gray);
+}
+
+.mag-logo {
+    text-align: center;
+}
+
+.mag-logo span {
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--mag-gray);
+}
+
+.mag-logo h1 {
+    margin: 0;
+    font-size: 29px;
+    font-weight: normal;
+    letter-spacing: 9px;
+}
+
+.mag-logo p {
+    margin: 0;
+    font-size: 10px;
+    color: var(--mag-gray);
+}
+
+/* HERO */
+
+.mag-hero {
+    text-align: center;
+    padding: 90px 20px 65px;
+    background: var(--mag-cream);
+}
+
+.section-en {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--mag-red);
+}
+
+.mag-hero h2 {
+    font-size: clamp(40px, 6vw, 65px);
+    font-weight: normal;
+    letter-spacing: 12px;
+    margin: 15px 0;
+}
+
+.mag-description {
+    font-size: 13px;
+    line-height: 2.2;
+    color: #625a52;
+}
+
+.hero-line {
+    width: 55px;
+    height: 1px;
+    background: var(--mag-red);
+    margin: 35px auto;
+}
+
+.mag-subtitle {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--mag-gray);
+}
+
+/* ISSUE LIST */
+
+.issue-section {
+    max-width: 1100px;
+    margin: 80px auto;
+    padding: 0 35px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--mag-line);
+    padding-bottom: 20px;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 27px;
+    font-weight: normal;
+    letter-spacing: 4px;
+    margin: 0;
+}
+
+.section-heading .section-en {
+    margin-bottom: 5px;
+}
+
+.issue-count {
+    font-size: 11px;
+    color: var(--mag-red);
+}
+
+.issue-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 35px;
+}
+
+.issue-card {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: none;
+    background: transparent;
+    text-align: left;
+    color: inherit;
+    cursor: pointer;
+}
+
+.issue-cover {
+    aspect-ratio: 3 / 4;
+    padding: 13px;
+    background: #e9e0d4;
+    box-shadow: 0 5px 15px rgba(0,0,0,.09);
+    transition: transform .3s, box-shadow .3s;
+}
+
+.issue-card:hover .issue-cover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0,0,0,.13);
+}
+
+.cover-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border: 1px solid #c7b9a8;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.cover-government,
+.cover-volume {
+    font-size: 8px;
+    color: #76675a;
+}
+
+.cover-volume {
+    margin-top: 5px;
+    font-family: Arial, sans-serif;
+    letter-spacing: 2px;
+}
+
+.cover-title {
+    margin-top: 25%;
+}
+
+.cover-title small {
+    font-family: Arial, sans-serif;
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: var(--mag-red);
+}
+
+.cover-title h3 {
+    font-size: clamp(20px, 2.5vw, 29px);
+    line-height: 1.6;
+    letter-spacing: 2px;
+    font-weight: normal;
+    margin: 12px 0;
+}
+
+.cover-title p {
+    font-size: 10px;
+    color: var(--mag-red);
+}
+
+.cover-decoration {
+    margin-top: auto;
+    text-align: right;
+    font-size: 21px;
+    letter-spacing: 5px;
+    color: rgba(139,48,53,.7);
+}
+
+.cover-date {
+    margin-top: 8px;
+    font-size: 9px;
+    color: #76675a;
+}
+
+.issue-info {
+    padding: 18px 3px;
+}
+
+.issue-number {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--mag-red);
+}
+
+.issue-info h3 {
+    font-size: 16px;
+    font-weight: normal;
+    margin: 7px 0;
+}
+
+.issue-info p {
+    font-size: 11px;
+    color: var(--mag-gray);
+    margin: 0;
+}
+
+.read-label {
+    display: inline-block;
+    margin-top: 15px;
+    font-size: 11px;
+    color: var(--mag-red);
+    border-bottom: 1px solid var(--mag-red);
+    padding-bottom: 3px;
+}
+
+.coming-cover {
+    aspect-ratio: 3 / 4;
+    background: #e5e2dc;
+    color: #888078;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+    border: 1px solid #d4d0c8;
+    text-align: center;
+}
+
+.coming-cover span,
+.coming-cover small {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.coming-cover div {
+    font-size: 25px;
+    line-height: 1.8;
+    letter-spacing: 5px;
+}
+
+.coming-label {
+    display: inline-block;
+    margin-top: 15px;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    color: #999;
+    letter-spacing: 2px;
+}
+
+/* FOOTER */
+
+.mag-footer {
+    padding: 45px 15px;
+    text-align: center;
+    background: #e9e5dd;
+    color: var(--mag-gray);
+}
+
+.mag-footer p {
+    font-size: 20px;
+    letter-spacing: 7px;
+    color: var(--mag-dark);
+    margin: 0;
+}
+
+.mag-footer small {
+    font-family: Arial, sans-serif;
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+.mag-footer a {
+    display: block;
+    margin-top: 20px;
+    font-size: 11px;
+    color: var(--mag-red);
+}
+
+/* MODAL */
+
+.mag-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.mag-modal.is-open {
+    display: flex;
+}
+
+.modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(20, 18, 17, .78);
+    backdrop-filter: blur(3px);
+}
+
+.modal-window {
+    position: relative;
+    z-index: 1;
+    width: min(900px, 100%);
+    height: min(90vh, 1000px);
+    background: var(--mag-paper);
+    box-shadow: 0 15px 60px rgba(0,0,0,.3);
+    display: flex;
+    flex-direction: column;
+    animation: modalAppear .3s ease;
+}
+
+@keyframes modalAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.modal-toolbar {
+    flex-shrink: 0;
+    height: 55px;
+    padding: 0 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    border-bottom: 1px solid var(--mag-line);
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: var(--mag-gray);
+}
+
+.modal-close {
+    width: 36px;
+    height: 36px;
+    border: none;
+    background: transparent;
+    font-size: 30px;
+    color: var(--mag-gray);
+    cursor: pointer;
+}
+
+.modal-close:hover {
+    color: var(--mag-red);
+}
+
+.modal-scroll {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    flex: 1;
+}
+
+/* ARTICLE COVER */
+
+.article-cover {
+    min-height: 850px;
+    padding: 35px 45px;
+    background: #eee8df;
+    border-bottom: 1px solid #d9d0c4;
+}
+
+.article-cover-top,
+.article-cover-bottom {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #71665c;
+}
+
+.article-kicker {
+    margin-top: 100px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 5px;
+    color: var(--mag-red);
+}
+
+.article-cover h2 {
+    font-size: clamp(42px, 7vw, 70px);
+    font-weight: normal;
+    line-height: 1.45;
+    letter-spacing: 5px;
+    color: #302c29;
+    margin: 20px 0;
+}
+
+.article-subtitle {
+    font-size: 17px;
+    letter-spacing: 3px;
+    color: var(--mag-red);
+}
+
+.article-cover-photo {
+    margin: 55px 0 35px auto;
+    width: 75%;
+    height: 280px;
+    background: #d4c9bb;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #796d60;
+}
+
+.article-cover-photo span {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.article-cover-photo p {
+    font-size: 13px;
+}
+
+.article-cover-bottom {
+    border-top: 1px solid #c7b9a8;
+    padding-top: 15px;
+}
+
+/* ARTICLE SECTIONS */
+
+.article-section {
+    padding: 75px 12%;
+    background: #fff;
+    border-bottom: 1px solid var(--mag-line);
+}
+
+.article-section h2 {
+    font-size: 27px;
+    font-weight: normal;
+    letter-spacing: 4px;
+    margin: 0 0 35px;
+}
+
+.article-section > p:not(.section-en):not(.signature) {
+    font-size: 14px;
+    line-height: 2.3;
+}
+
+.signature {
+    text-align: right;
+    margin-top: 35px;
+    color: var(--mag-red);
+}
+
+/* CONTENTS */
+
+.contents-row {
+    display: flex;
+    gap: 25px;
+    padding: 22px 0;
+    border-top: 1px solid var(--mag-line);
+}
+
+.contents-row > span {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    color: var(--mag-red);
+}
+
+.contents-row strong {
+    font-size: 12px;
+    color: var(--mag-red);
+}
+
+.contents-row p {
+    margin: 3px 0;
+    font-size: 17px;
+}
+
+.contents-row small {
+    font-size: 11px;
+    color: var(--mag-gray);
+}
+
+/* FEATURE */
+
+.article-feature {
+    background: #fff;
+}
+
+.article-feature-heading {
+    padding: 85px 12%;
+    background: #eee8df;
+}
+
+.article-feature-heading > span {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 4px 15px;
+    background: var(--mag-red);
+    color: white;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.article-feature-heading h2 {
+    font-size: clamp(38px, 6vw, 58px);
+    line-height: 1.5;
+    font-weight: normal;
+    letter-spacing: 5px;
+    margin: 25px 0;
+}
+
+.article-feature-heading > p:last-child {
+    color: var(--mag-red);
+    letter-spacing: 3px;
+}
+
+.article-lead {
+    padding: 60px 12%;
+    border-bottom: 1px solid var(--mag-line);
+}
+
+.article-lead p {
+    font-size: 14px;
+    line-height: 2.4;
+}
+
+.article-interview {
+    padding: 20px 12% 70px;
+}
+
+.qa {
+    padding: 55px 0;
+    border-bottom: 1px solid var(--mag-line);
+}
+
+.qa h3 {
+    font-size: 20px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    color: var(--mag-red);
+    margin-bottom: 30px;
+}
+
+.question {
+    font-size: 13px;
+    font-weight: bold;
+    line-height: 2.1;
+    padding-left: 18px;
+    border-left: 3px solid var(--mag-red);
+}
+
+.answer {
+    font-size: 14px;
+    line-height: 2.5;
+    margin-top: 30px;
+}
+
+/* CLOSING */
+
+.closing {
+    background: #eee8df;
+}
+
+/* PUBLICATION */
+
+.article-publication {
+    padding: 55px 20px;
+    text-align: center;
+    background: #fff;
+    color: var(--mag-gray);
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.article-publication h2 {
+    color: var(--mag-dark);
+    font-size: 32px;
+    letter-spacing: 10px;
+    font-weight: normal;
+    margin: 10px 0;
+}
+
+.article-publication > div {
+    width: 50px;
+    height: 1px;
+    background: var(--mag-red);
+    margin: 25px auto;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .mag-header {
+        padding: 15px 12px;
+    }
+
+    .mag-logo span {
+        font-size: 6px;
+        letter-spacing: 1px;
+    }
+
+    .mag-logo h1 {
+        font-size: 22px;
+        letter-spacing: 5px;
+    }
+
+    .mag-logo p {
+        font-size: 8px;
+    }
+
+    .back-link,
+    .header-label {
+        font-size: 8px;
+    }
+
+    .mag-hero {
+        padding: 65px 15px 50px;
+    }
+
+    .mag-hero h2 {
+        letter-spacing: 7px;
+    }
+
+    .mag-description {
+        font-size: 11px;
+    }
+
+    .issue-section {
+        margin: 55px auto;
+        padding: 0 20px;
+    }
+
+    .issue-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .cover-title h3 {
+        font-size: 20px;
+    }
+
+    .issue-info h3 {
+        font-size: 13px;
+    }
+
+    .issue-info p {
+        font-size: 10px;
+    }
+
+    .mag-modal {
+        padding: 0;
+    }
+
+    .modal-window {
+        width: 100%;
+        height: 100%;
+        max-height: 100%;
+    }
+
+    .modal-toolbar {
+        height: 48px;
+        padding: 0 15px;
+    }
+
+    .article-cover {
+        min-height: 690px;
+        padding: 25px 22px;
+    }
+
+    .article-kicker {
+        margin-top: 75px;
+    }
+
+    .article-cover h2 {
+        font-size: 39px;
+        letter-spacing: 2px;
+    }
+
+    .article-cover-photo {
+        width: 100%;
+        height: 220px;
+        margin-top: 40px;
+    }
+
+    .article-cover-bottom {
+        font-size: 8px;
+        letter-spacing: 0;
+    }
+
+    .article-section {
+        padding: 45px 25px;
+    }
+
+    .article-section h2 {
+        font-size: 23px;
+    }
+
+    .article-section > p:not(.section-en):not(.signature) {
+        font-size: 13px;
+    }
+
+    .article-feature-heading {
+        padding: 55px 25px;
+    }
+
+    .article-feature-heading h2 {
+        font-size: 36px;
+        letter-spacing: 2px;
+    }
+
+    .article-lead {
+        padding: 40px 25px;
+    }
+
+    .article-interview {
+        padding: 10px 25px 45px;
+    }
+
+    .qa {
+        padding: 40px 0;
+    }
+
+    .qa h3 {
+        font-size: 18px;
+    }
+
+    .question,
+    .answer {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 380px) {
+    .issue-grid {
+        grid-template-columns: 1fr;
+        max-width: 260px;
+        margin: 0 auto;
+    }
+
+    .mag-header {
+        gap: 5px;
+    }
+
+    .mag-logo h1 {
+        font-size: 19px;
+    }
+}
+
+/* 加州清光・表紙写真 */
+
+.article-cover-photo {
+    position: relative;
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+    background: #e8dfd3;
+}
+
+.article-cover-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+    display: block;
+}
+
+.article-cover-photo-caption {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    padding: 35px 20px 18px;
+    box-sizing: border-box;
+    color: #fff;
+    background: linear-gradient(
+        to top,
+        rgba(30, 20, 20, 0.65),
+        transparent
+    );
+}
+
+.article-cover-photo-caption span {
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+}
+
+.article-cover-photo-caption p {
+    margin: 5px 0 0;
+    font-size: 0.8rem;
+}
+
+@media screen and (max-width: 700px) {
+    .article-cover-photo {
+        height: 300px;
+    }
+}

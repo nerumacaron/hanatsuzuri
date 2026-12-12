@@ -46,7 +46,7 @@ contactStart.addEventListener("click", () => {
 
     addMessage(
         "沙華",
-        "えっと……これを見てくださっている、ということは審神者史を読んでくださったのですか。ありがとうございますっ"
+        "えっと……"
     );
 
     contactInput.disabled = false;

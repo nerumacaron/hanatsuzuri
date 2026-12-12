@@ -3889,3 +3889,154 @@ html {
         padding: 40px 25px;
     }
 }
+
+/* =========================
+   SPECIAL THANKS
+========================= */
+
+.special-thanks {
+    margin: 100px auto 70px;
+    padding: 70px 8%;
+    max-width: 1000px;
+    border-top: 1px solid rgba(130, 75, 75, 0.25);
+    border-bottom: 1px solid rgba(130, 75, 75, 0.25);
+}
+
+.thanks-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.thanks-heading h2 {
+    font-family: "Yu Mincho", "YuMincho", serif;
+    font-size: 2rem;
+    font-weight: normal;
+    letter-spacing: 0.15em;
+    color: #754b4b;
+    margin: 12px 0;
+}
+
+.thanks-heading span {
+    font-size: 0.7rem;
+    letter-spacing: 0.25em;
+    color: #a58a7d;
+}
+
+.thanks-introduction {
+    max-width: 650px;
+    margin: 0 auto 45px;
+    text-align: center;
+    font-size: 0.9rem;
+    line-height: 2.2;
+    color: #6f625b;
+}
+
+.thanks-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.thanks-person {
+    padding: 25px 28px;
+    background: rgba(255, 255, 255, 0.38);
+    border: 1px solid rgba(130, 75, 75, 0.16);
+    text-align: center;
+    transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.thanks-person:hover {
+    background: rgba(255, 255, 255, 0.65);
+    border-color: rgba(130, 75, 75, 0.35);
+}
+
+.thanks-name {
+    margin: 0 0 8px;
+    color: #754b4b;
+    font-family: "Yu Mincho", "YuMincho", serif;
+    font-size: 1.15rem;
+    font-weight: normal;
+    letter-spacing: 0.08em;
+}
+
+.thanks-name span {
+    display: block;
+    margin-top: 5px;
+    color: #a58a7d;
+    font-family: serif;
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+}
+
+.thanks-x {
+    display: inline-block;
+    margin: 4px 0 15px;
+    color: #92716b;
+    font-size: 0.8rem;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(146, 113, 107, 0.4);
+    transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.thanks-x:hover {
+    color: #b34e55;
+    border-color: #b34e55;
+}
+
+.thanks-characters {
+    margin: 0;
+    color: #625750;
+    font-size: 0.85rem;
+    line-height: 1.8;
+    letter-spacing: 0.05em;
+}
+
+.thanks-characters span {
+    display: block;
+    margin-bottom: 5px;
+    color: #a58a7d;
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+}
+
+.thanks-closing {
+    margin: 50px 0 0;
+    text-align: center;
+    color: #754b4b;
+    font-family: "Yu Mincho", "YuMincho", serif;
+    font-size: 0.95rem;
+    letter-spacing: 0.1em;
+    line-height: 2;
+}
+
+/* スマートフォン */
+@media screen and (max-width: 700px) {
+
+    .special-thanks {
+        margin: 70px auto 50px;
+        padding: 50px 5%;
+    }
+
+    .thanks-heading h2 {
+        font-size: 1.6rem;
+    }
+
+    .thanks-introduction {
+        font-size: 0.82rem;
+        text-align: left;
+    }
+
+    .thanks-list {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .thanks-person {
+        padding: 22px 15px;
+    }
+
+    .thanks-closing {
+        font-size: 0.82rem;
+        line-height: 2.2;
+    }
+}

@@ -1,0 +1,422 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>時の便り｜時の政府 広報部</title>
+    <link rel="stylesheet" href="magazine.css">
+</head>
+<body>
+
+<header class="mag-header">
+    <a href="index.html" class="back-link">← 史料館へ戻る</a>
+    <div class="mag-logo">
+        <span>TIME GOVERNMENT PUBLIC RELATIONS MAGAZINE</span>
+        <h1>時の便り</h1>
+        <p>時の政府 広報部 発行</p>
+    </div>
+    <span class="header-label">PUBLICATIONS</span>
+</header>
+
+<main>
+
+    <section class="mag-hero">
+        <p class="section-en">GOVERNMENT PUBLICATIONS</p>
+        <h2>時の便り</h2>
+        <p class="mag-description">
+            時の政府からのお知らせ、審神者たちの活動、<br>
+            刀剣男士へのインタビューなどをお届けする広報誌です。
+        </p>
+        <div class="hero-line"></div>
+        <p class="mag-subtitle">刊行物一覧 / BACK NUMBERS</p>
+    </section>
+
+    <section class="issue-section">
+        <div class="section-heading">
+            <div>
+                <p class="section-en">LATEST PUBLICATIONS</p>
+                <h2>刊行物一覧</h2>
+            </div>
+            <span class="issue-count">創刊号公開中</span>
+        </div>
+
+        <div class="issue-grid">
+
+            <!-- 創刊号 -->
+            <button class="issue-card" data-open="issue-001" type="button">
+                <div class="issue-cover cover-001">
+                    <div class="cover-inner">
+                        <span class="cover-government">時の政府 広報部</span>
+                        <span class="cover-volume">VOL.001</span>
+                        <div class="cover-title">
+                            <small>SPECIAL INTERVIEW</small>
+                            <h3>記録を守り、<br>未来へつなぐ。</h3>
+                            <p>史料館案内人・加州清光</p>
+                        </div>
+                        <div class="cover-decoration">時の便り</div>
+                        <span class="cover-date">創刊号</span>
+                    </div>
+                </div>
+                <div class="issue-info">
+                    <span class="issue-number">VOL.001 / 創刊号</span>
+                    <h3>記録を守り、未来へつなぐ。</h3>
+                    <p>史料館案内人・加州清光</p>
+                    <span class="read-label">誌面を読む →</span>
+                </div>
+            </button>
+
+            <!-- 次号以降の追加用カード -->
+            <div class="issue-card issue-coming">
+                <div class="coming-cover">
+                    <span>VOL.002</span>
+                    <div>次号<br>準備中</div>
+                    <small>COMING SOON</small>
+                </div>
+                <div class="issue-info">
+                    <span class="issue-number">VOL.002</span>
+                    <h3>次号掲載予定</h3>
+                    <p>続報をお待ちください。</p>
+                    <span class="coming-label">COMING SOON</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="mag-footer">
+    <p>時の便り</p>
+    <small>TIME GOVERNMENT PUBLIC RELATIONS MAGAZINE</small>
+    <a href="index.html">花綴りの審神者史へ戻る</a>
+</footer>
+
+
+<!-- ==================================
+     創刊号モーダル
+================================== -->
+
+<div class="mag-modal" id="issue-001" aria-hidden="true">
+
+    <div class="modal-backdrop" data-close></div>
+
+    <div class="modal-window" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+
+        <div class="modal-toolbar">
+            <span>時の便り｜創刊号</span>
+            <button class="modal-close" type="button" data-close aria-label="閉じる">×</button>
+        </div>
+
+        <div class="modal-scroll">
+
+            <!-- COVER -->
+            <section class="article-cover">
+                <div class="article-cover-top">
+                    <span>時の政府 広報部 発行</span>
+                    <span>VOL.001</span>
+                </div>
+
+                <p class="article-kicker">SPECIAL INTERVIEW</p>
+                <h2>記録を守り、<br>未来へつなぐ。</h2>
+                <p class="article-subtitle">史料館案内人・加州清光</p>
+
+                <div class="article-cover-photo">
+                <img src="images/kashuu.jpg" alt="史料館案内人・加州清光">
+             <div class="article-cover-photo-caption">
+              <span>PHOTO / KASHUU KIYOMITSU</span>
+             <p>史料館にて</p>
+             </div>
+        </div>
+
+                <div class="article-cover-bottom">
+                    <span>審神者たちが遺した記録を、次の時代へ。</span>
+                    <span>創刊号</span>
+                </div>
+            </section>
+
+            <!-- 発刊の挨拶 -->
+            <section class="article-section introduction">
+                <p class="section-en">FROM THE EDITORIAL DEPARTMENT</p>
+                <h2 id="modal-title">創刊にあたって</h2>
+
+                <p>審神者として任命された皆様、ならびに各本丸に所属する刀剣男士の皆様へ。</p>
+
+                <p>
+                    このたび、時の政府広報部では、政府からのお知らせや各地の本丸の活動、
+                    審神者制度に関する情報などをお届けする広報誌『時の便り』を創刊いたしました。
+                </p>
+
+                <p>
+                    日々の任務に追われるなかで、ふと立ち止まり、
+                    同じ時代を生きる者たちの声に耳を傾ける。
+                    そんなひとときをお届けできれば幸いです。
+                </p>
+
+                <p>本誌が皆様の活動の一助となることを願っております。</p>
+
+                <p class="signature">時の政府 広報部</p>
+            </section>
+
+            <!-- 目次 -->
+            <section class="article-section contents">
+                <p class="section-en">CONTENTS</p>
+                <h2>創刊号 目次</h2>
+
+                <div class="contents-row">
+                    <span>01</span>
+                    <div>
+                        <strong>巻頭特集</strong>
+                        <p>記録を守り、未来へつなぐ。</p>
+                        <small>史料館案内人・加州清光</small>
+                    </div>
+                </div>
+
+                <div class="contents-row">
+                    <span>02</span>
+                    <div>
+                        <strong>制度案内</strong>
+                        <p>審神者史料館について</p>
+                        <small>記録の収蔵と公開</small>
+                    </div>
+                </div>
+
+                <div class="contents-row">
+                    <span>03</span>
+                    <div>
+                        <strong>次号予告</strong>
+                        <p>本丸を訪ねて</p>
+                        <small>次号掲載予定</small>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 特集 -->
+            <section class="article-feature">
+
+                <div class="article-feature-heading">
+                    <p class="section-en">SPECIAL INTERVIEW 01</p>
+                    <span>巻頭特集</span>
+                    <h2>記録を守り、<br>未来へつなぐ。</h2>
+                    <p>史料館案内人・加州清光</p>
+                </div>
+
+                <div class="article-lead">
+                    <p>
+                        審神者たちが遺した記録を収蔵・公開する審神者史料館。
+                        日々、来館者を迎え、膨大な史料の案内を務める刀剣男士がいる。
+                    </p>
+                    <p>
+                        今回お話を伺ったのは、史料館案内人の加州清光。
+                        かつては一人の審神者のもとにいた彼が、なぜ政府刀となり、
+                        史料館で働くことを選んだのか。その理由と日々の仕事について聞いた。
+                    </p>
+                </div>
+
+                <div class="article-interview">
+
+                    <article class="qa">
+                        <h3>政府刀になった理由</h3>
+                        <p class="question">
+                            ――もともとは審神者の刀だったんですよね。
+                            どうして政府刀になろうと思ったんですか？
+                        </p>
+                        <p class="answer">
+                            うん。前の主が亡くなったあと、政府に仕えることを決めたんだ。
+                            <br><br>
+                            理由はいくつかあるけど、一番は……あの人が遺した記録を残したかったからかな。
+                            <br><br>
+                            記録ってさ、残しておくだけじゃ意味がないんだよね。
+                            誰かが読んで、そこにいた人のことを知ってくれて、
+                            初めてその人が生きていた時間が誰かに届く。
+                            <br><br>
+                            あの人は、そういうことを大切にしていたから。
+                            <br><br>
+                            それに、残したいと思ったのはあの人の記録だけじゃなかった。
+                            たくさんの審神者がいて、それぞれに生活があって、
+                            刀たちとの時間があった。そういうものを、なかったことにしたくなかったんだ。
+                            <br><br>
+                            ……まあ、あの人にも見せてやりたかったけどね。
+                            俺がここで働いてるところ。
+                        </p>
+                    </article>
+
+                    <article class="qa">
+                        <h3>かつての主について</h3>
+                        <p class="question">
+                            ――案内人が加州清光というのは少し意外でした。
+                            こういった場所は、歌仙兼定などが務めていそうな印象があったので。
+                            以前の主は、どのような方だったんですか？
+                        </p>
+                        <p class="answer">
+                            あはは、歌仙なら確かに似合いそう。
+                            でも、俺がここにいるのには俺なりの理由があるからね。
+                            <br><br>
+                            前の主？ そうだなあ……。
+                            <br><br>
+                            記録を残すのが好きな人だったよ。
+                            ただ、自分のことを書くのはあんまり得意じゃなかったかな。
+                            いつも誰かのことを気にして、自分のことは後回し。
+                            何かあるとすぐ謝るし、必要以上に悩んじゃうし。
+                            <br><br>
+                            不器用だったと思う。失敗もするし、落ち込むこともある。
+                            でも、一度やるって決めたことには妙に頑固でさ。
+                            納得するまで何度も書き直したり、俺たちの様子をよく見てたり。
+                            <br><br>
+                            優しいだけじゃなくて、弱いところもあって。
+                            それでも、自分なりに一生懸命生きていた人だったよ。
+                            <br><br>
+                            最後まで、俺のことは「加州くん」って呼んでたな。
+                        </p>
+                    </article>
+
+                    <article class="qa">
+                        <h3>史料館で働く刀剣男士</h3>
+                        <p class="question">
+                            ――案内人のほかには、どのような方が働いているんですか？
+                        </p>
+                        <p class="answer">
+                            刀剣男士も政府職員もいるよ。
+                            史料の整理や分類を担当する者もいれば、
+                            来館者の相談に乗ったり、展示の準備をしたりする者もいる。
+                            <br><br>
+                            それぞれ得意なことが違うからね。
+                            こういう場所は、ひとりで成り立つものじゃないんだ。
+                        </p>
+                    </article>
+
+                    <article class="qa">
+                        <h3>おすすめの史料</h3>
+                        <p class="question">
+                            ――案内人として、おすすめの史料はありますか？
+                        </p>
+                        <p class="answer">
+                            そうだなあ。日記とか、手紙とか、個人の記録はおすすめかな。
+                            <br><br>
+                            大きな出来事が書かれているわけじゃなくても、
+                            その日の天気とか、食べたものとか、誰と話したとか。
+                            そういう何気ない記録に、その人らしさが出るんだよね。
+                            <br><br>
+                            あとは、書きかけの資料も面白いよ。
+                            最後まで完成しなかったものにも、その人が何を考えていたのかが残っているから。
+                            <br><br>
+                            ……個人的には、「真菅の綴り」ってやつも見てほしいかな。
+                        </p>
+                    </article>
+
+                    <article class="qa">
+                        <h3>印象に残っている人</h3>
+                        <p class="question">
+                            ――これまで多くの史料を見てきたと思いますが、
+                            印象に残っている方はいらっしゃいますか？
+                        </p>
+                        <p class="answer">
+                            何十年も日記を書き続けていた人がいてね。
+                            最初は毎日きれいな字で書いていたのに、
+                            年を重ねるにつれて少しずつ筆跡が変わっていくんだ。
+                            <br><br>
+                            最後のほうは、毎日じゃなくて、思い出したように数行だけ。
+                            でも、それもその人が生きていた時間なんだよね。
+                            <br><br>
+                            あとは、自分の失敗を記録として残すことをためらっていた刀もいたな。
+                            でも最後には、全部残してほしいって言ってくれた。
+                            <br><br>
+                            ……それでも、やっぱり一番印象に残っているのは前の主かな。
+                            何度も読み返しているのに、読むたびに知らなかったことが見つかるんだ。
+                        </p>
+                    </article>
+
+                    <article class="qa">
+                        <h3>仕事と休日の過ごし方</h3>
+                        <p class="question">
+                            ――普段はどのような一日を過ごしているんですか？
+                            休日の過ごし方も教えてください。
+                        </p>
+                        <p class="answer">
+                            朝はわりと普通に起きるよ。
+                            開館前にその日の展示や案内の予定を確認して、
+                            来館者を迎える準備をするんだ。
+                            <br><br>
+                            開館中は案内をしたり、史料の確認をしたり。
+                            閉館後は記録の整理や、次の日の準備をしてる。
+                            <br><br>
+                            休日？ 買い物に行ったり、喫茶店に寄ったりかな。
+                            服や小物を見るのは今でも好きだよ。
+                            <br><br>
+                            あとは、ゆっくり本を読んだり。
+                            たまに史料館に顔を出すこともあるけどね。
+                        </p>
+                    </article>
+
+                    <article class="qa">
+                        <h3>これからの目標</h3>
+                        <p class="question">
+                            ――最後に、これからの目標を教えてください。
+                        </p>
+                        <p class="answer">
+                            もっと多くの人に、ここを知ってもらいたいかな。
+                            <br><br>
+                            有名な審神者だけじゃなくて、名前が残っていない人や、
+                            小さな本丸で過ごしていた人たちの記録も、ちゃんと残していきたい。
+                            <br><br>
+                            今の若い審神者たちにも知ってほしいんだ。
+                            昔の審神者たちだって、悩んだり、笑ったり、
+                            刀たちと一緒に毎日を過ごしていたんだって。
+                            <br><br>
+                            それから……いつか誰かが前の主の記録を読んで、
+                            あの人のことを好きになってくれたら嬉しい。
+                            立派だったからとか、完璧だったからじゃなくて。
+                            不器用で、すぐ謝って、でも一生懸命生きていた人だったから。
+                            <br><br>
+                            俺はもう、あの人と新しい思い出を作ることはできないけど、
+                            あの人が残したものを誰かに渡すことはできるから。
+                            <br><br>
+                            だから、これからもここで案内人を続けていくよ。
+                            何百年先でも、何千年先でもね。
+                            <br><br>
+                            ……あ、でも歌仙には負けたくないかな。
+                            案内人としても、人気でも。
+                        </p>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- 編集後記 -->
+            <section class="article-section closing">
+                <p class="section-en">AFTER THE INTERVIEW</p>
+                <h2>取材を終えて</h2>
+
+                <p>
+                    取材の最後、加州清光は「今日の話も、いつか記録になるのかな」と笑った。
+                </p>
+                <p>
+                    私たちが何気なく交わした言葉も、いつか誰かに読まれる日が来るのかもしれない。
+                </p>
+                <p>
+                    記録を残すということは、未来の誰かに宛てて手紙を書くことに似ている。
+                </p>
+                <p>
+                    その手紙を受け取る誰かがいる限り、記録はこれからも生き続けるのだろう。
+                </p>
+            </section>
+
+            <!-- 発行情報 -->
+            <section class="article-publication">
+                <p>TIME GOVERNMENT PUBLIC RELATIONS MAGAZINE</p>
+                <h2>時の便り</h2>
+                <p>創刊号</p>
+                <div></div>
+                <p>発行：時の政府 広報部</p>
+                <p>編集：時の政府 広報部 編集課</p>
+                <p>発行年月：23XX年5月</p>
+            </section>
+
+        </div>
+    </div>
+</div>
+
+<script src="magazine.js"></script>
+
+</body>
+</html>
