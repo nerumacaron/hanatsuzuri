@@ -4186,3 +4186,186 @@ html {
     }
 
 }
+
+/* ===== WORLD ARCHIVE READING ROOM ===== */
+
+.world-record {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.world-record a {
+    display: inline-block;
+    margin-top: auto;
+    padding-top: 10px;
+}
+
+/* 史料閲覧室の入口 */
+
+.world-record h3 {
+    margin-bottom: 18px;
+}
+
+.world-record p {
+    flex-grow: 1;
+}
+
+@media (max-width: 700px) {
+    .world-record {
+        min-height: 180px;
+    }
+}
+
+
+/* ===== WORLD DOCUMENTS ===== */
+
+.world-category {
+    grid-column: 1 / -1;
+    margin-top: 55px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ded8ce;
+}
+
+.world-category:first-child {
+    margin-top: 0;
+}
+
+.world-category h3 {
+    font-size: 21px;
+    font-weight: normal;
+    letter-spacing: 0.12em;
+    margin: 8px 0;
+}
+
+.world-record button,
+.world-detail button {
+    border: none;
+    background: transparent;
+    color: #a65d59;
+    font-family: inherit;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    cursor: pointer;
+    padding: 8px 0;
+}
+
+.world-record button:hover,
+.world-detail button:hover {
+    opacity: 0.6;
+}
+
+.world-restricted {
+    display: inline-block;
+    color: #a65d59;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    margin-bottom: 12px;
+}
+
+.world-detail {
+    padding: 45px;
+    border: 1px solid #ded8ce;
+    background: rgba(255, 255, 255, 0.4);
+}
+
+.world-detail-heading {
+    text-align: center;
+    padding-bottom: 35px;
+    margin-bottom: 40px;
+    border-bottom: 1px solid #ded8ce;
+}
+
+.world-detail-heading span {
+    display: inline-block;
+    font-size: 11px;
+    color: #a65d59;
+    letter-spacing: 0.15em;
+    margin: 5px 10px;
+}
+
+.world-detail-heading h2 {
+    font-size: 25px;
+    font-weight: normal;
+    letter-spacing: 0.12em;
+    margin-top: 20px;
+}
+
+.world-detail-body {
+    line-height: 2.4;
+    color: #59534c;
+}
+
+.world-detail-body h3 {
+    font-size: 18px;
+    font-weight: normal;
+    letter-spacing: 0.1em;
+    margin: 45px 0 18px;
+    color: #6b514a;
+}
+
+.world-detail-body p {
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.world-detail-body li {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.world-password-area {
+    max-width: 400px;
+    margin: 0 auto 45px;
+    text-align: center;
+    line-height: 2;
+}
+
+.world-password-area input {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    margin: 15px 0;
+    border: 1px solid #ded8ce;
+    background: #fffdf8;
+    font-family: inherit;
+}
+
+#world-password-error {
+    color: #a65d59;
+    font-size: 12px;
+}
+
+.world-detail-footer {
+    text-align: center;
+    margin-top: 60px;
+    padding-top: 25px;
+    border-top: 1px solid #ded8ce;
+}
+
+.world-ending a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #a65d59;
+    text-decoration: none;
+    font-size: 11px;
+}
+
+@media (max-width: 700px) {
+    .world-detail {
+        padding: 25px 20px;
+    }
+
+    .world-detail-heading h2 {
+        font-size: 21px;
+    }
+
+    .world-detail-body h3 {
+        font-size: 16px;
+    }
+
+    .world-category {
+        margin-top: 40px;
+    }
+}

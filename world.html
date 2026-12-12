@@ -27,251 +27,73 @@
     </header>
 
     <!-- MAIN -->
-    <main class="world-page">
+ 
+<main class="world-page">
 
-        <div class="world-heading">
-            <p class="hero-label">WORLD ARCHIVE</p>
-            <h2>世界に関する記録</h2>
-            <span>世界観資料・閲覧目録</span>
-        </div>
+    <!-- PAGE HEADING -->
+    <section class="world-heading">
+        <span>WORLD ARCHIVE</span>
+        <h2>史料閲覧室</h2>
+        <p>ARCHIVE READING ROOM</p>
+    </section>
 
-        <section class="world-introduction">
-            <p>この世界を形作るもの。</p>
+    <!-- INTRODUCTION -->
+    <section class="world-introduction">
+        <p>記録は、時を越えて残される。</p>
 
-            <p>
-                審神者という存在、本丸という場所、
-                そして歴史を守るための仕組み。
-                ここには、彼らが生きる世界に関する記録が収蔵されている。
-            </p>
-
-            <p>
-                各資料の閲覧には、下記目録より該当する資料を選択すること。
-                一部資料には閲覧制限が設けられている。
-            </p>
-        </section>
-
-        <!-- DOCUMENT LIST -->
-
-<!-- PERSONAL ARCHIVE LINK -->
-
-<section class="personal-archive-entry">
-
-    <div class="personal-archive-heading">
-        <span>RELATED ARCHIVE</span>
-        <h3>個人資料・非公式記録</h3>
-        <p>審神者個人によって残された記録・書簡・遺稿等</p>
-    </div>
-
-    <div class="personal-archive-content">
         <p>
-            公的な記録には収められなかった、
-            審神者たちの個人的な記録を収蔵している。
+            時の政府によって編纂された公的な史料。<br>
+            そして、審神者たちがそれぞれの生を通して遺した記録。<br>
+            ここでは、二つの異なる記録群を閲覧することができる。
         </p>
-
-        <a href="personal.html" class="personal-archive-button">
-            個人資料閲覧室へ
-        </a>
-    </div>
-
-</section>
-        
-<!-- WORLD DOCUMENT LIST -->
-
-<div id="world-records">
-
-    <!-- 01：歴史防衛の概要 -->
-    <section class="world-category">
-        <div class="world-category-heading">
-            <span>ARCHIVE 01</span>
-            <h3>歴史防衛の概要</h3>
-            <p>時の政府と歴史防衛に関する基礎資料</p>
-        </div>
-
-        <div class="world-records">
-
-            <article class="world-record">
-                <span class="world-number">WORLD-001</span>
-                <h3>時の政府の道筋</h3>
-                <p>時の政府の成立と歴史防衛体制の変遷について。</p>
-                <button class="world-open" onclick="openWorldDocument('001')">資料を閲覧する</button>
-            </article>
-
-            <article class="world-record">
-                <span class="world-number">WORLD-002</span>
-                <h3>歴史修正主義者</h3>
-                <p>歴史修正主義者の概要と、歴史防衛における脅威について。</p>
-                <button class="world-open" onclick="openWorldDocument('002')">資料を閲覧する</button>
-            </article>
-
-        </div>
     </section>
 
+    <!-- ARCHIVE CATEGORY -->
+    <section class="world-records">
 
-    <!-- 02：審神者制度 -->
-    <section class="world-category">
-        <div class="world-category-heading">
-            <span>ARCHIVE 02</span>
-            <h3>審神者制度</h3>
-            <p>審神者の任用・育成・着任に関する資料</p>
-        </div>
+        <!-- WORLD DOCUMENTS -->
+        <article class="world-record">
+            <span class="world-number">ARCHIVE 01</span>
 
-        <div class="world-records">
+            <h3>世界観史料</h3>
 
-            <article class="world-record">
-                <span class="world-number">WORLD-003</span>
-                <h3>審神者任用制度</h3>
-                <p>審神者の任用条件と、政府による選考制度について。</p>
-                <button class="world-open" onclick="openWorldDocument('003')">資料を閲覧する</button>
-            </article>
+            <p>
+                時の政府の沿革、歴史防衛の概要、審神者制度、
+                刀剣男士および本丸に関する公的記録。
+            </p>
 
-            <article class="world-record">
-                <span class="world-number">WORLD-004</span>
-                <h3>審神者学校</h3>
-                <p>審神者候補者の育成を目的とする教育機関について。</p>
-                <button class="world-open" onclick="openWorldDocument('004')">資料を閲覧する</button>
-            </article>
+            <a href="world-documents.html">
+                史料を閲覧する →
+            </a>
+        </article>
 
-            <article class="world-record">
-                <span class="world-number">WORLD-011</span>
-                <h3>審神者任用における適性と責務</h3>
-                <p>審神者に求められる資質、判断力および任用後の責務について。</p>
-                <button class="world-open" onclick="openWorldDocument('011')">資料を閲覧する</button>
-            </article>
+        <!-- PERSONAL ARCHIVE -->
+        <article class="world-record">
+            <span class="world-number">ARCHIVE 02</span>
 
-            <article class="world-record">
-                <span class="world-number">WORLD-012</span>
-                <h3>審神者任用後の初期登録及び着任手順</h3>
-                <p>任用決定後の登録から初期刀選択、本丸着任までの手順について。</p>
-                <button class="world-open" onclick="openWorldDocument('012')">資料を閲覧する</button>
-            </article>
+            <h3>個人記録</h3>
 
-        </div>
+            <p>
+                審神者たちの書簡、日記、覚書、遺稿。
+                公的な記録には残されなかった個人の記録群。
+            </p>
+
+            <a href="personal.html">
+                記録を閲覧する →
+            </a>
+        </article>
+
     </section>
 
-
-    <!-- 03：刀剣男士と本丸 -->
-    <section class="world-category">
-        <div class="world-category-heading">
-            <span>ARCHIVE 03</span>
-            <h3>刀剣男士と本丸</h3>
-            <p>刀剣男士の顕現と本丸の運営に関する資料</p>
-        </div>
-
-        <div class="world-records">
-
-            <article class="world-record">
-                <span class="world-number">WORLD-005</span>
-                <h3>刀剣男士</h3>
-                <p>刀剣男士の存在と、その性質について。</p>
-                <button class="world-open" onclick="openWorldDocument('005')">資料を閲覧する</button>
-            </article>
-
-            <article class="world-record">
-                <span class="world-number">WORLD-006</span>
-                <h3>霊力と顕現</h3>
-                <p>霊力の性質と、刀剣男士の顕現に関する基礎資料。</p>
-                <button class="world-open" onclick="openWorldDocument('006')">資料を閲覧する</button>
-            </article>
-
-            <article class="world-record">
-                <span class="world-number">WORLD-007</span>
-                <h3>本丸の運営</h3>
-                <p>本丸の設備、管理体制および審神者の業務について。</p>
-                <button class="world-open" onclick="openWorldDocument('007')">資料を閲覧する</button>
-            </article>
-
-        </div>
-    </section>
-
-
-    <!-- 04：審神者に関する規定 -->
-    <section class="world-category">
-        <div class="world-category-heading">
-            <span>ARCHIVE 04</span>
-            <h3>審神者に関する規定</h3>
-            <p>審神者の身分・失踪・神隠し等に関する規定資料</p>
-        </div>
-
-        <div class="world-records">
-
-            <article class="world-record">
-                <span class="world-number">WORLD-008</span>
-                <h3>審神者の引退・失踪</h3>
-                <p>審神者の任務終了、引き継ぎおよび失踪時の対応について。</p>
-                <button class="world-open" onclick="openWorldDocument('008')">資料を閲覧する</button>
-            </article>
-
-            <article class="world-record">
-                <span class="world-number">WORLD-009</span>
-                <h3>神隠し</h3>
-                <p>刀剣男士と審神者の間に発生する神隠し現象について。</p>
-                <button class="world-open" onclick="openWorldDocument('009')">資料を閲覧する</button>
-            </article>
-
-            <article class="world-record">
-                <span class="world-number">WORLD-010</span>
-                <h3>真名に関する禁則事項</h3>
-                <p>審神者の真名の取り扱いと、情報管理上の禁則事項について。</p>
-                <button class="world-open" onclick="openWorldDocument('010')">資料を閲覧する</button>
-            </article>
-
-        </div>
-    </section>
-
-</div>
-
-
-
-</section>
-
-        <!-- DOCUMENT DETAIL -->
-        <section class="world-detail" id="world-detail" style="display: none;">
-
-            <div class="world-detail-header">
-                <span class="world-number" id="world-detail-number"></span>
-                <span class="world-status" id="world-detail-status"></span>
-            </div>
-
-            <h3 id="world-detail-title"></h3>
-
-            <div class="world-detail-body" id="world-detail-body"></div>
-
-            <!-- PASSWORD AREA -->
-            <div class="world-password" id="world-password-area" style="display: none;">
-                <div class="password-heading">
-                    <span>RESTRICTED ACCESS</span>
-                    <h4>閲覧制限資料</h4>
-                </div>
-
-                <p>
-                    本資料は閲覧権限が制限されています。
-                    所定のパスコードを入力してください。
-                </p>
-
-                <input
-                    type="password"
-                    id="world-password-input"
-                    placeholder="PASSCODE"
-                >
-
-                <button onclick="checkWorldPassword()">
-                    認証する
-                </button>
-
-                <p id="world-password-error"></p>
-            </div>
-
-            <button class="world-back" onclick="closeWorldDocument()">
-                ← 資料一覧に戻る
-            </button>
-
-        </section>
-
-        <p class="world-ending">
-            世界のすべてが、記録されているわけではない。
+    <!-- ENDING -->
+    <section class="world-ending">
+        <p>
+            すべての記録が、真実を語るとは限らない。
         </p>
+    </section>
 
-    </main>
+</main>
+
 
     <!-- FOOTER -->
     <footer>
