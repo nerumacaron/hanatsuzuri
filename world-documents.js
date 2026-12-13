@@ -350,11 +350,13 @@ const worldDocuments = {
 };
 
 
+// ===== WORLD DOCUMENT VIEWER =====
+
 // 現在閲覧中の資料
 let currentWorldDocument = null;
 
-// 一覧画面のスクロール位置
-let worldListScrollPosition = 0;
+// 最後に操作していた資料ボタン
+let lastWorldDocumentButton = null;
 
 
 // 資料を開く
@@ -367,60 +369,66 @@ function openWorldDocument(number) {
         return;
     }
 
-    // 現在のスクロール位置を保存
-    worldListScrollPosition = window.scrollY;
-
-    // 一覧を非表示
-    document.getElementById("world-records").style.display = "none";
-
-    const introduction = document.querySelector(".world-introduction");
-    if (introduction) {
-        introduction.style.display = "none";
-    }
-
-    const ending = document.querySelector(".world-ending");
-    if (ending) {
-        ending.style.display = "none";
-    }
-
-    // 詳細画面の情報を設定
-    currentWorldDocument = number;
-
-    document.getElementById("world-detail-number").textContent =
-        "WORLD-" + number;
-
-    document.getElementById("world-detail-status").textContent =
-        documentData.status;
-
-    document.getElementById("world-detail-title").textContent =
-        documentData.title;
-
-    // 本文をリセット
-    document.getElementById("world-detail-body").innerHTML = "";
-
-    // パスワード関連をリセット
-    document.getElementById("world-password-input").value = "";
-    document.getElementById("world-password-error").textContent = "";
+    const modal = document.getElementById("world-detail");
+    const modalNumber = document.getElementById("world-detail-number");
+    const modalStatus = document.getElementById("world-detail-status");
+    const modalTitle = document.getElementById("world-detail-title");
+    const modalBody = document.getElementById("world-detail-body");
 
     const passwordArea = document.getElementById("world-password-area");
+    const passwordInput = document.getElementById("world-password-input");
+    const passwordError = document.getElementById("world-password-error");
 
-    // 閲覧制限の有無を確認
-    if (documentData.restricted) {
-        passwordArea.style.display = "block";
-    } else {
-        passwordArea.style.display = "none";
-
-        document.getElementById("world-detail-body").innerHTML =
-            documentData.content;
+    if (
+        !modal ||
+        !modalNumber ||
+        !modalStatus ||
+        !modalTitle ||
+        !modalBody ||
+        !passwordArea
+    ) {
+        console.error("資料閲覧画面の要素が見つかりません。");
+        return;
     }
 
-    // 詳細画面を表示
-    document.getElementById("world-detail").style.display = "block";
+    currentWorldDocument = number;
 
-    window.scrollTo({
-        top: 0,
-        behavior: "auto"
-    });
+    // 資料情報を設定
+    modalNumber.textContent = "WORLD-" + number;
+    modalStatus.textContent = documentData.status;
+    modalTitle.textContent = documentData.title;
+
+    // 本文をリセット
+    modalBody.innerHTML = "";
+
+    // 認証情報をリセット
+    passwordInput.value = "";
+    passwordError.textContent = "";
+
+    // 閲覧制限の確認
+    if (documentData.restricted) {
+
+        passwordArea.style.display = "block";
+
+    } else {
+
+        passwordArea.style.display = "none";
+        modalBody.innerHTML = documentData.content;
+
+    }
+
+    // モーダル表示
+    modal.classList.add("active");
+    modal.setAttribute("aria-hidden", "false");
+
+    document.body.classList.add("modal-open");
+
+    // 認証が必要なら入力欄にフォーカス
+    if (documentData.restricted) {
+        setTimeout(() => {
+            passwordInput.focus();
+        }, 100);
+    }
 }
 
 
@@ -431,55 +439,140 @@ function checkWorldPassword() {
 
     const documentData = worldDocuments[currentWorldDocument];
 
-    const input = document.getElementById("world-password-input").value;
+    const input = document.getElementById("world-password-input");
     const error = document.getElementById("world-password-error");
 
-    if (input === documentData.password) {
+    const passwordArea = document.getElementById("world-password-area");
+    const body = document.getElementById("world-detail-body");
 
-        // パスワードが正しい場合
-        document.getElementById("world-password-area").style.display = "none";
+    if (input.value === documentData.password) {
 
-        document.getElementById("world-detail-body").innerHTML =
-            documentData.content;
+        // 認証成功
+        passwordArea.style.display = "none";
+
+        body.innerHTML = documentData.content;
 
         error.textContent = "";
 
     } else {
 
-        // パスワードが間違っている場合
-        error.textContent = "認証に失敗しました。入力内容を確認してください。";
+        // 認証失敗
+        error.textContent =
+            "認証に失敗しました。入力内容を確認してください。";
+
+        input.value = "";
+        input.focus();
 
     }
+
 }
 
 
-// 資料を閉じて一覧へ戻る
+// 資料を閉じる
 function closeWorldDocument() {
 
-    document.getElementById("world-detail").style.display = "none";
+    const modal = document.getElementById("world-detail");
 
-    document.getElementById("world-records").style.display = "grid";
+    if (!modal) return;
 
-    const introduction = document.querySelector(".world-introduction");
-    if (introduction) {
-        introduction.style.display = "block";
-    }
+    modal.classList.remove("active");
+    modal.setAttribute("aria-hidden", "true");
 
-    const ending = document.querySelector(".world-ending");
-    if (ending) {
-        ending.style.display = "block";
-    }
-
-    // 閲覧状態をリセット
-    currentWorldDocument = null;
+    // 内容をリセット
+    document.getElementById("world-detail-body").innerHTML = "";
 
     document.getElementById("world-password-input").value = "";
     document.getElementById("world-password-error").textContent = "";
 
-    // 元のスクロール位置へ戻る
-    window.scrollTo({
-        top: worldListScrollPosition,
-        behavior: "auto"
-    });
+    document.getElementById("world-password-area").style.display = "none";
+
+    currentWorldDocument = null;
+
+    document.body.classList.remove("modal-open");
+
+    // 元の資料ボタンにフォーカスを戻す
+    if (lastWorldDocumentButton) {
+        lastWorldDocumentButton.focus();
+    }
 
 }
+
+
+// ===== EVENT SETTINGS =====
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const modal = document.getElementById("world-detail");
+    const closeButton = document.querySelector(".world-document-close");
+
+    const passwordButton = document.getElementById("world-password-button");
+    const passwordInput = document.getElementById("world-password-input");
+
+    // 資料ボタン
+    document.querySelectorAll("[data-document]").forEach(function (button) {
+
+        button.addEventListener("click", function () {
+
+            lastWorldDocumentButton = button;
+
+            openWorldDocument(button.dataset.document);
+
+        });
+
+    });
+
+
+    // 閉じるボタン
+    if (closeButton) {
+        closeButton.addEventListener("click", closeWorldDocument);
+    }
+
+
+    // 背景クリックで閉じる
+    if (modal) {
+
+        modal.addEventListener("click", function (event) {
+
+            if (event.target === modal) {
+                closeWorldDocument();
+            }
+
+        });
+
+    }
+
+
+    // Escapeキーで閉じる
+    document.addEventListener("keydown", function (event) {
+
+        if (
+            event.key === "Escape" &&
+            modal &&
+            modal.classList.contains("active")
+        ) {
+            closeWorldDocument();
+        }
+
+    });
+
+
+    // 認証ボタン
+    if (passwordButton) {
+        passwordButton.addEventListener("click", checkWorldPassword);
+    }
+
+
+    // Enterキーで認証
+    if (passwordInput) {
+
+        passwordInput.addEventListener("keydown", function (event) {
+
+            if (event.key === "Enter") {
+                checkWorldPassword();
+            }
+
+        });
+
+    }
+
+});

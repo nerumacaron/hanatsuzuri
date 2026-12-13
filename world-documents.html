@@ -45,156 +45,273 @@
             </p>
         </section>
 
-        <!-- DOCUMENT LIST -->
-        <section id="world-records" class="world-records">
+        <!-- WORLD ARCHIVE SEARCH -->
+<section class="archive-search" id="world-archive-search">
 
-            <!-- ARCHIVE 01 -->
-            <div class="world-category">
-                <span class="world-number">ARCHIVE 01</span>
-                <h3>歴史防衛の概要</h3>
-            </div>
+    <div class="archive-search-heading">
+        <p class="section-label">ARCHIVE SEARCH SYSTEM</p>
+        <h3>所蔵資料検索</h3>
+        <p>時の政府に保管された公式資料を検索できます。</p>
+    </div>
 
-            <article class="world-record">
-                <span class="world-number">WORLD-001</span>
-                <h3>時の政府の道筋</h3>
+    <div class="archive-search-controls">
+
+        <input
+            type="search"
+            id="world-search-input"
+            placeholder="資料名・人物名・キーワードを入力"
+        >
+
+        <select id="world-search-category">
+            <option value="all">すべての分類</option>
+            <option value="world-class-01">ARCHIVE 01　歴史防衛の概要</option>
+            <option value="world-class-02">ARCHIVE 02　審神者制度</option>
+            <option value="world-class-03">ARCHIVE 03　刀剣男士と本丸</option>
+            <option value="world-class-04">ARCHIVE 04　審神者に関する規定</option>
+        </select>
+
+        <button type="button" id="world-search-button">
+            検索
+        </button>
+
+    </div>
+
+    <div class="archive-search-result">
+        <p id="world-search-count">
+            収蔵資料を検索できます。
+        </p>
+
+        <div id="world-search-results"></div>
+    </div>
+
+</section>
+<!-- END WORLD ARCHIVE SEARCH -->
+
+<!-- DOCUMENT LIST -->
+<section id="world-records" class="world-records">
+
+    <!-- ARCHIVE 01 -->
+    <div class="world-document-class" id="world-class-01">
+
+        <div class="world-category">
+            <span class="world-number">ARCHIVE 01</span>
+            <h3>歴史防衛の概要</h3>
+        </div>
+
+        <button type="button" class="world-record" data-document="001">
+            <span class="document-number">WORLD-001</span>
+            <div class="document-information">
+                <h4>時の政府の道筋</h4>
                 <p>歴史防衛の発端と時の政府の成立、制度の変遷。</p>
-                <button type="button" onclick="openWorldDocument('001')">資料を閲覧する →</button>
-            </article>
+                <small>時の政府編纂資料 ／ 公式記録</small>
+            </div>
+            <span class="document-status">一般公開</span>
+        </button>
 
-            <article class="world-record">
-                <span class="world-number">WORLD-002</span>
-                <h3>歴史修正主義者</h3>
+        <button type="button" class="world-record" data-document="002">
+            <span class="document-number">WORLD-002</span>
+            <div class="document-information">
+                <h4>歴史修正主義者</h4>
                 <p>歴史修正主義者の出現と時間遡行軍について。</p>
-                <button type="button" onclick="openWorldDocument('002')">資料を閲覧する →</button>
-            </article>
-
-            <!-- ARCHIVE 02 -->
-            <div class="world-category">
-                <span class="world-number">ARCHIVE 02</span>
-                <h3>審神者制度</h3>
+                <small>時の政府編纂資料 ／ 公式記録</small>
             </div>
+            <span class="document-status">一般公開</span>
+        </button>
 
-            <article class="world-record">
-                <span class="world-number">WORLD-003</span>
-                <h3>審神者任用制度</h3>
+    </div>
+
+
+    <!-- ARCHIVE 02 -->
+    <div class="world-document-class" id="world-class-02">
+
+        <div class="world-category">
+            <span class="world-number">ARCHIVE 02</span>
+            <h3>審神者制度</h3>
+        </div>
+
+        <button type="button" class="world-record" data-document="003">
+            <span class="document-number">WORLD-003</span>
+            <div class="document-information">
+                <h4>審神者任用制度</h4>
                 <p>審神者の定義、任用条件および任用までの流れ。</p>
-                <button type="button" onclick="openWorldDocument('003')">資料を閲覧する →</button>
-            </article>
+                <small>時の政府編纂資料 ／ 制度規定</small>
+            </div>
+            <span class="document-status">一般公開</span>
+        </button>
 
-            <article class="world-record">
-                <span class="world-number">WORLD-004</span>
-                <h3>審神者学校</h3>
+        <button type="button" class="world-record" data-document="004">
+            <span class="document-number">WORLD-004</span>
+            <div class="document-information">
+                <h4>審神者学校</h4>
                 <p>審神者候補者を育成する教育機関と教育課程。</p>
-                <button type="button" onclick="openWorldDocument('004')">資料を閲覧する →</button>
-            </article>
+                <small>時の政府編纂資料 ／ 教育規定</small>
+            </div>
+            <span class="document-status">一般公開</span>
+        </button>
 
-            <article class="world-record">
-                <span class="world-number">WORLD-011</span>
-                <h3>審神者任用における適性と責務</h3>
+        <button type="button" class="world-record" data-document="011">
+            <span class="document-number">WORLD-011</span>
+            <div class="document-information">
+                <h4>審神者任用における適性と責務</h4>
                 <p>任用時の適性評価と審神者が負う責務。</p>
-                <button type="button" onclick="openWorldDocument('011')">資料を閲覧する →</button>
-            </article>
+                <small>時の政府編纂資料 ／ 任用規定</small>
+            </div>
+            <span class="document-status">一般公開</span>
+        </button>
 
-            <article class="world-record">
-                <span class="world-number">WORLD-012</span>
-                <h3>審神者任用後の初期登録及び着任手順</h3>
+        <button type="button" class="world-record" data-document="012">
+            <span class="document-number">WORLD-012</span>
+            <div class="document-information">
+                <h4>審神者任用後の初期登録及び着任手順</h4>
                 <p>任用通知から初期登録、本丸への着任まで。</p>
-                <button type="button" onclick="openWorldDocument('012')">資料を閲覧する →</button>
-            </article>
-
-            <!-- ARCHIVE 03 -->
-            <div class="world-category">
-                <span class="world-number">ARCHIVE 03</span>
-                <h3>刀剣男士と本丸</h3>
+                <small>時の政府編纂資料 ／ 手続規定</small>
             </div>
+            <span class="document-status">一般公開</span>
+        </button>
 
-            <article class="world-record">
-                <span class="world-number">WORLD-005</span>
-                <h3>刀剣男士</h3>
+    </div>
+
+
+    <!-- ARCHIVE 03 -->
+    <div class="world-document-class" id="world-class-03">
+
+        <div class="world-category">
+            <span class="world-number">ARCHIVE 03</span>
+            <h3>刀剣男士と本丸</h3>
+        </div>
+
+        <button type="button" class="world-record" data-document="005">
+            <span class="document-number">WORLD-005</span>
+            <div class="document-information">
+                <h4>刀剣男士</h4>
                 <p>刀剣男士の定義、個体の性質および審神者との関係。</p>
-                <button type="button" onclick="openWorldDocument('005')">資料を閲覧する →</button>
-            </article>
+                <small>時の政府編纂資料 ／ 基礎資料</small>
+            </div>
+            <span class="document-status">一般公開</span>
+        </button>
 
-            <article class="world-record">
-                <span class="world-number">WORLD-006</span>
-                <h3>霊力と顕現</h3>
+        <button type="button" class="world-record" data-document="006">
+            <span class="document-number">WORLD-006</span>
+            <div class="document-information">
+                <h4>霊力と顕現</h4>
                 <p>霊力の性質と刀剣男士の顕現について。</p>
-                <button type="button" onclick="openWorldDocument('006')">資料を閲覧する →</button>
-            </article>
+                <small>時の政府編纂資料 ／ 基礎資料</small>
+            </div>
+            <span class="document-status">一般公開</span>
+        </button>
 
-            <article class="world-record">
-                <span class="world-number">WORLD-007</span>
-                <h3>本丸の運営</h3>
+        <button type="button" class="world-record" data-document="007">
+            <span class="document-number">WORLD-007</span>
+            <div class="document-information">
+                <h4>本丸の運営</h4>
                 <p>本丸の定義、設備、管理責任および生活環境。</p>
-                <button type="button" onclick="openWorldDocument('007')">資料を閲覧する →</button>
-            </article>
-
-            <!-- ARCHIVE 04 -->
-            <div class="world-category">
-                <span class="world-number">ARCHIVE 04</span>
-                <h3>審神者に関する規定</h3>
+                <small>時の政府編纂資料 ／ 運営規定</small>
             </div>
+            <span class="document-status">一般公開</span>
+        </button>
 
-            <article class="world-record">
-                <span class="world-number">WORLD-008</span>
-                <h3>審神者の引退・失踪</h3>
+    </div>
+
+
+    <!-- ARCHIVE 04 -->
+    <div class="world-document-class" id="world-class-04">
+
+        <div class="world-category">
+            <span class="world-number">ARCHIVE 04</span>
+            <h3>審神者に関する規定</h3>
+        </div>
+
+        <button type="button" class="world-record" data-document="008">
+            <span class="document-number">WORLD-008</span>
+            <div class="document-information">
+                <h4>審神者の引退・失踪</h4>
                 <p>任務終了、引き継ぎおよび失踪時の対応。</p>
-                <span class="world-restricted">閲覧制限</span>
-                <button type="button" onclick="openWorldDocument('008')">資料を閲覧する →</button>
-            </article>
+                <small>時の政府編纂資料 ／ 管理規定</small>
+            </div>
+            <span class="document-status restricted">閲覧制限</span>
+        </button>
 
-            <article class="world-record">
-                <span class="world-number">WORLD-009</span>
-                <h3>神隠し</h3>
+        <button type="button" class="world-record" data-document="009">
+            <span class="document-number">WORLD-009</span>
+            <div class="document-information">
+                <h4>神隠し</h4>
                 <p>神隠しの発生要因と政府による対応。</p>
-                <span class="world-restricted">閲覧制限</span>
-                <button type="button" onclick="openWorldDocument('009')">資料を閲覧する →</button>
-            </article>
+                <small>時の政府編纂資料 ／ 特殊事例記録</small>
+            </div>
+            <span class="document-status restricted">閲覧制限</span>
+        </button>
 
-            <article class="world-record">
-                <span class="world-number">WORLD-010</span>
-                <h3>真名に関する禁則事項</h3>
+        <button type="button" class="world-record" data-document="010">
+            <span class="document-number">WORLD-010</span>
+            <div class="document-information">
+                <h4>真名に関する禁則事項</h4>
                 <p>真名の定義、情報管理および違反時の対応。</p>
-                <span class="world-restricted">機密資料</span>
-                <button type="button" onclick="openWorldDocument('010')">資料を閲覧する →</button>
-            </article>
-
-        </section>
-
-        <!-- DOCUMENT DETAIL -->
-        <section id="world-detail" class="world-detail" style="display: none;">
-
-            <div class="world-detail-heading">
-                <span id="world-detail-number"></span>
-                <span id="world-detail-status"></span>
-                <h2 id="world-detail-title"></h2>
+                <small>時の政府編纂資料 ／ 機密規定</small>
             </div>
+            <span class="document-status restricted">機密資料</span>
+        </button>
 
-            <!-- PASSWORD -->
-            <div id="world-password-area" class="world-password-area" style="display: none;">
-                <p>この資料は閲覧制限が設定されています。</p>
-                <label for="world-password-input">認証コード</label>
-                <input
-                    type="password"
-                    id="world-password-input"
-                    placeholder="認証コードを入力"
-                >
-                <button type="button" onclick="checkWorldPassword()">
-                    認証する
-                </button>
-                <p id="world-password-error"></p>
-            </div>
+    </div>
 
-            <!-- DOCUMENT BODY -->
-            <div id="world-detail-body" class="world-detail-body"></div>
+</section>
 
-            <div class="world-detail-footer">
-                <button type="button" onclick="closeWorldDocument()">
-                    ← 資料一覧へ戻る
-                </button>
-            </div>
+        <!-- DOCUMENT MODAL -->
+<section
+    id="world-detail"
+    class="world-document-modal"
+    aria-hidden="true"
+>
 
-        </section>
+    <div class="world-document-modal-window">
+
+        <button
+            type="button"
+            class="world-document-close"
+            aria-label="資料を閉じる"
+        >
+            ×
+        </button>
+
+        <div class="world-detail-heading">
+            <span id="world-detail-number"></span>
+            <span id="world-detail-status"></span>
+            <h2 id="world-detail-title"></h2>
+        </div>
+
+        <!-- PASSWORD -->
+        <div
+            id="world-password-area"
+            class="world-password-area"
+            style="display: none;"
+        >
+            <p>この資料は閲覧制限が設定されています。</p>
+
+            <label for="world-password-input">認証コード</label>
+
+            <input
+                type="password"
+                id="world-password-input"
+                placeholder="認証コードを入力"
+            >
+
+            <button type="button" id="world-password-button">
+                認証する
+            </button>
+
+            <p id="world-password-error"></p>
+        </div>
+
+        <!-- DOCUMENT BODY -->
+        <div id="world-detail-body" class="world-detail-body"></div>
+
+        <div class="world-detail-footer">
+            <p>END OF DOCUMENT</p>
+            <small>HANATSUZURI ARCHIVE / WORLD DOCUMENTS</small>
+        </div>
+
+    </div>
+
+</section>
 
         <!-- ENDING -->
         <section class="world-ending">
@@ -211,7 +328,8 @@
     </footer>
 
     <script src="script.js"></script>
-    <script src="world-documents.js"></script>
+<script src="world-documents.js"></script>
+<script src="world-archive-search.js"></script>
 
 </body>
 </html>
