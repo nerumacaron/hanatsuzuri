@@ -508,19 +508,19 @@ const characterRecords = {
         notes: "未定"
     },
 
-    // 012 ？？？
+    // 012 龍
     unknown: {
         number: "RECORD No.012",
-        name: "？？？",
-        reading: "未定",
+        name: "龍",
+        reading: "RIN",
         gender: "未定",
         affiliation: "時の政府 審神者 代目",
         initialSword: "未定",
         chronology: ["未定"],
-        profile: "現在、公開できる情報が不足しています。",
-        appearance: "未定",
-        relationships: "未定",
-        notes: "未定"
+        profile: "残されている情報が少なく、謎の多い審神者。弟に本丸を預け、凄惨な過去を辿っている。",
+        appearance: "笑顔を絶やさない人物であった。",
+        relationships: "鶴丸国永と恋仲であったようだ。",
+        notes: "龍で「りん」と読ませることは一般的にはしない事から、由来は「竜胆」の「竜」からきていると考えられる。なお、竜胆の花言葉は、「悲しんでいるあなたを愛する」。"
     },
 
     // 013 暁
@@ -739,7 +739,7 @@ const governmentRecords = {
         summary: "政府内部資料を閲覧できます。",
         trueName: "？？？",
         birthDate: "？？？",
-        other: "？？？"
+        other: "弟の手記によると、「傷だらけの手に包帯を巻いている様は、まるで自分のことなど眼中にないようだった。」と記されている。"
     },
 
     // 013 暁
