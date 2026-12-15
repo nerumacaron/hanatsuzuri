@@ -259,7 +259,30 @@ const characterRecords = {
         profile: "霊力が不安定な特異体質を持ち、試験的に審神者業に従事していた人物。霊力の暴走を起こす危険性があったとされる。本丸襲撃に遭い、命を落とした。",
         appearance: "常に顔を布で覆っていたようだ。",
         relationships: "審神者・姫紫の実兄。同田貫正国とは深い絆で結ばれていたようだ。",
-        notes: "審神者名である「空木」は、幹や枝の内部が空洞になっていることに由来する落葉低木の名である。初夏に白い花を咲かせ、別名「卯の花」としても親しまれる。"
+        notes: "審神者名である「空木」は、幹や枝の内部が空洞になっていることに由来する落葉低木の名である。初夏に白い花を咲かせ、別名「卯の花」としても親しまれる。",
+                documents: [
+            {
+                documentId: "r002",
+                number: "R-002",
+                title: "霊力実験計画書",
+                category: "第二類　研究・調査史",
+                description: "空木および姫紫を対象とした霊力実験"
+            },
+            {
+                documentId: "l001",
+                number: "L-001",
+                title: "空木遺稿",
+                category: "第三類　書簡・遺稿",
+                description: "空木が姫紫に宛てた遺言書"
+            },
+            {
+                documentId: "l002",
+                number: "L-002",
+                title: "兄より妹へ",
+                category: "第三類　書簡・遺稿",
+                description: "空木が姫紫に宛てた書簡"
+            }
+        ]
     },
 
     // 003 波斯
@@ -294,7 +317,16 @@ const characterRecords = {
         profile: "幼少期から5期生・波斯の保護のもとで育ち、幼いうちから審神者育成学校に通っていた。波斯の殉職後は、彼が遺した本丸を引き継いだ。",
         appearance: "少し焦げた茶髪、墨色の瞳。",
         relationships: "波斯に保護され、親のようであり兄のようでもある存在として慕っていた。",
-        notes: "審神者名の珊瑚に由来するものはいくつか挙げられる。刺胞動物門・花虫綱に属するポリプが集まって石灰質の骨格を形成する海洋動物。また、海中の珊瑚が長い年月をかけて硬化した有機宝石。珊瑚花は、ブラジル原産のキツネノマゴ科の常緑小低木で、鮮やかなピンク色の筒状花を咲かせる観賞用植物である。"
+        notes: "審神者名の珊瑚に由来するものはいくつか挙げられる。刺胞動物門・花虫綱に属するポリプが集まって石灰質の骨格を形成する海洋動物。また、海中の珊瑚が長い年月をかけて硬化した有機宝石。珊瑚花は、ブラジル原産のキツネノマゴ科の常緑小低木で、鮮やかなピンク色の筒状花を咲かせる観賞用植物である。",
+         documents: [
+            {
+                documentId: "h003",
+                number: "H-003",
+                title: "本丸継承記録",
+                category: "第一類　本丸運営史",
+                description: "波斯から珊瑚への本丸継承に関する記録"
+            }
+        ]
     },
 
     // 005 青瑪
@@ -343,7 +375,44 @@ const characterRecords = {
         profile: "政府管轄の孤児院で育った人物。霊力の暴走時に適切な対処ができるよう、試験的な運用を想定した教育を受けていた。15期生の中では群を抜く才覚を持っていたとされる。",
         appearance: "緋色の瞳。漆黒の長髪。黒い羽織をよく羽織っていた。",
         relationships: "同じく審神者業に従事していた空木の実妹。兄の殉職後は、彼の本丸に所属していた一部の刀剣男士を保護下に置き、活動を支えていた。",
-        notes: "審神者名である「姫紫」は、主に勿忘草の別名として使われる言葉である。また、類似した花として、春先に小さな十字形の花をつける「姫紫花菜」などが挙げられる。"
+        notes: "審神者名である「姫紫」は、主に勿忘草の別名として使われる言葉である。また、類似した花として、春先に小さな十字形の花をつける「姫紫花菜」などが挙げられる。",
+        documents: [
+            {
+                documentId: "r002",
+                number: "R-002",
+                title: "霊力実験計画書",
+                category: "第二類　研究・調査史",
+                description: "空木および姫紫を対象とした霊力実験"
+            },
+            {
+                documentId: "l001",
+                number: "L-001",
+                title: "空木遺稿",
+                category: "第三類　書簡・遺稿",
+                description: "兄・空木が姫紫に宛てた遺言書"
+            },
+            {
+                documentId: "l002",
+                number: "L-002",
+                title: "兄より妹へ",
+                category: "第三類　書簡・遺稿",
+                description: "空木が姫紫に宛てた書簡"
+            },
+            {
+                documentId: "l003",
+                number: "L-003",
+                title: "姫紫遺稿",
+                category: "第三類　書簡・遺稿",
+                description: "姫紫が弟子に宛てた遺書"
+            },
+            {
+                documentId: "n001",
+                number: "N-001",
+                title: "花に寄せる詩",
+                category: "第六類　非公式報告書",
+                description: "姫紫本丸・歌仙兼定による詩作"
+            }
+        ]
     },
 
     // 008 沙華
@@ -360,7 +429,38 @@ const characterRecords = {
         profile: "在学時は成績不振な生徒であったが、本丸での体験記や他の審神者の記録など、審神者に関する歴史書を数多く遺した人物。神隠しについての論文も残されている。",
         appearance: "象牙色の瞳。黒紅色の髪。",
         relationships: "加州清光を心の拠り所としていた。",
-        notes: "審神者名である「沙華」は、彼岸花の別名「曼珠沙華」を構成する言葉であると推測される。"
+        notes: "審神者名である「沙華」は、彼岸花の別名「曼珠沙華」を構成する言葉であると推測される。",
+                        documents: [
+            {
+                documentId: "h001",
+                number: "H-001",
+                title: "沙華本丸日録",
+                category: "第一類　本丸運営史",
+                description: "沙華本丸の日々の記録"
+            },
+            {
+                documentId: "r001",
+                number: "R-001",
+                title: "神隠しに関する研究記録",
+                category: "第二類　研究・調査史",
+                description: "沙華による調査および個人的考察"
+            },
+            {
+                documentId: "p001",
+                number: "P-001",
+                title: "花晶録",
+                category: "第四類　個人記録・覚書",
+                description: "沙華が残した個人的な覚書"
+            },
+            {
+                documentId: "p002",
+                number: "P-002",
+                title: "真菅の綴り",
+                category: "第四類　個人記録・覚書",
+                description: "沙華の個人的な日々の記録・日記"
+            },
+        ]
+        
     },
 
     // 009 澪朧
@@ -440,7 +540,16 @@ const characterRecords = {
         profile: "陰陽道において期待される家系に生まれた人物。家の力が弱まったことで、長男として周囲から重圧を受けていたとされる。根は優しく、明や妹の澪との関わりもあり、性格が歪むことはなかった。本丸襲撃後は明るい一面を押さえ込むようになった。",
         appearance: "未定",
         relationships: "三日月宗近を伴侶としていた。明および澪とは幼少期からの交流がある。妹の澪は、暁の死後に後継人となった。",
-        notes: "刀剣男士たちを月のように静かに見守っていたとされる。一振り一振りに護符を封じたお守りを持たせていた。また、他の審神者との交流も欠かさなかった。"
+        notes: "刀剣男士たちを月のように静かに見守っていたとされる。一振り一振りに護符を封じたお守りを持たせていた。また、他の審神者との交流も欠かさなかった。",
+        documents: [
+            {
+                documentId: "r003",
+                number: "R-003",
+                title: "審神者・暁に関する記録",
+                category: "第二類　研究・調査史",
+                description: "時の政府による暁に関する調査記録"
+            }
+        ]
     },
 
     // 014 澪
@@ -833,6 +942,7 @@ if (characterModal) {
         }
 
 
+       
         // ==============================
         // 一般公開資料
         // ==============================
@@ -840,6 +950,27 @@ if (characterModal) {
         const chronologyHTML = personalData.chronology?.length
             ? personalData.chronology.map(item => `<p>${item}</p>`).join("")
             : "<p>記録なし</p>";
+
+        // 関連史料一覧
+        const documentsHTML = personalData.documents?.length
+            ? personalData.documents.map(item => `
+                <div class="character-document-item">
+                    <span class="character-document-number">
+                        ${item.number || ""}
+                    </span>
+
+                    <div class="character-document-info">
+                        <strong>${item.title}</strong>
+                        <span>${item.category || ""}</span>
+                        <p>${item.description || ""}</p>
+                    </div>
+
+                    <a href="personal.html?document=${encodeURIComponent(item.documentId)}">
+                        閲覧する →
+                    </a>
+                </div>
+            `).join("")
+            : "<p>関連史料は登録されていません。</p>";
 
         modalBody.innerHTML = `
             <section class="modal-section">
@@ -870,17 +1001,25 @@ if (characterModal) {
             </section>
 
             <section class="modal-section">
-                <h3>備考・関連資料</h3>
+                <h3>備考</h3>
                 <p>${personalData.notes || "記録なし"}</p>
             </section>
+
+            <section class="modal-section character-documents">
+                <h3>関連史料</h3>
+                <p class="document-introduction">
+                    当該人物に関する記録・資料。
+                </p>
+                <div class="character-document-list">
+                    ${documentsHTML}
+                </div>
+                </section>
         `;
 
     }
 
-
     // ==============================
     // 人物詳細の閲覧モード切替
-    // ==============================
 
     function switchCharacterMode(mode) {
 

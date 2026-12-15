@@ -993,6 +993,106 @@ footer {
     }
 }
 
+
+/* ===== CHARACTER RELATED DOCUMENTS ===== */
+
+/* 関連資料一覧 */
+
+.character-document-item {
+    display: grid;
+    grid-template-columns: 85px 1fr auto;
+    align-items: center;
+    gap: 20px;
+    padding: 22px 25px;
+    margin-bottom: 12px;
+    border: 1px solid #e5dfd4;
+    background: rgba(255, 255, 255, 0.35);
+    transition: 0.3s;
+}
+
+.character-document-item:hover {
+    background: #f8f3ec;
+    border-color: #c7a99b;
+    transform: translateX(4px);
+}
+
+/* 資料番号 */
+
+.character-document-number {
+    color: #a65d59;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+}
+
+/* 資料情報 */
+
+.character-document-info {
+    min-width: 0;
+}
+
+.character-document-info strong {
+    display: block;
+    margin-bottom: 7px;
+    color: #554c43;
+    font-size: 15px;
+    font-weight: normal;
+    letter-spacing: 0.08em;
+}
+
+.character-document-info span {
+    display: block;
+    margin-bottom: 8px;
+    color: #a18d7d;
+    font-size: 10px;
+    letter-spacing: 0.08em;
+}
+
+.character-document-info p {
+    margin: 0;
+    color: #82786d;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* 閲覧リンク */
+
+.character-document-item a {
+    color: #a65d59;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.character-document-item a:hover {
+    color: #75413e;
+    opacity: 0.7;
+}
+
+/* スマートフォン */
+
+@media (max-width: 650px) {
+    .character-document-item {
+        grid-template-columns: 1fr auto;
+        gap: 12px;
+        padding: 18px;
+    }
+
+    .character-document-number {
+        grid-column: 1 / -1;
+    }
+
+    .character-document-info strong {
+        font-size: 13px;
+    }
+
+    .character-document-item a {
+        font-size: 10px;
+    }
+}
+
+
 /* ==============================
    DIAGNOSIS
 ============================== */
