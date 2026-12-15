@@ -734,7 +734,7 @@ const governmentRecords = {
         other: "？？？"
     },
 
-    // 012 ？？？
+    // 012 龍
     unknown: {
         summary: "政府内部資料を閲覧できます。",
         trueName: "？？？",

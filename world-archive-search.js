@@ -1,17 +1,37 @@
 
 document.addEventListener("DOMContentLoaded", function () {
 
+    // ===== HTML要素の取得 =====
+
     const input = document.getElementById("world-search-input");
     const category = document.getElementById("world-search-category");
     const searchButton = document.getElementById("world-search-button");
     const results = document.getElementById("world-search-results");
     const count = document.getElementById("world-search-count");
 
-    if (!input || !category || !searchButton || !results || !count) {
+    const toggle = document.getElementById("world-search-toggle");
+    const panel = document.getElementById("world-search-panel");
+    const closeButton = document.getElementById("world-search-close");
+
+
+    // 必要な要素が存在しない場合は処理を終了
+
+    if (
+        !input ||
+        !category ||
+        !searchButton ||
+        !results ||
+        !count ||
+        !toggle ||
+        !panel ||
+        !closeButton
+    ) {
         return;
     }
 
-    // 登録資料を取得
+
+    // ===== 登録資料を取得 =====
+
     const documents = Array.from(
         document.querySelectorAll("#world-records [data-document]")
     ).map(function (button) {
@@ -41,6 +61,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
     });
 
+
+    // ===== 資料検索 =====
 
     function searchDocuments() {
 
@@ -150,7 +172,8 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    // 検索ボタン
+    // ===== 検索機能のイベント =====
+
     searchButton.addEventListener("click", searchDocuments);
 
 
@@ -168,7 +191,70 @@ document.addEventListener("DOMContentLoaded", function () {
     category.addEventListener("change", searchDocuments);
 
 
-    // 初期表示
-    searchDocuments();
+    // ===== 検索パネルの開閉 =====
+
+    function openSearch() {
+
+        panel.hidden = false;
+
+        toggle.setAttribute("aria-expanded", "true");
+
+        input.focus();
+
+    }
+
+
+    function closeSearch() {
+
+        panel.hidden = true;
+
+        toggle.setAttribute("aria-expanded", "false");
+
+    }
+
+
+    // 検索ボタン
+    toggle.addEventListener("click", function () {
+
+        if (panel.hidden) {
+            openSearch();
+        } else {
+            closeSearch();
+        }
+
+    });
+
+
+    // 閉じるボタン
+    closeButton.addEventListener("click", closeSearch);
+
+
+    // パネル外をクリックしたら閉じる
+    document.addEventListener("click", function (event) {
+
+        if (
+            !panel.hidden &&
+            !panel.contains(event.target) &&
+            !toggle.contains(event.target)
+        ) {
+            closeSearch();
+        }
+
+    });
+
+
+    // Escapeキーで閉じる
+    document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Escape" && !panel.hidden) {
+            closeSearch();
+        }
+
+    });
+
+
+    // ===== 初期状態 =====
+
+    count.textContent = "キーワードまたは分類を指定して検索できます。";
 
 });

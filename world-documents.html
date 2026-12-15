@@ -45,47 +45,83 @@
             </p>
         </section>
 
-        <!-- WORLD ARCHIVE SEARCH -->
+   
+
+<!-- WORLD ARCHIVE SEARCH -->
 <section class="archive-search" id="world-archive-search">
 
-    <div class="archive-search-heading">
-        <p class="section-label">ARCHIVE SEARCH SYSTEM</p>
-        <h3>所蔵資料検索</h3>
-        <p>時の政府に保管された公式資料を検索できます。</p>
-    </div>
-
-    <div class="archive-search-controls">
-
-        <input
-            type="search"
-            id="world-search-input"
-            placeholder="資料名・人物名・キーワードを入力"
+    <!-- 検索ボタン -->
+    <div class="archive-search-toggle-area">
+        <button
+            type="button"
+            class="archive-search-toggle"
+            id="world-search-toggle"
+            aria-expanded="false"
+            aria-controls="world-search-panel"
+            aria-label="資料検索を開く"
         >
-
-        <select id="world-search-category">
-            <option value="all">すべての分類</option>
-            <option value="world-class-01">ARCHIVE 01　歴史防衛の概要</option>
-            <option value="world-class-02">ARCHIVE 02　審神者制度</option>
-            <option value="world-class-03">ARCHIVE 03　刀剣男士と本丸</option>
-            <option value="world-class-04">ARCHIVE 04　審神者に関する規定</option>
-        </select>
-
-        <button type="button" id="world-search-button">
-            検索
+            <span class="archive-search-toggle-icon">⌕</span>
+            <span class="search-toggle-text">資料検索</span>
+            <span class="archive-search-toggle-arrow">＋</span>
         </button>
-
     </div>
 
-    <div class="archive-search-result">
-        <p id="world-search-count">
-            収蔵資料を検索できます。
-        </p>
+    <!-- 検索パネル -->
+    <div
+        class="archive-search-panel"
+        id="world-search-panel"
+        hidden
+    >
 
-        <div id="world-search-results"></div>
+        <button
+            type="button"
+            class="archive-search-close"
+            id="world-search-close"
+            aria-label="検索を閉じる"
+        >×</button>
+
+        <div class="archive-search-heading">
+            <p class="section-label">ARCHIVE SEARCH SYSTEM</p>
+            <h3>所蔵資料検索</h3>
+            <p>時の政府に保管された公式資料を検索できます。</p>
+        </div>
+
+        <div class="archive-search-controls">
+
+            <input
+                type="search"
+                id="world-search-input"
+                placeholder="資料名・人物名・キーワードを入力"
+            >
+
+            <select id="world-search-category">
+                <option value="all">すべての分類</option>
+                <option value="world-class-01">ARCHIVE 01　歴史防衛の概要</option>
+                <option value="world-class-02">ARCHIVE 02　審神者制度</option>
+                <option value="world-class-03">ARCHIVE 03　刀剣男士と本丸</option>
+                <option value="world-class-04">ARCHIVE 04　審神者に関する規定</option>
+            </select>
+
+            <button type="button" id="world-search-button">
+                検索
+            </button>
+
+        </div>
+
+        <div class="archive-search-result">
+            <p id="world-search-count">
+                キーワードまたは分類を指定して検索できます。
+            </p>
+
+            <div id="world-search-results"></div>
+        </div>
+
     </div>
 
 </section>
 <!-- END WORLD ARCHIVE SEARCH -->
+
+
 
 <!-- DOCUMENT LIST -->
 <section id="world-records" class="world-records">
@@ -172,23 +208,27 @@
         </button>
 
 
-         <button type="button" class="world-record" data-document="013">
-             <span class="document-number">WORLD-013</span>
-             <div class="document-information">
-                 <h4>特別契約審神者制度</h4>
-                 <p>現世での学業や職業と審神者活動を両立する任用制度。</p>
-                 <small>時の政府編纂資料 ／ 任用規定</small>
-             </div>
-         <span class="document-status">一般公開</span>
+         
+     <button type="button" class="world-record" data-document="013">
+        <span class="document-number">WORLD-013</span>
+        <div class="document-information">
+               <h4>特別契約審神者制度</h4>
+               <p>現世での学業や職業と審神者活動を両立する任用制度。</p>
+               <small>時の政府編纂資料 ／ 任用規定</small>
+        </div>
+        <span class="document-status">一般公開</span>
+</button>
 
-         <button type="button" class="world-record" data-document="014">
-             <span class="document-number">WORLD-014</span>
-             <div class="document-information">
-                 <h4>絵巻守と物語の保全</h4>
-                 <p>物語を防衛する絵巻守</p>
-                 <small>時の政府編纂資料 ／ 任用規定</small>
-             </div>
-         <span class="document-status">一般公開</span>
+     <button type="button" class="world-record" data-document="014">
+           <span class="document-number">WORLD-014</span>
+          <div class="document-information">
+             <h4>絵巻守と物語の保全</h4>
+             <p>物語を防衛する絵巻守の役割と物語の保全制度。</p>
+             <small>時の政府編纂資料 ／ 任用規定</small>
+      </div>
+      <span class="document-status">一般公開</span>
+</button>
+
 
 </button>
 

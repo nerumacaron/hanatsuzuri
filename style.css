@@ -4807,3 +4807,150 @@ body.modal-open {
     }
 
 }
+
+
+
+/* ===== WORLD ARCHIVE SEARCH ===== */
+
+.archive-search {
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 35px;
+    z-index: 10;
+}
+
+/* 検索ボタン */
+
+.archive-search-toggle-area {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.archive-search-toggle {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 9px 17px;
+
+    background: rgba(255, 252, 247, 0.75);
+    border: 1px solid rgba(130, 75, 75, 0.3);
+    border-radius: 30px;
+
+    color: #795050;
+    font-family: inherit;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.archive-search-toggle:hover {
+    background: rgba(130, 75, 75, 0.1);
+    border-color: #956565;
+}
+
+.archive-search-toggle-icon {
+    font-size: 21px;
+    line-height: 1;
+}
+
+.archive-search-toggle-arrow {
+    font-size: 16px;
+    transition: transform 0.3s;
+}
+
+.archive-search-toggle[aria-expanded="true"]
+.archive-search-toggle-arrow {
+    transform: rotate(45deg);
+}
+
+/* 検索パネル */
+
+.archive-search-panel {
+    position: absolute;
+    top: calc(100% + 12px);
+    right: 0;
+
+    width: min(620px, 90vw);
+    padding: 35px;
+
+    background: #fffdf9;
+    border: 1px solid rgba(130, 75, 75, 0.25);
+    box-shadow: 0 12px 35px rgba(70, 45, 35, 0.12);
+
+    z-index: 20;
+}
+
+.archive-search-panel[hidden] {
+    display: none !important;
+}
+
+.archive-search-panel:not([hidden]) {
+    animation: archiveSearchFade 0.3s ease;
+}
+
+@keyframes archiveSearchFade {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 閉じるボタン */
+
+.archive-search-close {
+    position: absolute;
+    top: 12px;
+    right: 17px;
+
+    background: none;
+    border: none;
+
+    color: #795050;
+    font-size: 25px;
+
+    cursor: pointer;
+}
+
+/* 検索見出し */
+
+.archive-search-heading {
+    margin-bottom: 25px;
+}
+
+/* 検索結果 */
+
+.archive-search-result {
+    margin-top: 25px;
+}
+
+#world-search-results {
+    max-height: 360px;
+    overflow-y: auto;
+}
+
+/* スマートフォン */
+
+@media screen and (max-width: 600px) {
+
+    .archive-search {
+        margin-bottom: 25px;
+    }
+
+    .archive-search-panel {
+        position: absolute;
+        right: 0;
+        width: calc(100vw - 40px);
+        max-width: 100%;
+        padding: 28px 18px;
+    }
+
+}

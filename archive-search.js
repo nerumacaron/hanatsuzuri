@@ -1,17 +1,37 @@
 
 document.addEventListener("DOMContentLoaded", function () {
 
+    // ===== HTML要素の取得 =====
+
     const input = document.getElementById("archive-search-input");
     const category = document.getElementById("archive-search-category");
     const searchButton = document.getElementById("archive-search-button");
     const results = document.getElementById("archive-search-results");
     const count = document.getElementById("archive-search-count");
 
-    if (!input || !category || !searchButton || !results || !count) {
+    const toggle = document.getElementById("archive-search-toggle");
+    const panel = document.getElementById("archive-search-panel");
+    const closeButton = document.getElementById("archive-search-close");
+
+
+    // 必要な要素がない場合は終了
+
+    if (
+        !input ||
+        !category ||
+        !searchButton ||
+        !results ||
+        !count ||
+        !toggle ||
+        !panel ||
+        !closeButton
+    ) {
         return;
     }
 
-    // 現在登録されている資料を取得
+
+    // ===== 登録資料を取得 =====
+
     const documents = Array.from(
         document.querySelectorAll("[data-document]")
     ).map(function (button) {
@@ -31,6 +51,9 @@ document.addEventListener("DOMContentLoaded", function () {
         };
 
     });
+
+
+    // ===== 資料検索 =====
 
     function searchDocuments() {
 
@@ -61,15 +84,22 @@ document.addEventListener("DOMContentLoaded", function () {
 
         });
 
+
         count.textContent = matched.length + " 件の資料が見つかりました。";
 
+
         if (matched.length === 0) {
+
             const empty = document.createElement("p");
             empty.className = "archive-search-empty";
             empty.textContent = "該当する資料は見つかりませんでした。";
+
             results.appendChild(empty);
+
             return;
+
         }
+
 
         matched.forEach(function (doc) {
 
@@ -102,7 +132,8 @@ document.addEventListener("DOMContentLoaded", function () {
                 status
             );
 
-            // 既存の資料ポップアップを利用
+
+            // 元の資料ポップアップを利用
             item.addEventListener("click", function () {
                 doc.button.click();
             });
@@ -113,6 +144,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
     }
 
+
+    // ===== 検索イベント =====
+
     searchButton.addEventListener("click", searchDocuments);
 
     input.addEventListener("keydown", function (event) {
@@ -122,5 +156,69 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
     category.addEventListener("change", searchDocuments);
+
+
+    // ===== 検索パネルの開閉 =====
+
+    function openSearch() {
+
+        panel.hidden = false;
+        toggle.setAttribute("aria-expanded", "true");
+        input.focus();
+
+    }
+
+
+    function closeSearch() {
+
+        panel.hidden = true;
+        toggle.setAttribute("aria-expanded", "false");
+
+    }
+
+
+    // 検索ボタン
+    toggle.addEventListener("click", function () {
+
+        if (panel.hidden) {
+            openSearch();
+        } else {
+            closeSearch();
+        }
+
+    });
+
+
+    // 閉じるボタン
+    closeButton.addEventListener("click", closeSearch);
+
+
+    // パネル外をクリックしたら閉じる
+    document.addEventListener("click", function (event) {
+
+        if (
+            !panel.hidden &&
+            !panel.contains(event.target) &&
+            !toggle.contains(event.target)
+        ) {
+            closeSearch();
+        }
+
+    });
+
+
+    // Escapeキーで閉じる
+    document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Escape" && !panel.hidden) {
+            closeSearch();
+        }
+
+    });
+
+
+    // ===== 初期状態 =====
+
+    count.textContent = "検索キーワードを入力してください。";
 
 });

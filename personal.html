@@ -52,48 +52,84 @@
             </p>
         </section>
         
+
 <!-- ARCHIVE SEARCH -->
 <section class="archive-search" id="archive-search">
 
-    <div class="archive-search-heading">
-        <p class="section-label">ARCHIVE SEARCH SYSTEM</p>
-        <h3>所蔵資料検索</h3>
-        <p>本史料館に収蔵された資料を検索できます。</p>
-    </div>
-
-    <div class="archive-search-controls">
-
-        <input
-            type="search"
-            id="archive-search-input"
-            placeholder="資料名・人物名・キーワードを入力"
+    <!-- 検索ボタン -->
+    <div class="archive-search-toggle-area">
+        <button
+            type="button"
+            class="archive-search-toggle"
+            id="archive-search-toggle"
+            aria-expanded="false"
+            aria-controls="archive-search-panel"
+            aria-label="資料検索を開く"
         >
-
-        <select id="archive-search-category">
-            <option value="all">すべての分類</option>
-            <option value="class-h">第一類　本丸運営史</option>
-            <option value="class-r">第二類　研究・調査史</option>
-            <option value="class-l">第三類　書簡・遺稿</option>
-            <option value="class-p">第四類　個人記録・覚書</option>
-            <option value="class-f">第五類　特異・断片資料</option>
-            <option value="class-n">第六類　非公式報告書</option>
-        </select>
-
-        <button type="button" id="archive-search-button">
-            検索
+            <span class="archive-search-toggle-icon">⌕</span>
+            <span class="search-toggle-text">資料検索</span>
+            <span class="archive-search-toggle-arrow">＋</span>
         </button>
-
     </div>
 
-    <div class="archive-search-result">
-        <p id="archive-search-count">
-            検索キーワードを入力してください。
-        </p>
+    <!-- 検索パネル -->
+    <div
+        class="archive-search-panel"
+        id="archive-search-panel"
+        hidden
+    >
 
-        <div id="archive-search-results"></div>
+        <!-- 閉じるボタン -->
+        <button
+            type="button"
+            class="archive-search-close"
+            id="archive-search-close"
+            aria-label="検索を閉じる"
+        >×</button>
+
+        <div class="archive-search-heading">
+            <p class="section-label">ARCHIVE SEARCH SYSTEM</p>
+            <h3>所蔵資料検索</h3>
+            <p>本史料館に収蔵された資料を検索できます。</p>
+        </div>
+
+        <div class="archive-search-controls">
+
+            <input
+                type="search"
+                id="archive-search-input"
+                placeholder="資料名・人物名・キーワードを入力"
+            >
+
+            <select id="archive-search-category">
+                <option value="all">すべての分類</option>
+                <option value="class-h">第一類　本丸運営史</option>
+                <option value="class-r">第二類　研究・調査史</option>
+                <option value="class-l">第三類　書簡・遺稿</option>
+                <option value="class-p">第四類　個人記録・覚書</option>
+                <option value="class-f">第五類　特異・断片資料</option>
+                <option value="class-n">第六類　非公式報告書</option>
+            </select>
+
+            <button type="button" id="archive-search-button">
+                検索
+            </button>
+
+        </div>
+
+        <div class="archive-search-result">
+            <p id="archive-search-count">
+                検索キーワードを入力してください。
+            </p>
+
+            <div id="archive-search-results"></div>
+        </div>
+
     </div>
 
 </section>
+<!-- END ARCHIVE SEARCH -->
+
 <!-- END ARCHIVE SEARCH -->
 
 
